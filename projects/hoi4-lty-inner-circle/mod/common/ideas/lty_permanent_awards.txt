@@ -1,0 +1,184 @@
+ideas = {
+	hidden_ideas = {
+		lty_award_yh_t1_operative_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+			}
+		}
+		lty_award_yh_t1_hardcore_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+			}
+		}
+		lty_award_yh_t1_relaxed_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.3
+			}
+		}
+		lty_award_yh_t1_standard_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.2
+			}
+		}
+		lty_award_yh_t2a_operative_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+			}
+		}
+		lty_award_yh_t2a_hardcore_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.1125
+			}
+		}
+		lty_award_yh_t2a_relaxed_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.225
+			}
+		}
+		lty_award_yh_t2a_standard_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+			}
+		}
+		lty_award_rk_t1_operative_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+			}
+		}
+		lty_award_rk_t1_hardcore_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+			}
+		}
+		lty_award_rk_t1_relaxed_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.3
+			}
+		}
+		lty_award_rk_t1_standard_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.2
+			}
+		}
+		lty_award_yh_t1_134_operative_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+			}
+		}
+		lty_award_yh_t1_134_hardcore_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.075
+			}
+		}
+		lty_award_yh_t1_134_relaxed_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+			}
+		}
+		lty_award_yh_t1_134_standard_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.1
+			}
+		}
+		lty_award_rk_t2_operative_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+			}
+		}
+		lty_award_rk_t2_hardcore_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.075
+			}
+		}
+		lty_award_rk_t2_relaxed_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+			}
+		}
+		lty_award_rk_t2_standard_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			cancel = { is_ai = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.1
+			}
+		}
+	}
+}

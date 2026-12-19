@@ -1,0 +1,4 @@
+mod/** -text
+*.png binary
+*.jpg binary
+*.tga binary

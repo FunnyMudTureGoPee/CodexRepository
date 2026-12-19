@@ -1,0 +1,161 @@
+spriteTypes = {
+	# Decision category icons (42x42)
+	spriteType = {
+		name = "GFX_decision_category_lty_portal"
+		texturefile = "gfx/interface/lty/decisions/cat_portal.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_category_lty_ym_governance"
+		texturefile = "gfx/interface/lty/decisions/cat_ym_governance.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_category_lty_rk_subversion"
+		texturefile = "gfx/interface/lty/decisions/cat_rk_subversion.tga"
+		noOfFrames = 1
+	}
+
+	# Decision icons (38x38)
+	spriteType = {
+		name = "GFX_decision_lty_ym_t2b"
+		texturefile = "gfx/interface/lty/decisions/dec_ym_t2b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_lty_ym_t3b"
+		texturefile = "gfx/interface/lty/decisions/dec_ym_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_lty_ym_t3a"
+		texturefile = "gfx/interface/lty/decisions/dec_ym_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_lty_rk_t2"
+		texturefile = "gfx/interface/lty/decisions/dec_rk_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_lty_rk_t3"
+		texturefile = "gfx/interface/lty/decisions/dec_rk_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_lty_v4_t3a"
+		texturefile = "gfx/interface/lty/decisions/dec_v4_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_decision_lty_end_s2"
+		texturefile = "gfx/interface/lty/decisions/dec_end_s2.tga"
+		noOfFrames = 1
+	}
+
+	# La Resistance operation icons (86x86 card, 46x46 map)
+	spriteType = {
+		name = "GFX_operations_lty_rk_t2"
+		texturefile = "gfx/interface/lty/operations/op_rk_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_operations_lty_rk_t2_map"
+		texturefile = "gfx/interface/lty/operations/op_rk_t2_map.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_operations_lty_rk_t3"
+		texturefile = "gfx/interface/lty/operations/op_rk_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_operations_lty_rk_t3_map"
+		texturefile = "gfx/interface/lty/operations/op_rk_t3_map.tga"
+		noOfFrames = 1
+	}
+
+	# National spirit / idea icons (60x60)
+	spriteType = {
+		name = "GFX_idea_lty_ym_t2b"
+		texturefile = "gfx/interface/lty/spirits/ym_t2b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_ym_t3b"
+		texturefile = "gfx/interface/lty/spirits/ym_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_rk_t2"
+		texturefile = "gfx/interface/lty/spirits/rk_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_rk_t3"
+		texturefile = "gfx/interface/lty/spirits/rk_t3.tga"
+		noOfFrames = 1
+	}
+
+	# Per-member seat national spirit icons (60x60, initial appointment medals)
+	spriteType = {
+		name = "GFX_idea_lty_member_v4"
+		texturefile = "gfx/interface/lty/spirits/member_v4.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_yuming"
+		texturefile = "gfx/interface/lty/spirits/member_yuming.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_v4j"
+		texturefile = "gfx/interface/lty/spirits/member_v4j.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_shiguang"
+		texturefile = "gfx/interface/lty/spirits/member_shiguang.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_eshifu"
+		texturefile = "gfx/interface/lty/spirits/member_eshifu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_sanyueyu"
+		texturefile = "gfx/interface/lty/spirits/member_sanyueyu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_ai"
+		texturefile = "gfx/interface/lty/spirits/member_ai.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_yehangxing"
+		texturefile = "gfx/interface/lty/spirits/member_yehangxing.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_rock"
+		texturefile = "gfx/interface/lty/spirits/member_rock.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_quanyu"
+		texturefile = "gfx/interface/lty/spirits/member_quanyu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_potianguang"
+		texturefile = "gfx/interface/lty/spirits/member_potianguang.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_member_sailor"
+		texturefile = "gfx/interface/lty/spirits/member_sailor.tga"
+		noOfFrames = 1
+	}
+}

@@ -1,0 +1,2564 @@
+defined_text = {
+	name = LtyPerksV4T1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_v4_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_v4_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_v4_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksV4T2a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_v4_t2a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_v4_t2a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_v4_t2a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksV4T3a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_v4_t3a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_v4_t3a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_v4_t3a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksV4T2b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_v4_t2b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_v4_t2b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_v4_t2b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksV4T3b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_v4_t3b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_v4_t3b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_v4_t3b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYmT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ym_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ym_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ym_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYmT2a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ym_t2a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ym_t2a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ym_t2a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYmT3a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ym_t3a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ym_t3a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ym_t3a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksVjT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_vj_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_vj_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_vj_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksVjT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_vj_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_vj_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_vj_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksVjT3a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_vj_t3a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_vj_t3a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_vj_t3a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksVjT3b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_vj_t3b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_vj_t3b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_vj_t3b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndP1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_p1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_p1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_p1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndP2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_p2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_p2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_p2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSgT1a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sg_t1a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sg_t1a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sg_t1a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSgT2a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sg_t2a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sg_t2a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sg_t2a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSgT3a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sg_t3a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sg_t3a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sg_t3a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSgT1b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sg_t1b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sg_t1b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sg_t1b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSgT2b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sg_t2b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sg_t2b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sg_t2b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSgT3b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sg_t3b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sg_t3b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sg_t3b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEsT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_es_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_es_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_es_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEsT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_es_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_es_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_es_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEsT3
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_es_t3_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_es_t3_relaxed
+	}
+	text = {
+		localization_key = lty_perks_es_t3_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSyT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sy_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sy_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sy_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSyT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sy_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sy_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sy_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSyT3
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sy_t3_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sy_t3_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sy_t3_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndI1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_i1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_i1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_i1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndI2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_i2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_i2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_i2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksAiT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ai_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ai_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ai_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksAiT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ai_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ai_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ai_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksAiT3
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ai_t3_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ai_t3_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ai_t3_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYhT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_yh_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_yh_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_yh_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYhT2a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_yh_t2a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_yh_t2a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_yh_t2a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYhT3a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_yh_t3a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_yh_t3a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_yh_t3a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYhT2b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_yh_t2b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_yh_t2b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_yh_t2b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYhT3b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_yh_t3b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_yh_t3b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_yh_t3b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksRkT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_rk_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_rk_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_rk_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksRkT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_rk_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_rk_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_rk_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksRkT3
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_rk_t3_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_rk_t3_relaxed
+	}
+	text = {
+		localization_key = lty_perks_rk_t3_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndS1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_s1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_s1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_s1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndS2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_s2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_s2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_s2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksQyT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_qy_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_qy_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_qy_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksQyT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_qy_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_qy_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_qy_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksQyT3
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_qy_t3_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_qy_t3_relaxed
+	}
+	text = {
+		localization_key = lty_perks_qy_t3_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksPtT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_pt_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_pt_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_pt_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksPtT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_pt_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_pt_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_pt_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksPtT3
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_pt_t3_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_pt_t3_relaxed
+	}
+	text = {
+		localization_key = lty_perks_pt_t3_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSlT1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sl_t1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sl_t1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sl_t1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSlT2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sl_t2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sl_t2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sl_t2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSlT3a
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sl_t3a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sl_t3a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sl_t3a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksSlT3b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_sl_t3b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_sl_t3b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_sl_t3b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndM1
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_m1_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_m1_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_m1_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksEndM2
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_end_m2_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_end_m2_relaxed
+	}
+	text = {
+		localization_key = lty_perks_end_m2_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksFinaleA
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_finale_a_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_finale_a_relaxed
+	}
+	text = {
+		localization_key = lty_perks_finale_a_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksFinaleB
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_finale_b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_finale_b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_finale_b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYmT2b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ym_t2b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ym_t2b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ym_t2b_normal
+	}
+}
+
+defined_text = {
+	name = LtyPerksYmT3b
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_perks_ym_t3b_hard
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_perks_ym_t3b_relaxed
+	}
+	text = {
+		localization_key = lty_perks_ym_t3b_normal
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4V4
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_v4_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4V4T1
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t1 }
+		localization_key = lty_bound_v4_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4V4T2a
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4_t2a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4_t2a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2a }
+		localization_key = lty_bound_v4_t2a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4V4T2b
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4_t2b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4_t2b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2b }
+		localization_key = lty_bound_v4_t2b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4V4T3a
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4_t3a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4_t3a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3a }
+		localization_key = lty_bound_v4_t3a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4V4T3b
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4_t3b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4_t3b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3b }
+		localization_key = lty_bound_v4_t3b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4EndP1
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_v4 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_p1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_v4 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_p1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_v4 }
+		localization_key = lty_bound_end_p1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingYuming
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yuming_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yuming_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_yuming_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingYmT1
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ym_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ym_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t1 }
+		localization_key = lty_bound_ym_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingYmT2a
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ym_t2a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ym_t2a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2a }
+		localization_key = lty_bound_ym_t2a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingYmT2b
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ym_t2b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ym_t2b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2b }
+		localization_key = lty_bound_ym_t2b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingYmT3a
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ym_t3a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ym_t3a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3a }
+		localization_key = lty_bound_ym_t3a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingYmT3b
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ym_t3b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ym_t3b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3b }
+		localization_key = lty_bound_ym_t3b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingEndP1
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_yuming check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_p1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_yuming check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_p1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_yuming }
+		localization_key = lty_bound_end_p1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYumingEndP2
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_yuming check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_p2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_yuming check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_p2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_yuming }
+		localization_key = lty_bound_end_p2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4jV4j
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_v4j_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_v4j_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_v4j_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4jVjT1
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_vj_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_vj_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t1 }
+		localization_key = lty_bound_vj_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4jVjT2
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_vj_t2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_vj_t2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t2 }
+		localization_key = lty_bound_vj_t2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4jVjT3a
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_vj_t3a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_vj_t3a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3a }
+		localization_key = lty_bound_vj_t3a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4jVjT3b
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_vj_t3b_hard_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_vj_t3b_hard_no_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_vj_t3b_relaxed_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_vj_t3b_relaxed_no_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_vj_t3b_normal_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b }
+		localization_key = lty_bound_vj_t3b_normal_no_aat
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitV4jEndP2
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_v4j check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_p2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_v4j check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_p2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_v4j }
+		localization_key = lty_bound_end_p2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangShiguang
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_shiguang_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_shiguang_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_shiguang_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangSgT1a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sg_t1a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sg_t1a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1a }
+		localization_key = lty_bound_sg_t1a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangSgT1b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sg_t1b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sg_t1b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1b }
+		localization_key = lty_bound_sg_t1b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangSgT2a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sg_t2a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sg_t2a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2a }
+		localization_key = lty_bound_sg_t2a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangSgT2b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sg_t2b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sg_t2b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2b }
+		localization_key = lty_bound_sg_t2b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangSgT3a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sg_t3a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sg_t3a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3a }
+		localization_key = lty_bound_sg_t3a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangSgT3b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_sg_t3b_hard_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sg_t3b_hard_no_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_sg_t3b_relaxed_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sg_t3b_relaxed_no_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_sg_t3b_normal_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b }
+		localization_key = lty_bound_sg_t3b_normal_no_aat
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangEndI1
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_shiguang check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_i1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_shiguang check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_i1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_shiguang }
+		localization_key = lty_bound_end_i1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitShiguangEndI2
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_shiguang check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_i2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_shiguang check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_i2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_shiguang }
+		localization_key = lty_bound_end_i2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitEshifuEshifu
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_eshifu_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_eshifu_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_eshifu_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitEshifuEsT1
+	text = {
+		trigger = { has_country_flag = lty_done_es_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_es_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_es_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_es_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_es_t1 }
+		localization_key = lty_bound_es_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitEshifuEsT2
+	text = {
+		trigger = { has_country_flag = lty_done_es_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_es_t2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_es_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_es_t2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_es_t2 }
+		localization_key = lty_bound_es_t2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitEshifuEsT3
+	text = {
+		trigger = { has_country_flag = lty_done_es_t3 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_es_t3_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_es_t3 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_es_t3_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_es_t3 }
+		localization_key = lty_bound_es_t3_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitEshifuEndI1
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_eshifu check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_i1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_eshifu check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_i1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_eshifu }
+		localization_key = lty_bound_end_i1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitEshifuEndI2
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_eshifu check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_i2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_eshifu check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_i2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_eshifu }
+		localization_key = lty_bound_end_i2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSanyueyuSanyueyu
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } has_offensive_war = yes }
+		localization_key = lty_bound_sanyueyu_hard_offense
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } has_war = yes }
+		localization_key = lty_bound_sanyueyu_hard_defense
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sanyueyu_hard_peace
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } has_offensive_war = yes }
+		localization_key = lty_bound_sanyueyu_relaxed_offense
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } has_war = yes }
+		localization_key = lty_bound_sanyueyu_relaxed_defense
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sanyueyu_relaxed_peace
+	}
+	text = {
+		trigger = { has_offensive_war = yes }
+		localization_key = lty_bound_sanyueyu_normal_offense
+	}
+	text = {
+		trigger = { has_war = yes }
+		localization_key = lty_bound_sanyueyu_normal_defense
+	}
+	text = {
+		localization_key = lty_bound_sanyueyu_normal_peace
+	}
+}
+
+defined_text = {
+	name = LtyTraitSanyueyuSyT1
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 check_variable = { lty_scale_factor = 0.75 } has_offensive_war = yes }
+		localization_key = lty_bound_sy_t1_hard_offense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 check_variable = { lty_scale_factor = 0.75 } has_war = yes }
+		localization_key = lty_bound_sy_t1_hard_defense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sy_t1_hard_peace
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 check_variable = { lty_scale_factor = 1.5 } has_offensive_war = yes }
+		localization_key = lty_bound_sy_t1_relaxed_offense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 check_variable = { lty_scale_factor = 1.5 } has_war = yes }
+		localization_key = lty_bound_sy_t1_relaxed_defense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sy_t1_relaxed_peace
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 has_offensive_war = yes }
+		localization_key = lty_bound_sy_t1_normal_offense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 has_war = yes }
+		localization_key = lty_bound_sy_t1_normal_defense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 }
+		localization_key = lty_bound_sy_t1_normal_peace
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSanyueyuSyT2
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 check_variable = { lty_scale_factor = 0.75 } has_offensive_war = yes }
+		localization_key = lty_bound_sy_t2_hard_offense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 check_variable = { lty_scale_factor = 0.75 } has_war = yes }
+		localization_key = lty_bound_sy_t2_hard_defense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sy_t2_hard_peace
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 check_variable = { lty_scale_factor = 1.5 } has_offensive_war = yes }
+		localization_key = lty_bound_sy_t2_relaxed_offense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 check_variable = { lty_scale_factor = 1.5 } has_war = yes }
+		localization_key = lty_bound_sy_t2_relaxed_defense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sy_t2_relaxed_peace
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 has_offensive_war = yes }
+		localization_key = lty_bound_sy_t2_normal_offense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 has_war = yes }
+		localization_key = lty_bound_sy_t2_normal_defense
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 }
+		localization_key = lty_bound_sy_t2_normal_peace
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSanyueyuSyT3
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t3 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sy_t3_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t3 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sy_t3_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t3 }
+		localization_key = lty_bound_sy_t3_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSanyueyuEndI2
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_sanyueyu check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_i2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_sanyueyu check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_i2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_sanyueyu }
+		localization_key = lty_bound_end_i2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitAiAi
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_ai_hard_gtd
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ai_hard_no_gtd
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_ai_relaxed_gtd
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ai_relaxed_no_gtd
+	}
+	text = {
+		trigger = { has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_ai_normal_gtd
+	}
+	text = {
+		localization_key = lty_bound_ai_normal_no_gtd
+	}
+}
+
+defined_text = {
+	name = LtyTraitAiAiT1
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ai_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ai_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t1 }
+		localization_key = lty_bound_ai_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitAiAiT2
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_ai_t2_hard_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ai_t2_hard_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_ai_t2_relaxed_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ai_t2_relaxed_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_ai_t2_normal_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 }
+		localization_key = lty_bound_ai_t2_normal_no_gtd
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitAiAiT3
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_ai_t3_hard_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_ai_t3_hard_no_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_ai_t3_relaxed_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_ai_t3_relaxed_no_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 has_dlc = "Arms Against Tyranny" }
+		localization_key = lty_bound_ai_t3_normal_aat
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 }
+		localization_key = lty_bound_ai_t3_normal_no_aat
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitAiEndS1
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_end_s1_hard_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_s1_hard_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_end_s1_relaxed_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_s1_relaxed_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_end_s1_normal_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai }
+		localization_key = lty_bound_end_s1_normal_no_gtd
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingYehangxing
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yehangxing_hard_lar
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yehangxing_hard_no_lar
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yehangxing_relaxed_lar
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yehangxing_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_dlc = "La Resistance" }
+		localization_key = lty_bound_yehangxing_normal_lar
+	}
+	text = {
+		localization_key = lty_bound_yehangxing_normal_no_lar
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingYhT1
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t1_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yh_t1_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t1_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yh_t1_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t1_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 }
+		localization_key = lty_bound_yh_t1_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingYhT2a
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t2a_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yh_t2a_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t2a_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yh_t2a_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t2a_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a }
+		localization_key = lty_bound_yh_t2a_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingYhT2b
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_yh_t2b_hard_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yh_t2b_hard_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_yh_t2b_relaxed_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yh_t2b_relaxed_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_yh_t2b_normal_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b }
+		localization_key = lty_bound_yh_t2b_normal_no_gtd
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingYhT3a
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t3a_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yh_t3a_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t3a_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yh_t3a_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a has_dlc = "La Resistance" }
+		localization_key = lty_bound_yh_t3a_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a }
+		localization_key = lty_bound_yh_t3a_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingYhT3b
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_yh_t3b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_yh_t3b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3b }
+		localization_key = lty_bound_yh_t3b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingEndS1
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_end_s1_hard_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_s1_hard_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_end_s1_relaxed_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_s1_relaxed_no_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing has_dlc = "Gotterdammerung" }
+		localization_key = lty_bound_end_s1_normal_gtd
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing }
+		localization_key = lty_bound_end_s1_normal_no_gtd
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitYehangxingEndS2
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_end_s2_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_s2_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_end_s2_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_s2_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing has_dlc = "La Resistance" }
+		localization_key = lty_bound_end_s2_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing }
+		localization_key = lty_bound_end_s2_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitRockRock
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_rock_hard_lar
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_rock_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_rock_relaxed_lar
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_rock_relaxed_base
+	}
+	text = {
+		trigger = { has_dlc = "La Resistance" }
+		localization_key = lty_bound_rock_normal_lar
+	}
+	text = {
+		localization_key = lty_bound_rock_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitRockRkT1
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_rk_t1_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_rk_t1_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_rk_t1_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_rk_t1_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 has_dlc = "La Resistance" }
+		localization_key = lty_bound_rk_t1_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 }
+		localization_key = lty_bound_rk_t1_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitRockRkT2
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_rk_t2_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_rk_t2_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_rk_t2_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_rk_t2_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 has_dlc = "La Resistance" }
+		localization_key = lty_bound_rk_t2_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 }
+		localization_key = lty_bound_rk_t2_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitRockRkT3
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t3 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_rk_t3_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t3 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_rk_t3_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t3 }
+		localization_key = lty_bound_rk_t3_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitRockEndS2
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_end_s2_hard_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_s2_hard_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
+		localization_key = lty_bound_end_s2_relaxed_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_s2_relaxed_no_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock has_dlc = "La Resistance" }
+		localization_key = lty_bound_end_s2_normal_lar
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock }
+		localization_key = lty_bound_end_s2_normal_no_lar
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitQuanyuQuanyu
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_quanyu_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_quanyu_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_quanyu_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitQuanyuQyT1
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_qy_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_qy_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t1 }
+		localization_key = lty_bound_qy_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitQuanyuQyT2
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_qy_t2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_qy_t2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t2 }
+		localization_key = lty_bound_qy_t2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitQuanyuQyT3
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t3 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_qy_t3_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t3 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_qy_t3_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t3 }
+		localization_key = lty_bound_qy_t3_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitQuanyuEndM1
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_quanyu check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_m1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_quanyu check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_m1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_quanyu }
+		localization_key = lty_bound_end_m1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitQuanyuEndM2
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_quanyu check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_m2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_quanyu check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_m2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_quanyu }
+		localization_key = lty_bound_end_m2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitPotianguangPotianguang
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_potianguang_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_potianguang_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_potianguang_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitPotianguangPtT1
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_pt_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_pt_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t1 }
+		localization_key = lty_bound_pt_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitPotianguangPtT2
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_pt_t2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_pt_t2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t2 }
+		localization_key = lty_bound_pt_t2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitPotianguangPtT3
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t3 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_pt_t3_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t3 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_pt_t3_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t3 }
+		localization_key = lty_bound_pt_t3_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitPotianguangEndM1
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_potianguang check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_m1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_potianguang check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_m1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_potianguang }
+		localization_key = lty_bound_end_m1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitPotianguangEndM2
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_potianguang check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_m2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_potianguang check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_m2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_potianguang }
+		localization_key = lty_bound_end_m2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorSailor
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sailor_hard_base
+	}
+	text = {
+		trigger = { check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sailor_relaxed_base
+	}
+	text = {
+		localization_key = lty_bound_sailor_normal_base
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorSlT1
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t1 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sl_t1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t1 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sl_t1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t1 }
+		localization_key = lty_bound_sl_t1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorSlT2
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t2 check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sl_t2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t2 check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sl_t2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t2 }
+		localization_key = lty_bound_sl_t2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorSlT3a
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3a check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sl_t3a_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3a check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sl_t3a_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3a }
+		localization_key = lty_bound_sl_t3a_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorSlT3b
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3b check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_sl_t3b_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3b check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_sl_t3b_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3b }
+		localization_key = lty_bound_sl_t3b_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorEndM1
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_sailor check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_m1_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_sailor check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_m1_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_sailor }
+		localization_key = lty_bound_end_m1_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = LtyTraitSailorEndM2
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_sailor check_variable = { lty_scale_factor = 0.75 } }
+		localization_key = lty_bound_end_m2_hard_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_sailor check_variable = { lty_scale_factor = 1.5 } }
+		localization_key = lty_bound_end_m2_relaxed_base
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_sailor }
+		localization_key = lty_bound_end_m2_normal_base
+	}
+	text = {
+		localization_key = ""
+	}
+}

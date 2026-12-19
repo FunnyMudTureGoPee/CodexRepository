@@ -1,0 +1,1199 @@
+# Generated events by hoi4skill
+add_namespace = lty_complete
+
+# hoi4skill_card = ev_4c87775b7519d8f5
+# hoi4skill_source = evsrc_c7cad7236847d26f
+country_event = {
+	id = lty_complete.1
+	title = lty_complete.1.t
+	desc = lty_complete.1.d
+	picture = GFX_report_event_lty_complete_events_lty_v4_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_v4_t1 has_country_flag = lty_unread_v4_t1
+	}
+
+	option = {
+		name = lty_complete.1.a
+		custom_effect_tooltip = lty_notice_v4_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_v4_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_ede4f02804ced648
+# hoi4skill_source = evsrc_87ff5cf735cd31b8
+country_event = {
+	id = lty_complete.2
+	title = lty_complete.2.t
+	desc = lty_complete.2.d
+	picture = GFX_report_event_lty_complete_events_lty_v4_t2a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_v4_t2a has_country_flag = lty_unread_v4_t2a
+	}
+
+	option = {
+		name = lty_complete.2.a
+		custom_effect_tooltip = lty_notice_v4_t2a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_v4_t2a
+		}
+	}
+}
+
+# hoi4skill_card = ev_2fea02e0ef4a2fb8
+# hoi4skill_source = evsrc_1e7a5467af588b72
+country_event = {
+	id = lty_complete.3
+	title = lty_complete.3.t
+	desc = lty_complete.3.d
+	picture = GFX_report_event_lty_complete_events_lty_v4_t3a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_v4_t3a has_country_flag = lty_unread_v4_t3a
+	}
+
+	option = {
+		name = lty_complete.3.a
+		custom_effect_tooltip = lty_notice_v4_t3a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_v4_t3a
+		}
+	}
+}
+
+# hoi4skill_card = ev_b1cf37dbb5d6e18e
+# hoi4skill_source = evsrc_e3378abb1c10aacf
+country_event = {
+	id = lty_complete.4
+	title = lty_complete.4.t
+	desc = lty_complete.4.d
+	picture = GFX_report_event_lty_complete_events_lty_v4_t2b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_v4_t2b has_country_flag = lty_unread_v4_t2b
+	}
+
+	option = {
+		name = lty_complete.4.a
+		custom_effect_tooltip = lty_notice_v4_t2b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_v4_t2b
+		}
+	}
+}
+
+# hoi4skill_card = ev_148e5d0445b293ea
+# hoi4skill_source = evsrc_ca593015178e8037
+country_event = {
+	id = lty_complete.5
+	title = lty_complete.5.t
+	desc = lty_complete.5.d
+	picture = GFX_report_event_lty_complete_events_lty_v4_t3b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_v4_t3b has_country_flag = lty_unread_v4_t3b
+	}
+
+	option = {
+		name = lty_complete.5.a
+		custom_effect_tooltip = lty_notice_v4_t3b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_v4_t3b
+		}
+	}
+}
+
+# hoi4skill_card = ev_fb28bccc38e22614
+# hoi4skill_source = evsrc_0a14662cbe6ee875
+country_event = {
+	id = lty_complete.6
+	title = lty_complete.6.t
+	desc = lty_complete.6.d
+	picture = GFX_report_event_lty_complete_events_lty_ym_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ym_t1 has_country_flag = lty_unread_ym_t1
+	}
+
+	option = {
+		name = lty_complete.6.a
+		custom_effect_tooltip = lty_notice_ym_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ym_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_4bc5c6cf84e01883
+# hoi4skill_source = evsrc_ebc57de6f26936c8
+country_event = {
+	id = lty_complete.7
+	title = lty_complete.7.t
+	desc = lty_complete.7.d
+	picture = GFX_report_event_lty_complete_events_lty_ym_t2a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ym_t2a has_country_flag = lty_unread_ym_t2a
+	}
+
+	option = {
+		name = lty_complete.7.a
+		custom_effect_tooltip = lty_notice_ym_t2a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ym_t2a
+		}
+	}
+}
+
+# hoi4skill_card = ev_f088d3629b3642db
+# hoi4skill_source = evsrc_a2efdcf4cee60be5
+country_event = {
+	id = lty_complete.8
+	title = lty_complete.8.t
+	desc = lty_complete.8.d
+	picture = GFX_report_event_lty_complete_events_lty_ym_t3a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ym_t3a has_country_flag = lty_unread_ym_t3a
+	}
+
+	option = {
+		name = lty_complete.8.a
+		custom_effect_tooltip = lty_notice_ym_t3a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ym_t3a
+		}
+	}
+}
+
+# hoi4skill_card = ev_30aab7aba7148982
+# hoi4skill_source = evsrc_df99772d030b92b3
+country_event = {
+	id = lty_complete.9
+	title = lty_complete.9.t
+	desc = lty_complete.9.d
+	picture = GFX_report_event_lty_complete_events_lty_vj_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_vj_t1 has_country_flag = lty_unread_vj_t1
+	}
+
+	option = {
+		name = lty_complete.9.a
+		custom_effect_tooltip = lty_notice_vj_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_vj_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_72ae87e80b05ec8d
+# hoi4skill_source = evsrc_132fcfa4279a80ab
+country_event = {
+	id = lty_complete.10
+	title = lty_complete.10.t
+	desc = lty_complete.10.d
+	picture = GFX_report_event_lty_complete_events_lty_vj_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_vj_t2 has_country_flag = lty_unread_vj_t2
+	}
+
+	option = {
+		name = lty_complete.10.a
+		custom_effect_tooltip = lty_notice_vj_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_vj_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_5aa40dd7710041e0
+# hoi4skill_source = evsrc_f7149855971d5793
+country_event = {
+	id = lty_complete.11
+	title = lty_complete.11.t
+	desc = lty_complete.11.d
+	picture = GFX_report_event_lty_complete_events_lty_vj_t3a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_vj_t3a has_country_flag = lty_unread_vj_t3a
+	}
+
+	option = {
+		name = lty_complete.11.a
+		custom_effect_tooltip = lty_notice_vj_t3a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_vj_t3a
+		}
+	}
+}
+
+# hoi4skill_card = ev_ee45f763218fc170
+# hoi4skill_source = evsrc_e1c9a5d780e78730
+country_event = {
+	id = lty_complete.12
+	title = lty_complete.12.t
+	desc = lty_complete.12.d
+	picture = GFX_report_event_lty_complete_events_lty_vj_t3b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_vj_t3b has_country_flag = lty_unread_vj_t3b
+	}
+
+	option = {
+		name = lty_complete.12.a
+		custom_effect_tooltip = lty_notice_vj_t3b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_vj_t3b
+		}
+	}
+}
+
+# hoi4skill_card = ev_879b0994fe281a35
+# hoi4skill_source = evsrc_b4e267b2c418e28c
+country_event = {
+	id = lty_complete.13
+	title = lty_complete.13.t
+	desc = lty_complete.13.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_p1 has_country_flag = lty_unread_end_p1
+	}
+
+	option = {
+		name = lty_complete.13.a
+		custom_effect_tooltip = lty_notice_end_p1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_p1
+		}
+	}
+}
+
+# hoi4skill_card = ev_8e962df4d19ba386
+# hoi4skill_source = evsrc_a8846657dc0229bb
+country_event = {
+	id = lty_complete.14
+	title = lty_complete.14.t
+	desc = lty_complete.14.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_p2 has_country_flag = lty_unread_end_p2
+	}
+
+	option = {
+		name = lty_complete.14.a
+		custom_effect_tooltip = lty_notice_end_p2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_p2
+		}
+	}
+}
+
+# hoi4skill_card = ev_e50874976c38b85f
+# hoi4skill_source = evsrc_cfdd54323a509db3
+country_event = {
+	id = lty_complete.15
+	title = lty_complete.15.t
+	desc = lty_complete.15.d
+	picture = GFX_report_event_lty_complete_events_lty_sg_t1a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sg_t1a has_country_flag = lty_unread_sg_t1a
+	}
+
+	option = {
+		name = lty_complete.15.a
+		custom_effect_tooltip = lty_notice_sg_t1a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sg_t1a
+		}
+	}
+}
+
+# hoi4skill_card = ev_3e94ced38e698dc7
+# hoi4skill_source = evsrc_45fde1677987634c
+country_event = {
+	id = lty_complete.16
+	title = lty_complete.16.t
+	desc = lty_complete.16.d
+	picture = GFX_report_event_lty_complete_events_lty_sg_t2a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sg_t2a has_country_flag = lty_unread_sg_t2a
+	}
+
+	option = {
+		name = lty_complete.16.a
+		custom_effect_tooltip = lty_notice_sg_t2a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sg_t2a
+		}
+	}
+}
+
+# hoi4skill_card = ev_834672e1348834c9
+# hoi4skill_source = evsrc_3cc11c2b56a603e6
+country_event = {
+	id = lty_complete.17
+	title = lty_complete.17.t
+	desc = lty_complete.17.d
+	picture = GFX_report_event_lty_complete_events_lty_sg_t3a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sg_t3a has_country_flag = lty_unread_sg_t3a
+	}
+
+	option = {
+		name = lty_complete.17.a
+		custom_effect_tooltip = lty_notice_sg_t3a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sg_t3a
+		}
+	}
+}
+
+# hoi4skill_card = ev_c72157a699cbb36e
+# hoi4skill_source = evsrc_8b9b3d55a3bfa43b
+country_event = {
+	id = lty_complete.18
+	title = lty_complete.18.t
+	desc = lty_complete.18.d
+	picture = GFX_report_event_lty_complete_events_lty_sg_t1b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sg_t1b has_country_flag = lty_unread_sg_t1b
+	}
+
+	option = {
+		name = lty_complete.18.a
+		custom_effect_tooltip = lty_notice_sg_t1b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sg_t1b
+		}
+	}
+}
+
+# hoi4skill_card = ev_fed989db07349fa6
+# hoi4skill_source = evsrc_56f003a91c838a61
+country_event = {
+	id = lty_complete.19
+	title = lty_complete.19.t
+	desc = lty_complete.19.d
+	picture = GFX_report_event_lty_complete_events_lty_sg_t2b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sg_t2b has_country_flag = lty_unread_sg_t2b
+	}
+
+	option = {
+		name = lty_complete.19.a
+		custom_effect_tooltip = lty_notice_sg_t2b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sg_t2b
+		}
+	}
+}
+
+# hoi4skill_card = ev_f532db77de6717d4
+# hoi4skill_source = evsrc_dfeed0842439f27a
+country_event = {
+	id = lty_complete.20
+	title = lty_complete.20.t
+	desc = lty_complete.20.d
+	picture = GFX_report_event_lty_complete_events_lty_sg_t3b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sg_t3b has_country_flag = lty_unread_sg_t3b
+	}
+
+	option = {
+		name = lty_complete.20.a
+		custom_effect_tooltip = lty_notice_sg_t3b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sg_t3b
+		}
+	}
+}
+
+# hoi4skill_card = ev_bbb98ecc5775fc6e
+# hoi4skill_source = evsrc_e8eccd3f38d37a16
+country_event = {
+	id = lty_complete.21
+	title = lty_complete.21.t
+	desc = lty_complete.21.d
+	picture = GFX_report_event_lty_complete_events_lty_es_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_es_t1 has_country_flag = lty_unread_es_t1
+	}
+
+	option = {
+		name = lty_complete.21.a
+		custom_effect_tooltip = lty_notice_es_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_es_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_2f3399ae35786bab
+# hoi4skill_source = evsrc_deef65421c4b2ef9
+country_event = {
+	id = lty_complete.22
+	title = lty_complete.22.t
+	desc = lty_complete.22.d
+	picture = GFX_report_event_lty_complete_events_lty_es_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_es_t2 has_country_flag = lty_unread_es_t2
+	}
+
+	option = {
+		name = lty_complete.22.a
+		custom_effect_tooltip = lty_notice_es_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_es_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_a4ac17e1a54c18e8
+# hoi4skill_source = evsrc_20578cdaf7cbb6ed
+country_event = {
+	id = lty_complete.23
+	title = lty_complete.23.t
+	desc = lty_complete.23.d
+	picture = GFX_report_event_lty_complete_events_lty_es_t3
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_es_t3 has_country_flag = lty_unread_es_t3
+	}
+
+	option = {
+		name = lty_complete.23.a
+		custom_effect_tooltip = lty_notice_es_t3_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_es_t3
+		}
+	}
+}
+
+# hoi4skill_card = ev_5dbfd60be6a1055a
+# hoi4skill_source = evsrc_b14a0dd22e9c97aa
+country_event = {
+	id = lty_complete.24
+	title = lty_complete.24.t
+	desc = lty_complete.24.d
+	picture = GFX_report_event_lty_complete_events_lty_sy_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sy_t1 has_country_flag = lty_unread_sy_t1
+	}
+
+	option = {
+		name = lty_complete.24.a
+		custom_effect_tooltip = lty_notice_sy_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sy_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_08a75140d2ce10b2
+# hoi4skill_source = evsrc_5c182e1f205127af
+country_event = {
+	id = lty_complete.25
+	title = lty_complete.25.t
+	desc = lty_complete.25.d
+	picture = GFX_report_event_lty_complete_events_lty_sy_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sy_t2 has_country_flag = lty_unread_sy_t2
+	}
+
+	option = {
+		name = lty_complete.25.a
+		custom_effect_tooltip = lty_notice_sy_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sy_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_8111b7426410385b
+# hoi4skill_source = evsrc_eb2c220e6099d87c
+country_event = {
+	id = lty_complete.26
+	title = lty_complete.26.t
+	desc = lty_complete.26.d
+	picture = GFX_report_event_lty_complete_events_lty_sy_t3
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sy_t3 has_country_flag = lty_unread_sy_t3
+	}
+
+	option = {
+		name = lty_complete.26.a
+		custom_effect_tooltip = lty_notice_sy_t3_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sy_t3
+		}
+	}
+}
+
+# hoi4skill_card = ev_2db3a15b87eeb9df
+# hoi4skill_source = evsrc_d39a380583a551f4
+country_event = {
+	id = lty_complete.27
+	title = lty_complete.27.t
+	desc = lty_complete.27.d
+	picture = GFX_report_event_lty_complete_events_lty_end_i1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_i1 has_country_flag = lty_unread_end_i1
+	}
+
+	option = {
+		name = lty_complete.27.a
+		custom_effect_tooltip = lty_notice_end_i1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_i1
+		}
+	}
+}
+
+# hoi4skill_card = ev_c0751fe88929aeaa
+# hoi4skill_source = evsrc_793025a424d0cd00
+country_event = {
+	id = lty_complete.28
+	title = lty_complete.28.t
+	desc = lty_complete.28.d
+	picture = GFX_report_event_lty_complete_events_lty_end_i2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_i2 has_country_flag = lty_unread_end_i2
+	}
+
+	option = {
+		name = lty_complete.28.a
+		custom_effect_tooltip = lty_notice_end_i2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_i2
+		}
+	}
+}
+
+# hoi4skill_card = ev_8d233b7eb748d13d
+# hoi4skill_source = evsrc_0b865920e2d01feb
+country_event = {
+	id = lty_complete.29
+	title = lty_complete.29.t
+	desc = lty_complete.29.d
+	picture = GFX_report_event_lty_complete_events_lty_ai_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ai_t1 has_country_flag = lty_unread_ai_t1
+	}
+
+	option = {
+		name = lty_complete.29.a
+		custom_effect_tooltip = lty_notice_ai_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ai_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_4d076dff98ccb92b
+# hoi4skill_source = evsrc_ff8dd455145c252b
+country_event = {
+	id = lty_complete.30
+	title = lty_complete.30.t
+	desc = lty_complete.30.d
+	picture = GFX_report_event_lty_complete_events_lty_ai_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ai_t2 has_country_flag = lty_unread_ai_t2
+	}
+
+	option = {
+		name = lty_complete.30.a
+		custom_effect_tooltip = lty_notice_ai_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ai_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_9d29f668119e977d
+# hoi4skill_source = evsrc_e1ec88b328667572
+country_event = {
+	id = lty_complete.31
+	title = lty_complete.31.t
+	desc = lty_complete.31.d
+	picture = GFX_report_event_lty_complete_events_lty_ai_t3
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ai_t3 has_country_flag = lty_unread_ai_t3
+	}
+
+	option = {
+		name = lty_complete.31.a
+		custom_effect_tooltip = lty_notice_ai_t3_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ai_t3
+		}
+	}
+}
+
+# hoi4skill_card = ev_9c96518539a98fad
+# hoi4skill_source = evsrc_fad4a8cbce4acd64
+country_event = {
+	id = lty_complete.32
+	title = lty_complete.32.t
+	desc = lty_complete.32.d
+	picture = GFX_report_event_lty_complete_events_lty_yh_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_yh_t1 has_country_flag = lty_unread_yh_t1
+	}
+
+	option = {
+		name = lty_complete.32.a
+		custom_effect_tooltip = lty_notice_yh_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_yh_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_cc1e3ad36596d69e
+# hoi4skill_source = evsrc_c3d9f1d3d303e1be
+country_event = {
+	id = lty_complete.33
+	title = lty_complete.33.t
+	desc = lty_complete.33.d
+	picture = GFX_report_event_lty_complete_events_lty_yh_t2a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_yh_t2a has_country_flag = lty_unread_yh_t2a
+	}
+
+	option = {
+		name = lty_complete.33.a
+		custom_effect_tooltip = lty_notice_yh_t2a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_yh_t2a
+		}
+	}
+}
+
+# hoi4skill_card = ev_7cb9503c08819869
+# hoi4skill_source = evsrc_8ea1f1c2662c1643
+country_event = {
+	id = lty_complete.34
+	title = lty_complete.34.t
+	desc = lty_complete.34.d
+	picture = GFX_report_event_lty_complete_events_lty_yh_t3a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_yh_t3a has_country_flag = lty_unread_yh_t3a
+	}
+
+	option = {
+		name = lty_complete.34.a
+		custom_effect_tooltip = lty_notice_yh_t3a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_yh_t3a
+		}
+	}
+}
+
+# hoi4skill_card = ev_75d35d83a6e8f9c8
+# hoi4skill_source = evsrc_4fb702f56aa7a38a
+country_event = {
+	id = lty_complete.35
+	title = lty_complete.35.t
+	desc = lty_complete.35.d
+	picture = GFX_report_event_lty_complete_events_lty_yh_t2b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_yh_t2b has_country_flag = lty_unread_yh_t2b
+	}
+
+	option = {
+		name = lty_complete.35.a
+		custom_effect_tooltip = lty_notice_yh_t2b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_yh_t2b
+		}
+	}
+}
+
+# hoi4skill_card = ev_4d3f368c5309e57b
+# hoi4skill_source = evsrc_1b9f2fba27a7fd55
+country_event = {
+	id = lty_complete.36
+	title = lty_complete.36.t
+	desc = lty_complete.36.d
+	picture = GFX_report_event_lty_complete_events_lty_yh_t3b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_yh_t3b has_country_flag = lty_unread_yh_t3b
+	}
+
+	option = {
+		name = lty_complete.36.a
+		custom_effect_tooltip = lty_notice_yh_t3b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_yh_t3b
+		}
+	}
+}
+
+# hoi4skill_card = ev_ac39f667e312d032
+# hoi4skill_source = evsrc_0eeafa332617148c
+country_event = {
+	id = lty_complete.37
+	title = lty_complete.37.t
+	desc = lty_complete.37.d
+	picture = GFX_report_event_lty_complete_events_lty_rk_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_rk_t1 has_country_flag = lty_unread_rk_t1
+	}
+
+	option = {
+		name = lty_complete.37.a
+		custom_effect_tooltip = lty_notice_rk_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_rk_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_01ac49e2e8069f94
+# hoi4skill_source = evsrc_e1f9ca9ef55a3e48
+country_event = {
+	id = lty_complete.38
+	title = lty_complete.38.t
+	desc = lty_complete.38.d
+	picture = GFX_report_event_lty_complete_events_lty_rk_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_rk_t2 has_country_flag = lty_unread_rk_t2
+	}
+
+	option = {
+		name = lty_complete.38.a
+		custom_effect_tooltip = lty_notice_rk_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_rk_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_ad2a3c77588cc868
+# hoi4skill_source = evsrc_93a0fbf597862458
+country_event = {
+	id = lty_complete.39
+	title = lty_complete.39.t
+	desc = lty_complete.39.d
+	picture = GFX_report_event_lty_complete_events_lty_rk_t3
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_rk_t3 has_country_flag = lty_unread_rk_t3
+	}
+
+	option = {
+		name = lty_complete.39.a
+		custom_effect_tooltip = lty_notice_rk_t3_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_rk_t3
+		}
+	}
+}
+
+# hoi4skill_card = ev_014676e8036eb6e6
+# hoi4skill_source = evsrc_9e5ad59ec00372ea
+country_event = {
+	id = lty_complete.40
+	title = lty_complete.40.t
+	desc = lty_complete.40.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_s1 has_country_flag = lty_unread_end_s1
+	}
+
+	option = {
+		name = lty_complete.40.a
+		custom_effect_tooltip = lty_notice_end_s1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_s1
+		}
+	}
+}
+
+# hoi4skill_card = ev_f8025f6dfd43968b
+# hoi4skill_source = evsrc_b1bdf3e3ed9c01f4
+country_event = {
+	id = lty_complete.41
+	title = lty_complete.41.t
+	desc = lty_complete.41.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_s2 has_country_flag = lty_unread_end_s2
+	}
+
+	option = {
+		name = lty_complete.41.a
+		custom_effect_tooltip = lty_notice_end_s2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_s2
+		}
+	}
+}
+
+# hoi4skill_card = ev_38912166981f44c5
+# hoi4skill_source = evsrc_0593e5536206781e
+country_event = {
+	id = lty_complete.42
+	title = lty_complete.42.t
+	desc = lty_complete.42.d
+	picture = GFX_report_event_lty_complete_events_lty_qy_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_qy_t1 has_country_flag = lty_unread_qy_t1
+	}
+
+	option = {
+		name = lty_complete.42.a
+		custom_effect_tooltip = lty_notice_qy_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_qy_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_74bc71a835ff2ff3
+# hoi4skill_source = evsrc_e4d64ed84f6f9773
+country_event = {
+	id = lty_complete.43
+	title = lty_complete.43.t
+	desc = lty_complete.43.d
+	picture = GFX_report_event_lty_complete_events_lty_qy_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_qy_t2 has_country_flag = lty_unread_qy_t2
+	}
+
+	option = {
+		name = lty_complete.43.a
+		custom_effect_tooltip = lty_notice_qy_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_qy_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_acda1de4b75aaf04
+# hoi4skill_source = evsrc_31286e6a56b64976
+country_event = {
+	id = lty_complete.44
+	title = lty_complete.44.t
+	desc = lty_complete.44.d
+	picture = GFX_report_event_lty_complete_events_lty_qy_t3
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_qy_t3 has_country_flag = lty_unread_qy_t3
+	}
+
+	option = {
+		name = lty_complete.44.a
+		custom_effect_tooltip = lty_notice_qy_t3_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_qy_t3
+		}
+	}
+}
+
+# hoi4skill_card = ev_14464b97a47439b6
+# hoi4skill_source = evsrc_74e65d9ad8ff0170
+country_event = {
+	id = lty_complete.45
+	title = lty_complete.45.t
+	desc = lty_complete.45.d
+	picture = GFX_report_event_lty_complete_events_lty_pt_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_pt_t1 has_country_flag = lty_unread_pt_t1
+	}
+
+	option = {
+		name = lty_complete.45.a
+		custom_effect_tooltip = lty_notice_pt_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_pt_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_afa0cb658a92bb2f
+# hoi4skill_source = evsrc_161ea32cbcd74082
+country_event = {
+	id = lty_complete.46
+	title = lty_complete.46.t
+	desc = lty_complete.46.d
+	picture = GFX_report_event_lty_complete_events_lty_pt_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_pt_t2 has_country_flag = lty_unread_pt_t2
+	}
+
+	option = {
+		name = lty_complete.46.a
+		custom_effect_tooltip = lty_notice_pt_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_pt_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_6c535c6a63d3f6ce
+# hoi4skill_source = evsrc_1141f2981bf95d81
+country_event = {
+	id = lty_complete.47
+	title = lty_complete.47.t
+	desc = lty_complete.47.d
+	picture = GFX_report_event_lty_complete_events_lty_pt_t3
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_pt_t3 has_country_flag = lty_unread_pt_t3
+	}
+
+	option = {
+		name = lty_complete.47.a
+		custom_effect_tooltip = lty_notice_pt_t3_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_pt_t3
+		}
+	}
+}
+
+# hoi4skill_card = ev_3b781ca4297ff223
+# hoi4skill_source = evsrc_26cb0da9b2cc2644
+country_event = {
+	id = lty_complete.48
+	title = lty_complete.48.t
+	desc = lty_complete.48.d
+	picture = GFX_report_event_lty_complete_events_lty_sl_t1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sl_t1 has_country_flag = lty_unread_sl_t1
+	}
+
+	option = {
+		name = lty_complete.48.a
+		custom_effect_tooltip = lty_notice_sl_t1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sl_t1
+		}
+	}
+}
+
+# hoi4skill_card = ev_63f831212c9140f9
+# hoi4skill_source = evsrc_17dc26e1790b9b02
+country_event = {
+	id = lty_complete.49
+	title = lty_complete.49.t
+	desc = lty_complete.49.d
+	picture = GFX_report_event_lty_complete_events_lty_sl_t2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sl_t2 has_country_flag = lty_unread_sl_t2
+	}
+
+	option = {
+		name = lty_complete.49.a
+		custom_effect_tooltip = lty_notice_sl_t2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sl_t2
+		}
+	}
+}
+
+# hoi4skill_card = ev_39baceb2ac958401
+# hoi4skill_source = evsrc_97ea1ed6d7f67aa1
+country_event = {
+	id = lty_complete.50
+	title = lty_complete.50.t
+	desc = lty_complete.50.d
+	picture = GFX_report_event_lty_complete_events_lty_sl_t3a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sl_t3a has_country_flag = lty_unread_sl_t3a
+	}
+
+	option = {
+		name = lty_complete.50.a
+		custom_effect_tooltip = lty_notice_sl_t3a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sl_t3a
+		}
+	}
+}
+
+# hoi4skill_card = ev_0d352d407d69f2ed
+# hoi4skill_source = evsrc_df3befd52a448de5
+country_event = {
+	id = lty_complete.51
+	title = lty_complete.51.t
+	desc = lty_complete.51.d
+	picture = GFX_report_event_lty_complete_events_lty_sl_t3b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_sl_t3b has_country_flag = lty_unread_sl_t3b
+	}
+
+	option = {
+		name = lty_complete.51.a
+		custom_effect_tooltip = lty_notice_sl_t3b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_sl_t3b
+		}
+	}
+}
+
+# hoi4skill_card = ev_fb8ab6d7a278c219
+# hoi4skill_source = evsrc_4ec65b6a88efb256
+country_event = {
+	id = lty_complete.52
+	title = lty_complete.52.t
+	desc = lty_complete.52.d
+	picture = GFX_report_event_lty_complete_events_lty_end_m1
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_m1 has_country_flag = lty_unread_end_m1
+	}
+
+	option = {
+		name = lty_complete.52.a
+		custom_effect_tooltip = lty_notice_end_m1_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_m1
+		}
+	}
+}
+
+# hoi4skill_card = ev_a42d1a00c9582510
+# hoi4skill_source = evsrc_15bbc965a3c64aaf
+country_event = {
+	id = lty_complete.53
+	title = lty_complete.53.t
+	desc = lty_complete.53.d
+	picture = GFX_report_event_lty_complete_events_lty_end_m2
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_end_m2 has_country_flag = lty_unread_end_m2
+	}
+
+	option = {
+		name = lty_complete.53.a
+		custom_effect_tooltip = lty_notice_end_m2_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_end_m2
+		}
+	}
+}
+
+# hoi4skill_card = ev_89352800b7dcdbe3
+# hoi4skill_source = evsrc_a36de0915c3f7b79
+country_event = {
+	id = lty_complete.54
+	title = lty_complete.54.t
+	desc = lty_complete.54.d
+	picture = GFX_report_event_lty_complete_events_lty_finale_a
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_finale_a has_country_flag = lty_unread_finale_a
+	}
+
+	option = {
+		name = lty_complete.54.a
+		custom_effect_tooltip = lty_notice_finale_a_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_finale_a
+		}
+	}
+}
+
+# hoi4skill_card = ev_7c38efea53c764d3
+# hoi4skill_source = evsrc_8aa7be49a1e536d1
+country_event = {
+	id = lty_complete.55
+	title = lty_complete.55.t
+	desc = lty_complete.55.d
+	picture = GFX_report_event_lty_complete_events_lty_finale_b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_finale_b has_country_flag = lty_unread_finale_b
+	}
+
+	option = {
+		name = lty_complete.55.a
+		custom_effect_tooltip = lty_notice_finale_b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_finale_b
+		}
+	}
+}
+
+# hoi4skill_card = ev_254d913f6f06560c
+# hoi4skill_source = evsrc_f83303480218eea8
+country_event = {
+	id = lty_complete.56
+	title = lty_complete.56.t
+	desc = lty_complete.56.d
+	picture = GFX_report_event_lty_complete_events_lty_ym_t2b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ym_t2b has_country_flag = lty_unread_ym_t2b
+	}
+
+	option = {
+		name = lty_complete.56.a
+		custom_effect_tooltip = lty_notice_ym_t2b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ym_t2b
+		}
+	}
+}
+
+# hoi4skill_card = ev_f412739162463823
+# hoi4skill_source = evsrc_f987fa0410cb3dd9
+country_event = {
+	id = lty_complete.57
+	title = lty_complete.57.t
+	desc = lty_complete.57.d
+	picture = GFX_report_event_lty_complete_events_lty_ym_t3b
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no has_country_flag = lty_done_ym_t3b has_country_flag = lty_unread_ym_t3b
+	}
+
+	option = {
+		name = lty_complete.57.a
+		custom_effect_tooltip = lty_notice_ym_t3b_tt
+		hidden_effect = {
+			clr_country_flag = lty_unread_ym_t3b
+		}
+	}
+}

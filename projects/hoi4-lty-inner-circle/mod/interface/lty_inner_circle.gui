@@ -1,0 +1,3573 @@
+guiTypes = {
+	containerWindowType = {
+		name = "lty_inner_circle_window"
+		position = { x = -520 y = -360 }
+		size = { width = 1040 height = 720 }
+		orientation = center
+		moveable = yes
+		click_to_front = yes
+		background = { name = "lty_board" spriteType = "GFX_lty_ui_board" }
+		instantTextBoxType = {
+			name = "lty_heading"
+			position = { x = 240 y = 6 }
+			font = "hoi_20b"
+			text = "lty_title"
+			format = center
+			maxWidth = 560
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_rate"
+			position = { x = 75 y = 9 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyrate"
+			format = left
+			maxWidth = 220
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_fee"
+			position = { x = 750 y = 9 }
+			font = "hoi_16mbs"
+			text = "lty_fee_text"
+			format = right
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_close"
+			position = { x = 988 y = 5 }
+			quadTextureSprite = "GFX_lty_ui_close"
+			pdx_tooltip = "lty_exit"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_s1_portrait"
+			position = { x = 23 y = 40 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.36
+			pdx_tooltip = "lty_gui_ltycardtip1"
+		}
+		instantTextBoxType = {
+			name = "lty_s1_member"
+			position = { x = 94 y = 42 }
+			font = "hoi_18mbs"
+			text = "lty_s1_name"
+			format = left
+			maxWidth = 149
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_s1_task"
+			position = { x = 94 y = 67 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltytask1"
+			format = left
+			maxWidth = 236
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_s1_time"
+			position = { x = 245 y = 44 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltydays1"
+			format = right
+			maxWidth = 90
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_s1_progress"
+			position = { x = 92 y = 100 }
+			spriteType = "GFX_lty_ui_progress"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_s1_fire"
+			position = { x = 226 y = 90 }
+			quadTextureSprite = "GFX_lty_ui_dismiss"
+			pdx_tooltip = "lty_gui_ltyremovehint"
+			clicksound = click_default
+		}
+		instantTextBoxType = {
+			name = "lty_s1_fire_label"
+			position = { x = 226 y = 94 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyremovelabel"
+			format = center
+			maxWidth = 112
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_s2_portrait"
+			position = { x = 363 y = 40 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.36
+			pdx_tooltip = "lty_gui_ltycardtip2"
+		}
+		instantTextBoxType = {
+			name = "lty_s2_member"
+			position = { x = 434 y = 42 }
+			font = "hoi_18mbs"
+			text = "lty_s2_name"
+			format = left
+			maxWidth = 149
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_s2_task"
+			position = { x = 434 y = 67 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltytask2"
+			format = left
+			maxWidth = 236
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_s2_time"
+			position = { x = 585 y = 44 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltydays2"
+			format = right
+			maxWidth = 90
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_s2_progress"
+			position = { x = 432 y = 100 }
+			spriteType = "GFX_lty_ui_progress"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_s2_fire"
+			position = { x = 566 y = 90 }
+			quadTextureSprite = "GFX_lty_ui_dismiss"
+			pdx_tooltip = "lty_gui_ltyremovehint"
+			clicksound = click_default
+		}
+		instantTextBoxType = {
+			name = "lty_s2_fire_label"
+			position = { x = 566 y = 94 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyremovelabel"
+			format = center
+			maxWidth = 112
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_s3_portrait"
+			position = { x = 703 y = 40 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.36
+			pdx_tooltip = "lty_gui_ltycardtip3"
+		}
+		instantTextBoxType = {
+			name = "lty_s3_member"
+			position = { x = 774 y = 42 }
+			font = "hoi_18mbs"
+			text = "lty_s3_name"
+			format = left
+			maxWidth = 149
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_s3_task"
+			position = { x = 774 y = 67 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltytask3"
+			format = left
+			maxWidth = 236
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_s3_time"
+			position = { x = 925 y = 44 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltydays3"
+			format = right
+			maxWidth = 90
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_s3_progress"
+			position = { x = 772 y = 100 }
+			spriteType = "GFX_lty_ui_progress"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_s3_fire"
+			position = { x = 906 y = 90 }
+			quadTextureSprite = "GFX_lty_ui_dismiss"
+			pdx_tooltip = "lty_gui_ltyremovehint"
+			clicksound = click_default
+		}
+		instantTextBoxType = {
+			name = "lty_s3_fire_label"
+			position = { x = 906 y = 94 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyremovelabel"
+			format = center
+			maxWidth = 112
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_tab_1_button"
+			position = { x = 16 y = 124 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_share"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_tab_1_light"
+			position = { x = 16 y = 124 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_tab_1_label"
+			position = { x = 16 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_1"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_tab_1_links"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_lty_ui_links_1"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_tab_2_button"
+			position = { x = 269 y = 124 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_strike"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_tab_2_light"
+			position = { x = 269 y = 124 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_tab_2_label"
+			position = { x = 269 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_2"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_tab_2_links"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_lty_ui_links_2"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_tab_3_button"
+			position = { x = 522 y = 124 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_share"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_tab_3_light"
+			position = { x = 522 y = 124 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_tab_3_label"
+			position = { x = 522 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_3"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_tab_3_links"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_lty_ui_links_3"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_tab_4_button"
+			position = { x = 775 y = 124 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_strike"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_tab_4_light"
+			position = { x = 775 y = 124 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_tab_4_label"
+			position = { x = 775 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_4"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_tab_4_links"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_lty_ui_links_4"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4_art"
+			position = { x = 135 y = 156 }
+			spriteType = "GFX_lty_medal_v4"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4_active"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4_locked"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4_done"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_v4_label"
+			position = { x = 100 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_v4"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_v4_hire"
+			position = { x = 95 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_v4_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_yuming_art"
+			position = { x = 475 y = 156 }
+			spriteType = "GFX_lty_medal_yuming"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_yuming_active"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_yuming_locked"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_yuming_done"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_yuming_label"
+			position = { x = 440 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_yuming"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_yuming_hire"
+			position = { x = 435 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_yuming_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_v4j_art"
+			position = { x = 815 y = 156 }
+			spriteType = "GFX_lty_medal_v4j"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4j_active"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4j_locked"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_v4j_done"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_v4j_label"
+			position = { x = 780 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_v4j"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_v4j_hire"
+			position = { x = 775 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_v4j_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_shiguang_art"
+			position = { x = 135 y = 156 }
+			spriteType = "GFX_lty_medal_shiguang_white"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_shiguang_active"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_shiguang_locked"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_shiguang_done"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_shiguang_label"
+			position = { x = 100 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_shiguang"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_shiguang_hire"
+			position = { x = 95 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_shiguang_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_eshifu_art"
+			position = { x = 475 y = 156 }
+			spriteType = "GFX_lty_medal_eshifu"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_eshifu_active"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_eshifu_locked"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_eshifu_done"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_eshifu_label"
+			position = { x = 440 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_eshifu"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_eshifu_hire"
+			position = { x = 435 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_eshifu_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_sanyueyu_art"
+			position = { x = 815 y = 156 }
+			spriteType = "GFX_lty_medal_sanyueyu"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_sanyueyu_active"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_sanyueyu_locked"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_sanyueyu_done"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_sanyueyu_label"
+			position = { x = 780 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_sanyueyu"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_sanyueyu_hire"
+			position = { x = 775 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_sanyueyu_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_ai_art"
+			position = { x = 135 y = 156 }
+			spriteType = "GFX_lty_medal_ai"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_ai_active"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_ai_locked"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_ai_done"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_ai_label"
+			position = { x = 100 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_ai"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_ai_hire"
+			position = { x = 95 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_ai_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_yehangxing_art"
+			position = { x = 475 y = 156 }
+			spriteType = "GFX_lty_medal_yehangxing"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_yehangxing_active"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_yehangxing_locked"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_yehangxing_done"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_yehangxing_label"
+			position = { x = 440 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_yehangxing"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_yehangxing_hire"
+			position = { x = 435 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_yehangxing_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_rock_art"
+			position = { x = 815 y = 156 }
+			spriteType = "GFX_lty_medal_rock_pink"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_rock_active"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_rock_locked"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_rock_done"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_rock_label"
+			position = { x = 780 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_rock"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_rock_hire"
+			position = { x = 775 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_rock_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_quanyu_art"
+			position = { x = 135 y = 156 }
+			spriteType = "GFX_lty_medal_quanyu"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_quanyu_active"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_quanyu_locked"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_quanyu_done"
+			position = { x = 95 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_quanyu_label"
+			position = { x = 100 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_quanyu"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_quanyu_hire"
+			position = { x = 95 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_quanyu_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_potianguang_art"
+			position = { x = 475 y = 156 }
+			spriteType = "GFX_lty_medal_potianguang"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_potianguang_active"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_potianguang_locked"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_potianguang_done"
+			position = { x = 435 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_potianguang_label"
+			position = { x = 440 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_potianguang"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_potianguang_hire"
+			position = { x = 435 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_potianguang_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_member_sailor_art"
+			position = { x = 815 y = 156 }
+			spriteType = "GFX_lty_medal_sailor"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_sailor_active"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_active_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_sailor_locked"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_locked_170"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_member_sailor_done"
+			position = { x = 775 y = 239 }
+			spriteType = "GFX_lty_ui_done_170"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_member_sailor_label"
+			position = { x = 780 y = 243 }
+			font = "hoi_16mbs"
+			text = "lty_member_sailor"
+			format = center
+			maxWidth = 160
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_member_sailor_hire"
+			position = { x = 775 y = 156 }
+			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_sailor_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_v4_t1_active_ring"
+			position = { x = 143 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t1_active_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_v4_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t1_done_ring"
+			position = { x = 143 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t1_done_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_v4_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t1_locked_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_v4_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t1_icon"
+			position = { x = 147 y = 267 }
+			spriteType = "GFX_lty_focus_v4_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewv4t1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_v4_t1_title"
+			position = { x = 75 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_v4_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t2a_active_ring"
+			position = { x = 59 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t2a_active_bar"
+			position = { x = 22 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_v4_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t2a_done_ring"
+			position = { x = 59 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t2a_done_bar"
+			position = { x = 22 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_v4_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t2a_locked_bar"
+			position = { x = 22 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_v4_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t2a_icon"
+			position = { x = 63 y = 352 }
+			spriteType = "GFX_lty_focus_v4_t2a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewv4t2a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_v4_t2a_title"
+			position = { x = 25 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_v4_t2a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t3a_active_ring"
+			position = { x = 59 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t3a_active_bar"
+			position = { x = 22 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_v4_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t3a_done_ring"
+			position = { x = 59 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t3a_done_bar"
+			position = { x = 22 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_v4_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t3a_locked_bar"
+			position = { x = 22 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_v4_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t3a_icon"
+			position = { x = 63 y = 437 }
+			spriteType = "GFX_lty_focus_v4_t3a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewv4t3a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_v4_t3a_title"
+			position = { x = 25 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_v4_t3a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t2b_active_ring"
+			position = { x = 227 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t2b_active_bar"
+			position = { x = 190 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_v4_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t2b_done_ring"
+			position = { x = 227 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t2b_done_bar"
+			position = { x = 190 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_v4_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t2b_locked_bar"
+			position = { x = 190 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_v4_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t2b_icon"
+			position = { x = 231 y = 352 }
+			spriteType = "GFX_lty_focus_v4_t2b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewv4t2b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_v4_t2b_title"
+			position = { x = 193 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_v4_t2b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t3b_active_ring"
+			position = { x = 227 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t3b_active_bar"
+			position = { x = 190 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_v4_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t3b_done_ring"
+			position = { x = 227 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_v4_t3b_done_bar"
+			position = { x = 190 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_v4_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t3b_locked_bar"
+			position = { x = 190 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_v4_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_v4_t3b_icon"
+			position = { x = 231 y = 437 }
+			spriteType = "GFX_lty_focus_v4_t3b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewv4t3b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_v4_t3b_title"
+			position = { x = 193 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_v4_t3b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t1_active_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t1_active_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_ym_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t1_done_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t1_done_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_ym_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t1_locked_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_ym_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t1_icon"
+			position = { x = 487 y = 267 }
+			spriteType = "GFX_lty_focus_ym_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewymt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ym_t1_title"
+			position = { x = 415 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_ym_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t2a_active_ring"
+			position = { x = 399 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t2a_active_bar"
+			position = { x = 362 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_ym_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t2a_done_ring"
+			position = { x = 399 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t2a_done_bar"
+			position = { x = 362 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_ym_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t2a_locked_bar"
+			position = { x = 362 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_ym_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t2a_icon"
+			position = { x = 403 y = 352 }
+			spriteType = "GFX_lty_focus_ym_t2a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewymt2a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ym_t2a_title"
+			position = { x = 365 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_ym_t2a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t3a_active_ring"
+			position = { x = 399 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t3a_active_bar"
+			position = { x = 362 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_ym_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t3a_done_ring"
+			position = { x = 399 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t3a_done_bar"
+			position = { x = 362 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_ym_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t3a_locked_bar"
+			position = { x = 362 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_ym_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t3a_icon"
+			position = { x = 403 y = 437 }
+			spriteType = "GFX_lty_focus_ym_t3a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewymt3a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ym_t3a_title"
+			position = { x = 365 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_ym_t3a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t1_active_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t1_active_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_vj_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t1_done_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t1_done_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_vj_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t1_locked_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_vj_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t1_icon"
+			position = { x = 827 y = 267 }
+			spriteType = "GFX_lty_focus_vj_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewvjt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_vj_t1_title"
+			position = { x = 755 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_vj_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t2_active_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t2_active_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_vj_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t2_done_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t2_done_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_vj_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t2_locked_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_vj_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t2_icon"
+			position = { x = 827 y = 352 }
+			spriteType = "GFX_lty_focus_vj_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewvjt2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_vj_t2_title"
+			position = { x = 755 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_vj_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t3a_active_ring"
+			position = { x = 739 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t3a_active_bar"
+			position = { x = 702 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_vj_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t3a_done_ring"
+			position = { x = 739 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t3a_done_bar"
+			position = { x = 702 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_vj_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t3a_locked_bar"
+			position = { x = 702 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_vj_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t3a_icon"
+			position = { x = 743 y = 437 }
+			spriteType = "GFX_lty_focus_vj_t3a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewvjt3a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_vj_t3a_title"
+			position = { x = 705 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_vj_t3a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t3b_active_ring"
+			position = { x = 907 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t3b_active_bar"
+			position = { x = 870 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_vj_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t3b_done_ring"
+			position = { x = 907 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_vj_t3b_done_bar"
+			position = { x = 870 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_vj_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t3b_locked_bar"
+			position = { x = 870 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_vj_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_vj_t3b_icon"
+			position = { x = 911 y = 437 }
+			spriteType = "GFX_lty_focus_vj_t3b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewvjt3b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_vj_t3b_title"
+			position = { x = 873 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_vj_t3b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p1_active_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p1_active_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_p1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_p1_done_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p1_done_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_p1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_p1_locked_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_p1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_p1_icon"
+			position = { x = 315 y = 529 }
+			spriteType = "GFX_lty_focus_end_p1"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewendp1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_p1_title"
+			position = { x = 241 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_p1"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p2_active_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p2_active_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_p2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_p2_done_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p2_done_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_p2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_p2_locked_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_p2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_p2_icon"
+			position = { x = 655 y = 529 }
+			spriteType = "GFX_lty_focus_end_p2"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewendp2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_p2_title"
+			position = { x = 581 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_p2"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t1a_active_ring"
+			position = { x = 59 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t1a_active_bar"
+			position = { x = 22 y = 323 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sg_t1a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t1a_done_ring"
+			position = { x = 59 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t1a_done_bar"
+			position = { x = 22 y = 323 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sg_t1a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t1a_locked_bar"
+			position = { x = 22 y = 323 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sg_t1a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t1a_icon"
+			position = { x = 63 y = 267 }
+			spriteType = "GFX_lty_focus_sg_t1a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsgt1a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sg_t1a_title"
+			position = { x = 25 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_sg_t1a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t2a_active_ring"
+			position = { x = 59 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t2a_active_bar"
+			position = { x = 22 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sg_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t2a_done_ring"
+			position = { x = 59 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t2a_done_bar"
+			position = { x = 22 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sg_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t2a_locked_bar"
+			position = { x = 22 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sg_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t2a_icon"
+			position = { x = 63 y = 352 }
+			spriteType = "GFX_lty_focus_sg_t2a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsgt2a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sg_t2a_title"
+			position = { x = 25 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_sg_t2a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t3a_active_ring"
+			position = { x = 59 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t3a_active_bar"
+			position = { x = 22 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sg_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t3a_done_ring"
+			position = { x = 59 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t3a_done_bar"
+			position = { x = 22 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sg_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t3a_locked_bar"
+			position = { x = 22 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sg_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t3a_icon"
+			position = { x = 63 y = 437 }
+			spriteType = "GFX_lty_focus_sg_t3a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsgt3a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sg_t3a_title"
+			position = { x = 25 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_sg_t3a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t1b_active_ring"
+			position = { x = 227 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t1b_active_bar"
+			position = { x = 190 y = 323 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sg_t1b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t1b_done_ring"
+			position = { x = 227 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t1b_done_bar"
+			position = { x = 190 y = 323 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sg_t1b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t1b_locked_bar"
+			position = { x = 190 y = 323 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sg_t1b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t1b_icon"
+			position = { x = 231 y = 267 }
+			spriteType = "GFX_lty_focus_sg_t1b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsgt1b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sg_t1b_title"
+			position = { x = 193 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_sg_t1b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t2b_active_ring"
+			position = { x = 227 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t2b_active_bar"
+			position = { x = 190 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sg_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t2b_done_ring"
+			position = { x = 227 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t2b_done_bar"
+			position = { x = 190 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sg_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t2b_locked_bar"
+			position = { x = 190 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sg_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t2b_icon"
+			position = { x = 231 y = 352 }
+			spriteType = "GFX_lty_focus_sg_t2b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsgt2b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sg_t2b_title"
+			position = { x = 193 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_sg_t2b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t3b_active_ring"
+			position = { x = 227 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t3b_active_bar"
+			position = { x = 190 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sg_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t3b_done_ring"
+			position = { x = 227 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sg_t3b_done_bar"
+			position = { x = 190 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sg_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t3b_locked_bar"
+			position = { x = 190 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sg_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_sg_t3b_icon"
+			position = { x = 231 y = 437 }
+			spriteType = "GFX_lty_focus_sg_t3b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsgt3b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sg_t3b_title"
+			position = { x = 193 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_sg_t3b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t1_active_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t1_active_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_es_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t1_done_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t1_done_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_es_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t1_locked_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_es_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t1_icon"
+			position = { x = 487 y = 267 }
+			spriteType = "GFX_lty_focus_es_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewest1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_es_t1_title"
+			position = { x = 415 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_es_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t2_active_ring"
+			position = { x = 483 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t2_active_bar"
+			position = { x = 412 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_es_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t2_done_ring"
+			position = { x = 483 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t2_done_bar"
+			position = { x = 412 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_es_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t2_locked_bar"
+			position = { x = 412 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_es_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t2_icon"
+			position = { x = 487 y = 352 }
+			spriteType = "GFX_lty_focus_es_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewest2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_es_t2_title"
+			position = { x = 415 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_es_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t3_active_ring"
+			position = { x = 483 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t3_active_bar"
+			position = { x = 412 y = 493 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_es_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t3_done_ring"
+			position = { x = 483 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_es_t3_done_bar"
+			position = { x = 412 y = 493 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_es_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t3_locked_bar"
+			position = { x = 412 y = 493 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_es_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_es_t3_icon"
+			position = { x = 487 y = 437 }
+			spriteType = "GFX_lty_focus_es_t3"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewest3"
+		}
+		instantTextBoxType = {
+			name = "lty_node_es_t3_title"
+			position = { x = 415 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_es_t3"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t1_active_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t1_active_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_sy_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t1_done_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t1_done_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_sy_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t1_locked_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_sy_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t1_icon"
+			position = { x = 827 y = 267 }
+			spriteType = "GFX_lty_focus_sy_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsyt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sy_t1_title"
+			position = { x = 755 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_sy_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t2_active_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t2_active_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_sy_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t2_done_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t2_done_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_sy_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t2_locked_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_sy_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t2_icon"
+			position = { x = 827 y = 352 }
+			spriteType = "GFX_lty_focus_sy_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsyt2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sy_t2_title"
+			position = { x = 755 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_sy_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t3_active_ring"
+			position = { x = 823 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t3_active_bar"
+			position = { x = 752 y = 493 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_sy_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t3_done_ring"
+			position = { x = 823 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sy_t3_done_bar"
+			position = { x = 752 y = 493 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_sy_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t3_locked_bar"
+			position = { x = 752 y = 493 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_sy_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_sy_t3_icon"
+			position = { x = 827 y = 437 }
+			spriteType = "GFX_lty_focus_sy_t3"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewsyt3"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sy_t3_title"
+			position = { x = 755 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_sy_t3"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i1_active_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i1_active_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_i1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_i1_done_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i1_done_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_i1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_i1_locked_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_i1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_i1_icon"
+			position = { x = 315 y = 529 }
+			spriteType = "GFX_lty_focus_end_i1"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewendi1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_i1_title"
+			position = { x = 241 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_i1"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i2_active_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i2_active_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_i2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_i2_done_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i2_done_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_i2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_i2_locked_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_i2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_i2_icon"
+			position = { x = 655 y = 529 }
+			spriteType = "GFX_lty_focus_end_i2"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewendi2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_i2_title"
+			position = { x = 581 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_i2"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t1_active_ring"
+			position = { x = 143 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t1_active_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_ai_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t1_done_ring"
+			position = { x = 143 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t1_done_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_ai_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t1_locked_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_ai_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t1_icon"
+			position = { x = 147 y = 267 }
+			spriteType = "GFX_lty_focus_ai_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewait1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ai_t1_title"
+			position = { x = 75 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_ai_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t2_active_ring"
+			position = { x = 143 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t2_active_bar"
+			position = { x = 72 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_ai_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t2_done_ring"
+			position = { x = 143 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t2_done_bar"
+			position = { x = 72 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_ai_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t2_locked_bar"
+			position = { x = 72 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_ai_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t2_icon"
+			position = { x = 147 y = 352 }
+			spriteType = "GFX_lty_focus_ai_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewait2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ai_t2_title"
+			position = { x = 75 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_ai_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t3_active_ring"
+			position = { x = 143 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t3_active_bar"
+			position = { x = 72 y = 493 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_ai_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t3_done_ring"
+			position = { x = 143 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ai_t3_done_bar"
+			position = { x = 72 y = 493 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_ai_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t3_locked_bar"
+			position = { x = 72 y = 493 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_ai_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_ai_t3_icon"
+			position = { x = 147 y = 437 }
+			spriteType = "GFX_lty_focus_ai_t3"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewait3"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ai_t3_title"
+			position = { x = 75 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_ai_t3"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t1_active_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t1_active_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_yh_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t1_done_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t1_done_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_yh_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t1_locked_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_yh_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t1_icon"
+			position = { x = 487 y = 267 }
+			spriteType = "GFX_lty_focus_yh_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewyht1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_yh_t1_title"
+			position = { x = 415 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_yh_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t2a_active_ring"
+			position = { x = 567 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t2a_active_bar"
+			position = { x = 530 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_yh_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t2a_done_ring"
+			position = { x = 567 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t2a_done_bar"
+			position = { x = 530 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_yh_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t2a_locked_bar"
+			position = { x = 530 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_yh_t2a_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t2a_icon"
+			position = { x = 571 y = 352 }
+			spriteType = "GFX_lty_focus_yh_t2a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewyht2a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_yh_t2a_title"
+			position = { x = 533 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_yh_t2a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t3a_active_ring"
+			position = { x = 567 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t3a_active_bar"
+			position = { x = 530 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_yh_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t3a_done_ring"
+			position = { x = 567 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t3a_done_bar"
+			position = { x = 530 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_yh_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t3a_locked_bar"
+			position = { x = 530 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_yh_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t3a_icon"
+			position = { x = 571 y = 437 }
+			spriteType = "GFX_lty_focus_yh_t3a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewyht3a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_yh_t3a_title"
+			position = { x = 533 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_yh_t3a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t2b_active_ring"
+			position = { x = 399 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t2b_active_bar"
+			position = { x = 362 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_yh_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t2b_done_ring"
+			position = { x = 399 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t2b_done_bar"
+			position = { x = 362 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_yh_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t2b_locked_bar"
+			position = { x = 362 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_yh_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t2b_icon"
+			position = { x = 403 y = 352 }
+			spriteType = "GFX_lty_focus_yh_t2b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewyht2b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_yh_t2b_title"
+			position = { x = 365 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_yh_t2b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t3b_active_ring"
+			position = { x = 399 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t3b_active_bar"
+			position = { x = 362 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_yh_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t3b_done_ring"
+			position = { x = 399 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_yh_t3b_done_bar"
+			position = { x = 362 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_yh_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t3b_locked_bar"
+			position = { x = 362 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_yh_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_yh_t3b_icon"
+			position = { x = 403 y = 437 }
+			spriteType = "GFX_lty_focus_yh_t3b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewyht3b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_yh_t3b_title"
+			position = { x = 365 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_yh_t3b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t1_active_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t1_active_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_rk_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t1_done_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t1_done_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_rk_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t1_locked_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_rk_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t1_icon"
+			position = { x = 827 y = 267 }
+			spriteType = "GFX_lty_focus_rk_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewrkt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_rk_t1_title"
+			position = { x = 755 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_rk_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t2_active_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t2_active_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_rk_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t2_done_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t2_done_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_rk_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t2_locked_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_rk_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t2_icon"
+			position = { x = 827 y = 352 }
+			spriteType = "GFX_lty_focus_rk_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewrkt2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_rk_t2_title"
+			position = { x = 755 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_rk_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t3_active_ring"
+			position = { x = 823 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t3_active_bar"
+			position = { x = 752 y = 493 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_rk_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t3_done_ring"
+			position = { x = 823 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_rk_t3_done_bar"
+			position = { x = 752 y = 493 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_rk_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t3_locked_bar"
+			position = { x = 752 y = 493 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_rk_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_rk_t3_icon"
+			position = { x = 827 y = 437 }
+			spriteType = "GFX_lty_focus_rk_t3"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewrkt3"
+		}
+		instantTextBoxType = {
+			name = "lty_node_rk_t3_title"
+			position = { x = 755 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_rk_t3"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s1_active_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s1_active_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_s1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_s1_done_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s1_done_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_s1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_s1_locked_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_s1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_s1_icon"
+			position = { x = 315 y = 529 }
+			spriteType = "GFX_lty_focus_end_s1"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewends1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_s1_title"
+			position = { x = 241 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_s1"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s2_active_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s2_active_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_s2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_s2_done_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s2_done_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_s2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_s2_locked_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_s2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_s2_icon"
+			position = { x = 655 y = 529 }
+			spriteType = "GFX_lty_focus_end_s2"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewends2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_s2_title"
+			position = { x = 581 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_s2"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t1_active_ring"
+			position = { x = 143 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t1_active_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_qy_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t1_done_ring"
+			position = { x = 143 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t1_done_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_qy_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t1_locked_bar"
+			position = { x = 72 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_qy_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t1_icon"
+			position = { x = 147 y = 267 }
+			spriteType = "GFX_lty_focus_qy_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewqyt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_qy_t1_title"
+			position = { x = 75 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_qy_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t2_active_ring"
+			position = { x = 143 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t2_active_bar"
+			position = { x = 72 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_qy_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t2_done_ring"
+			position = { x = 143 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t2_done_bar"
+			position = { x = 72 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_qy_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t2_locked_bar"
+			position = { x = 72 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_qy_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t2_icon"
+			position = { x = 147 y = 352 }
+			spriteType = "GFX_lty_focus_qy_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewqyt2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_qy_t2_title"
+			position = { x = 75 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_qy_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t3_active_ring"
+			position = { x = 143 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t3_active_bar"
+			position = { x = 72 y = 493 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_qy_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t3_done_ring"
+			position = { x = 143 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_qy_t3_done_bar"
+			position = { x = 72 y = 493 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_qy_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t3_locked_bar"
+			position = { x = 72 y = 493 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_qy_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_qy_t3_icon"
+			position = { x = 147 y = 437 }
+			spriteType = "GFX_lty_focus_qy_t3"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewqyt3"
+		}
+		instantTextBoxType = {
+			name = "lty_node_qy_t3_title"
+			position = { x = 75 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_qy_t3"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t1_active_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t1_active_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_pt_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t1_done_ring"
+			position = { x = 483 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t1_done_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_pt_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t1_locked_bar"
+			position = { x = 412 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_pt_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t1_icon"
+			position = { x = 487 y = 267 }
+			spriteType = "GFX_lty_focus_pt_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewptt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_pt_t1_title"
+			position = { x = 415 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_pt_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t2_active_ring"
+			position = { x = 483 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t2_active_bar"
+			position = { x = 412 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_pt_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t2_done_ring"
+			position = { x = 483 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t2_done_bar"
+			position = { x = 412 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_pt_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t2_locked_bar"
+			position = { x = 412 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_pt_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t2_icon"
+			position = { x = 487 y = 352 }
+			spriteType = "GFX_lty_focus_pt_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewptt2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_pt_t2_title"
+			position = { x = 415 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_pt_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t3_active_ring"
+			position = { x = 483 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t3_active_bar"
+			position = { x = 412 y = 493 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_pt_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t3_done_ring"
+			position = { x = 483 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_pt_t3_done_bar"
+			position = { x = 412 y = 493 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_pt_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t3_locked_bar"
+			position = { x = 412 y = 493 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_pt_t3_tt"
+		}
+		iconType = {
+			name = "lty_node_pt_t3_icon"
+			position = { x = 487 y = 437 }
+			spriteType = "GFX_lty_focus_pt_t3"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewptt3"
+		}
+		instantTextBoxType = {
+			name = "lty_node_pt_t3_title"
+			position = { x = 415 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_pt_t3"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t1_active_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t1_active_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_sl_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t1_done_ring"
+			position = { x = 823 y = 263 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t1_done_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_sl_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t1_locked_bar"
+			position = { x = 752 y = 323 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_sl_t1_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t1_icon"
+			position = { x = 827 y = 267 }
+			spriteType = "GFX_lty_focus_sl_t1"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewslt1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sl_t1_title"
+			position = { x = 755 y = 328 }
+			font = "hoi_16mbs"
+			text = "lty_sl_t1"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t2_active_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t2_active_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_active_216"
+			pdx_tooltip = "lty_node_sl_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t2_done_ring"
+			position = { x = 823 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t2_done_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_done_216"
+			pdx_tooltip = "lty_node_sl_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t2_locked_bar"
+			position = { x = 752 y = 408 }
+			spriteType = "GFX_lty_ui_locked_216"
+			pdx_tooltip = "lty_node_sl_t2_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t2_icon"
+			position = { x = 827 y = 352 }
+			spriteType = "GFX_lty_focus_sl_t2"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewslt2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sl_t2_title"
+			position = { x = 755 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_sl_t2"
+			format = center
+			maxWidth = 210
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t3a_active_ring"
+			position = { x = 739 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t3a_active_bar"
+			position = { x = 702 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sl_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t3a_done_ring"
+			position = { x = 739 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t3a_done_bar"
+			position = { x = 702 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sl_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t3a_locked_bar"
+			position = { x = 702 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sl_t3a_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t3a_icon"
+			position = { x = 743 y = 437 }
+			spriteType = "GFX_lty_focus_sl_t3a"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewslt3a"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sl_t3a_title"
+			position = { x = 705 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_sl_t3a_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t3b_active_ring"
+			position = { x = 907 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t3b_active_bar"
+			position = { x = 870 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_sl_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t3b_done_ring"
+			position = { x = 907 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_sl_t3b_done_bar"
+			position = { x = 870 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_sl_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t3b_locked_bar"
+			position = { x = 870 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_sl_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_sl_t3b_icon"
+			position = { x = 911 y = 437 }
+			spriteType = "GFX_lty_focus_sl_t3b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewslt3b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_sl_t3b_title"
+			position = { x = 873 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_sl_t3b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m1_active_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m1_active_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_m1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_m1_done_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m1_done_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_m1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_m1_locked_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_m1_tt"
+		}
+		iconType = {
+			name = "lty_node_end_m1_icon"
+			position = { x = 315 y = 529 }
+			spriteType = "GFX_lty_focus_end_m1"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewendm1"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_m1_title"
+			position = { x = 241 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_m1"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m2_active_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m2_active_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_active_224"
+			pdx_tooltip = "lty_node_end_m2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_m2_done_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m2_done_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_done_224"
+			pdx_tooltip = "lty_node_end_m2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_m2_locked_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_locked_224"
+			pdx_tooltip = "lty_node_end_m2_tt"
+		}
+		iconType = {
+			name = "lty_node_end_m2_icon"
+			position = { x = 655 y = 529 }
+			spriteType = "GFX_lty_focus_end_m2"
+			scale = 0.778
+			pdx_tooltip = "lty_gui_ltyreviewendm2"
+		}
+		instantTextBoxType = {
+			name = "lty_node_end_m2_title"
+			position = { x = 581 y = 594 }
+			font = "hoi_16mbs"
+			text = "lty_end_m2"
+			format = center
+			maxWidth = 218
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_a_active_ring"
+			position = { x = 223 y = 622 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_a_active_bar"
+			position = { x = 116 y = 685 }
+			spriteType = "GFX_lty_ui_active_288"
+			pdx_tooltip = "lty_node_finale_a_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_a_done_ring"
+			position = { x = 223 y = 622 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_a_done_bar"
+			position = { x = 116 y = 685 }
+			spriteType = "GFX_lty_ui_done_288"
+			pdx_tooltip = "lty_node_finale_a_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_a_ready_ring"
+			position = { x = 223 y = 622 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_a_ready_bar"
+			position = { x = 116 y = 685 }
+			spriteType = "GFX_lty_ui_ready_288"
+			pdx_tooltip = "lty_node_finale_a_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_a_locked_bar"
+			position = { x = 116 y = 685 }
+			spriteType = "GFX_lty_ui_locked_288"
+			pdx_tooltip = "lty_node_finale_a_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_a_icon"
+			position = { x = 224 y = 623 }
+			spriteType = "GFX_lty_focus_finale_a"
+			scale = 0.8
+			pdx_tooltip = "lty_gui_ltyreviewfinalea"
+		}
+		instantTextBoxType = {
+			name = "lty_node_finale_a_title"
+			position = { x = 119 y = 690 }
+			font = "hoi_16mbs"
+			text = "lty_finale_a"
+			format = center
+			maxWidth = 282
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_finale_a_pick"
+			position = { x = 116 y = 623 }
+			quadTextureSprite = "GFX_lty_ui_pick_finale"
+			pdx_tooltip = "lty_node_finale_a_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_finale_b_active_ring"
+			position = { x = 743 y = 622 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_b_active_bar"
+			position = { x = 636 y = 685 }
+			spriteType = "GFX_lty_ui_active_288"
+			pdx_tooltip = "lty_node_finale_b_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_b_done_ring"
+			position = { x = 743 y = 622 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_b_done_bar"
+			position = { x = 636 y = 685 }
+			spriteType = "GFX_lty_ui_done_288"
+			pdx_tooltip = "lty_node_finale_b_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_b_ready_ring"
+			position = { x = 743 y = 622 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_finale_b_ready_bar"
+			position = { x = 636 y = 685 }
+			spriteType = "GFX_lty_ui_ready_288"
+			pdx_tooltip = "lty_node_finale_b_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_b_locked_bar"
+			position = { x = 636 y = 685 }
+			spriteType = "GFX_lty_ui_locked_288"
+			pdx_tooltip = "lty_node_finale_b_tt"
+		}
+		iconType = {
+			name = "lty_node_finale_b_icon"
+			position = { x = 744 y = 623 }
+			spriteType = "GFX_lty_focus_finale_b"
+			scale = 0.8
+			pdx_tooltip = "lty_gui_ltyreviewfinaleb"
+		}
+		instantTextBoxType = {
+			name = "lty_node_finale_b_title"
+			position = { x = 639 y = 690 }
+			font = "hoi_16mbs"
+			text = "lty_finale_b"
+			format = center
+			maxWidth = 282
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_finale_b_pick"
+			position = { x = 636 y = 623 }
+			quadTextureSprite = "GFX_lty_ui_pick_finale"
+			pdx_tooltip = "lty_node_finale_b_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_ym_t2b_active_ring"
+			position = { x = 567 y = 348 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t2b_active_bar"
+			position = { x = 530 y = 408 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_ym_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t2b_done_ring"
+			position = { x = 567 y = 348 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t2b_done_bar"
+			position = { x = 530 y = 408 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_ym_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t2b_locked_bar"
+			position = { x = 530 y = 408 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_ym_t2b_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t2b_icon"
+			position = { x = 571 y = 352 }
+			spriteType = "GFX_lty_focus_ym_t2b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewymt2b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ym_t2b_title"
+			position = { x = 533 y = 413 }
+			font = "hoi_16mbs"
+			text = "lty_ym_t2b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t3b_active_ring"
+			position = { x = 567 y = 433 }
+			spriteType = "GFX_lty_ui_active_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t3b_active_bar"
+			position = { x = 530 y = 493 }
+			spriteType = "GFX_lty_ui_active_148"
+			pdx_tooltip = "lty_node_ym_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t3b_done_ring"
+			position = { x = 567 y = 433 }
+			spriteType = "GFX_lty_ui_done_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_ym_t3b_done_bar"
+			position = { x = 530 y = 493 }
+			spriteType = "GFX_lty_ui_done_148"
+			pdx_tooltip = "lty_node_ym_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t3b_locked_bar"
+			position = { x = 530 y = 493 }
+			spriteType = "GFX_lty_ui_locked_148"
+			pdx_tooltip = "lty_node_ym_t3b_tt"
+		}
+		iconType = {
+			name = "lty_node_ym_t3b_icon"
+			position = { x = 571 y = 437 }
+			spriteType = "GFX_lty_focus_ym_t3b"
+			scale = 0.734
+			pdx_tooltip = "lty_gui_ltyreviewymt3b"
+		}
+		instantTextBoxType = {
+			name = "lty_node_ym_t3b_title"
+			position = { x = 533 y = 498 }
+			font = "hoi_16mbs"
+			text = "lty_ym_t3b_small"
+			format = center
+			maxWidth = 142
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_end_title"
+			position = { x = 419 y = 641 }
+			font = "hoi_20b"
+			text = "lty_finale_caption"
+			format = center
+			maxWidth = 202
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_end_time"
+			position = { x = 407 y = 673 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyfinalestatus"
+			format = center
+			maxWidth = 226
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+	}
+}

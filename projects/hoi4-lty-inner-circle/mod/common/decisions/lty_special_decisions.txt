@@ -1,0 +1,138 @@
+lty_airwaves = {
+	lty_public_relief_hardcore = {
+		icon = lty_v4_t3a
+		visible = {
+			is_ai = no
+			has_country_flag = lty_public_relief_unlocked
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		available = {
+			is_ai = no
+		}
+		ai_will_do = { base = 0 }
+		cancel_trigger = { is_ai = yes }
+		cost = 35
+		days_remove = 60
+		days_re_enable = 180
+		fire_only_once = no
+		modifier = {
+			stability_factor = 0.0375
+			industrial_capacity_factory = 0.0375
+		}
+	}
+	lty_public_relief_relaxed = {
+		icon = lty_v4_t3a
+		visible = {
+			is_ai = no
+			has_country_flag = lty_public_relief_unlocked
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		available = {
+			is_ai = no
+		}
+		ai_will_do = { base = 0 }
+		cancel_trigger = { is_ai = yes }
+		cost = 35
+		days_remove = 60
+		days_re_enable = 180
+		fire_only_once = no
+		modifier = {
+			stability_factor = 0.075
+			industrial_capacity_factory = 0.075
+		}
+	}
+	lty_public_relief = {
+		icon = lty_v4_t3a
+		visible = {
+			is_ai = no
+			has_country_flag = lty_public_relief_unlocked
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		available = {
+			is_ai = no
+		}
+		ai_will_do = { base = 0 }
+		cancel_trigger = { is_ai = yes }
+		cost = 35
+		days_remove = 60
+		days_re_enable = 180
+		fire_only_once = no
+		modifier = {
+			stability_factor = 0.05
+			industrial_capacity_factory = 0.05
+		}
+	}
+	lty_cultural_offensive_hardcore = {
+		icon = lty_end_s2
+		visible = {
+			is_ai = no
+			has_country_flag = lty_cultural_offensive_unlocked
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		available = {
+			is_ai = no
+		}
+		ai_will_do = { base = 0 }
+		cancel_trigger = { is_ai = yes }
+		cost = 35
+		days_remove = 60
+		days_re_enable = 180
+		fire_only_once = no
+		modifier = {
+			resistance_growth_on_our_occupied_states = 0.15
+			compliance_growth_on_our_occupied_states = -0.15
+		}
+	}
+	lty_cultural_offensive_relaxed = {
+		icon = lty_end_s2
+		visible = {
+			is_ai = no
+			has_country_flag = lty_cultural_offensive_unlocked
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		available = {
+			is_ai = no
+		}
+		ai_will_do = { base = 0 }
+		cancel_trigger = { is_ai = yes }
+		cost = 35
+		days_remove = 60
+		days_re_enable = 180
+		fire_only_once = no
+		modifier = {
+			resistance_growth_on_our_occupied_states = 0.3
+			compliance_growth_on_our_occupied_states = -0.3
+		}
+	}
+	lty_cultural_offensive = {
+		icon = lty_end_s2
+		visible = {
+			is_ai = no
+			has_country_flag = lty_cultural_offensive_unlocked
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		available = {
+			is_ai = no
+		}
+		ai_will_do = { base = 0 }
+		cancel_trigger = { is_ai = yes }
+		cost = 35
+		days_remove = 60
+		days_re_enable = 180
+		fire_only_once = no
+		modifier = {
+			resistance_growth_on_our_occupied_states = 0.2
+			compliance_growth_on_our_occupied_states = -0.2
+		}
+	}
+}

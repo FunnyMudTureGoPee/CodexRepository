@@ -1,0 +1,277 @@
+{
+  "v4_t1": {
+    "title": "The Cabinet Secretariat",
+    "desc": "As the business of state grows more complex, files pile up while ministries argue over whose desk they belong on. We have put a meticulous traditionalist in charge of a secretariat reporting directly to the cabinet. The clerks grumble about her strict filing rules and all those sky-blue tabs, but the backlog is finally shrinking.",
+    "reward": "+50 political power."
+  },
+  "v4_t2a": {
+    "title": "A Technical Civil Service",
+    "desc": "Our great public works and wartime budgets need expert scrutiny. Taking secure posts away from the old factions will provoke complaints in parliament. Yet she has already shown us how much we can save by entrusting the accounts to people who understand construction schedules and can put a price on every delay.",
+    "reward": "+5% stability."
+  },
+  "v4_t3a": {
+    "title": "Bonds on the Airwaves",
+    "desc": "New construction and mobilisation have left a gap in the treasury. Another tax rise would cause an uproar. Our civil service will link town and country through a public broadcasting network, explain how every bond is spent and invite citizens to subscribe. The goodwill we earn will outlast any compulsory levy.",
+    "reward": "2 civilian factories in core territory. Unlock A Message of Solidarity for 35 PP, granting +5% stability and +5% factory output for 60 days with a 180-day cooldown."
+  },
+  "v4_t2b": {
+    "title": "Control of Appointments",
+    "desc": "Left to appoint their own chiefs, the services have pursued separate agendas at the expense of national policy. The Secretariat will approve the commander-in-chief, the service ministers and our military theorists. We can settle disputes over senior posts quickly and keep the chain of command firmly in the cabinet's hands.",
+    "reward": "+75 political power and +30 command power."
+  },
+  "v4_t3b": {
+    "title": "Wartime Emergency Powers",
+    "desc": "In a crisis we may have hours to act while parliament needs weeks to debate. Emergency powers will allow the Secretariat to issue mobilisation orders and wartime decrees directly. At the first sign of danger, we can concentrate authority and call vast numbers of recruits to the colours.",
+    "reward": "+100 political power."
+  },
+  "ym_t1": {
+    "title": "Cultural Exchange Bureau",
+    "desc": "Heavy garrisons and forced assimilation in our newly acquired territories cost a fortune and breed resentment. She has invited communities to share their music, their art and the customs of everyday life. As neighbours discover how much they have in common, the tension on the streets is already easing.",
+    "reward": "+5% stability and +5% war support."
+  },
+  "ym_t2": {
+    "title": "Local Assemblies",
+    "desc": "Rebuilding an economy calls for people who know the district. Its merchants, manufacturers, teachers and artists would make formidable allies for the underground. Let us offer them seats in local assemblies and a say in public affairs. Respect for their livelihoods and traditions will give them good reason to cooperate.",
+    "reward": "+60 political power."
+  },
+  "ym_t3": {
+    "title": "Unity Through Autonomy",
+    "desc": "We shall respect local languages and traditions, open our schools to one another and guarantee equal access to work. Our associated states will coordinate defence and customs policy. From directly governed provinces to autonomous allies, these diverse lands will supply the recruits, industry and strategic depth we can count on.",
+    "reward": "+5% stability."
+  },
+  "vj_t1": {
+    "title": "Envoys Across the Sea",
+    "desc": "Our foreign office has missed too many opportunities at international conferences by clinging to diplomatic formalities. Our new envoy has a gift for finding common ground across borders. Her mission will open discreet channels between rival blocs. A few private meetings may yet produce agreements that take the world by surprise.",
+    "reward": "+60 political power."
+  },
+  "vj_t2": {
+    "title": "Invite Foreign Experts",
+    "desc": "With the arms race gathering pace, we cannot afford to work out every advanced manufacturing process in isolation. Foreign advisers and production licences will cost us diplomatic capital. She has assured the cabinet that good terms and reciprocal trade agreements can secure proven designs and save years of costly experiments.",
+    "reward": "1 x 100% research bonus for industry or equipment and 2 civilian factories."
+  },
+  "vj_t3a": {
+    "title": "Overseas Observers",
+    "desc": "Local wars unsettle entire regions, yet they also offer a chance to test tactics and extend our influence abroad. Under the auspices of military observation and mutual defence, we can send organised formations of army and air volunteers. They may turn the tide of a campaign and bring back invaluable combat experience.",
+    "reward": ""
+  },
+  "vj_t3b": {
+    "title": "Free Ports and Arms Trade",
+    "desc": "We can learn from the established arms exporters and turn our coastal trading towns into duty-free ports serving the international arms market. By buying scarce equipment cheaply and selling our surplus stocks abroad, we can build a trade surplus and keep our factories busy with orders from around the world.",
+    "reward": ""
+  },
+  "end_p1": {
+    "title": "Home Affairs Mandate",
+    "desc": "Handing one minister the entire burden of domestic administration and provincial coordination once seemed a bold delegation of power. Her steady hand through successive crises has won the cabinet's confidence. With the home front in her care, our national leadership can turn its full attention to grand strategy.",
+    "reward": "+100 political power."
+  },
+  "end_p2": {
+    "title": "A Mandate for Peace",
+    "desc": "Victories won in the field must be secured at the conference table. A lasting peace demands a mediator who understands the customs of every delegation. With full authority to conduct peace talks and negotiate international agreements on our behalf, she will oblige even the great powers to weigh our terms carefully.",
+    "reward": "+100 political power and 1 x 100% general research bonus."
+  },
+  "sg_t1a": {
+    "title": "Daylight and Energy",
+    "desc": "Disjointed provincial infrastructure and our dependence on foreign oil and rubber threaten industrial expansion. Dressed in white, our planner has put civilian industry and synthetic refineries first. Clearing the long queue of permits will give us time to secure our energy supply and connect our provinces while peace lasts.",
+    "reward": "2 civilian factories."
+  },
+  "sg_t2a": {
+    "title": "Chemical Industry Zones",
+    "desc": "Our old industrial districts have run out of land, and even a brief interruption in rubber shipments could halt expansion. Redrawing industrial boundaries and enlarging our synthetic chemical works will be expensive. Her calculations show just how much more the entire economy could produce once these constraints are lifted.",
+    "reward": "1 synthetic refinery, 1 civilian factory and 1 x 100% research bonus for industry or synthetic resources."
+  },
+  "sg_t3a": {
+    "title": "Daylight Civil Works",
+    "desc": "The white plans now cover the drawing table. Civilian investment will finance further growth, our own refineries will meet domestic demand, and workshops will have fittings ready for military machine tools. We can prosper in peace and convert our factories quickly and cheaply should a great war come.",
+    "reward": "+2 building slots in each of 2 random core states."
+  },
+  "sg_t1b": {
+    "title": "Wartime Supply Office",
+    "desc": "Dreams of peace will leave us helpless when the armour rolls in. Clad in black, she has taken up residence in the private arsenals to supervise military orders in person. Any director caught playing games with the defence budget will find someone else at his desk before lunch.",
+    "reward": "2 military factories."
+  },
+  "sg_t2b": {
+    "title": "Standardise Armaments",
+    "desc": "Incompatible parts and a bewildering variety of calibres slow our supply columns and delay every change of model. A single order will retire the old factory standards. Our lines will run like a metronome, reaching higher output and keeping more of their efficiency when production changes.",
+    "reward": "2 military factories and 1 x 100% industrial production research bonus."
+  },
+  "sg_t3b": {
+    "title": "Armaments After Dark",
+    "desc": "She will take charge of the budgets of every arsenal, conversion workshop and military design bureau in the country. Even when strategic resources run short, substitute materials and rapid refits will keep a steady stream of steel rolling towards the front.",
+    "reward": "2 military factories."
+  },
+  "es_t1": {
+    "title": "The National Food Office",
+    "desc": "Heavy industry has claimed so much of the farm and food processing budget that families are struggling and recruits arrive undernourished. Treasury officials complain that she never yields an inch at budget meetings. Her simple insistence that our people and soldiers must eat first has finally carried the day.",
+    "reward": "+5% stability."
+  },
+  "es_t2": {
+    "title": "Field Supply Corps",
+    "desc": "When every corps manages its own baggage train, supplies go to waste in one sector while troops go hungry in the next. A central supply corps will issue mobile field kitchens and refrigerated rail wagons. Regular meals will keep spirits up and spare us needless losses even in the harshest terrain.",
+    "reward": "150 trucks and 25 trains."
+  },
+  "es_t3": {
+    "title": "Rails and Granaries",
+    "desc": "We shall expand the granaries of the fertile interior alongside the network of rail depots at the front. A little more spending on civilian provisions is a fair price for a growing population at home and an army that can go three days without resupply deep in the wilderness or the jungle.",
+    "reward": "250 trucks and 35 trains."
+  },
+  "sy_t1": {
+    "title": "Recovery and Relief",
+    "desc": "Calls for conquest drain the strength of our communities. Every casualty can plunge a family into despair. She urges us to quiet the drums of war and spend our limited funds on repairing towns, caring for wounded soldiers and restoring civilian production. Our people deserve a government that values their lives.",
+    "reward": "+5% stability."
+  },
+  "sy_t2": {
+    "title": "Medicine and Civil Defence",
+    "desc": "We can oppose needless aggression and still defend our homes. No soldier should die for want of medical attention. She will build successive lines of civil defences at vital transport junctions and assign standard field ambulances to the infantry battalions holding the front.",
+    "reward": "1 x 100% research bonus for field hospitals or engineers and 500 units of support equipment."
+  },
+  "sy_t3": {
+    "title": "Rebuild and Hold Fast",
+    "desc": "Every day of peace belongs to the fields and the work of recovery. If an invader sets foot on our soil, we shall defend every inch. By curbing the appetite for foreign adventures, we can ease peacetime demands on industry, return seasoned veterans to their units and build a defence that breaks the invader's will.",
+    "reward": "2 civilian factories."
+  },
+  "end_i1": {
+    "title": "A Total War Economy",
+    "desc": "The threat beyond our borders has outgrown the pace of ordinary government. We must bring every factory, refinery and rail depot into a single wartime economy. Every resource we can muster will sustain our forces through the demands of total war.",
+    "reward": "2 military factories, 1 synthetic refinery and 1 industrial research bonus that removes 1.5 years of ahead-of-time penalty."
+  },
+  "end_i2": {
+    "title": "A Charter of Welfare",
+    "desc": "A brief surge in output bought at the expense of our people would leave us dangerously weak. A prosperous home front and a population able to withstand hardship give us lasting strength. Let us make public welfare and economic resilience the foundations of national policy, whatever storms may come.",
+    "reward": "2 civilian factories and +2 building slots in each of 2 core states."
+  },
+  "ai_t1": {
+    "title": "Reform the Academy",
+    "desc": "Universities and military institutes working behind closed doors have squandered money and talent by repeating one another's experiments. She will bring them together under the National Academy of Sciences. When the next grants are awarded, the equations on the blackboard and the data from the laboratory will carry more weight than any title.",
+    "reward": "1 x 100% electronics research bonus."
+  },
+  "ai_t2": {
+    "title": "A Secret Research Base",
+    "desc": "Experiments in advanced physics and weapons design require immense facilities and absolute secrecy. We have set aside a restricted valley in the interior and laid a dedicated railway into it. The Academy needs these exceptional privileges if we are to win the next race for technological supremacy.",
+    "reward": "1 land warfare facility in a core state. Without Gotterdammerung or a suitable site, gain 2 x 100% research bonuses for electronics or industry."
+  },
+  "ai_t3": {
+    "title": "Beyond Current Theory",
+    "desc": "Keeping pace with the world's leading laboratories offers little security. We must back theories years ahead of their time. By concentrating our computing power on the hardest problems, we can enter a new technological age while our rivals are still refining yesterday's weapons.",
+    "reward": "Remove 2 years of ahead-of-time penalty for 1 electronics or nuclear research project. Gain 1 x 100% industrial research bonus."
+  },
+  "yh_t1": {
+    "title": "Intelligence and Air Cover",
+    "desc": "The first blow of a modern war may come out of a dark sky without warning. We shall unite our scattered reconnaissance and signals teams, extend the frontier radar network and enlarge military airfields. When danger approaches, we must spot each aircraft and read every coded message before the attack begins.",
+    "reward": "Establish an intelligence agency if needed, unlock its Air Force Department for free and gain 1 permanent operative slot. Without La Resistance, gain +20% decryption and 1 radar level instead."
+  },
+  "yh_t2a": {
+    "title": "A Hidden Network",
+    "desc": "Learning the enemy's strength in battle costs lives. We can send agents into the very factories, airfields and staff rooms where that strength is assembled. The quiet work of recruiting operatives and breaking ciphers could leave the enemy's defences an open book on the first day of war.",
+    "reward": "1 additional permanent operative slot. Without La Resistance, gain +15% decryption instead."
+  },
+  "yh_t3a": {
+    "title": "Night Signals and Patrols",
+    "desc": "Secret intercepts will go straight from our codebreakers to the control towers at forward airfields. Even on the darkest nights our squadrons will know exactly where to find gaps in enemy defences. Working together, the signals service and our night crews will turn darkness into our best cover.",
+    "reward": "1 x 100% research bonus for radar or aircraft."
+  },
+  "yh_t2b": {
+    "title": "The Rocket Programme",
+    "desc": "The old guard in the army still puts its faith in massed armour and scoffs at high-altitude aircraft and rockets. She is convinced that the next war will be decided at the edge of the atmosphere. Over their objections she has signed the appropriation, even at the cost of transferring crack personnel to flight and ground crews.",
+    "reward": "1 x 100% research bonus for aircraft, rockets or jet technology."
+  },
+  "yh_t3b": {
+    "title": "Strategic Air Strikes",
+    "desc": "Command of the skies will let us carry the war to the factories behind enemy lines and end a long battle of attrition. The extra crews will be costly, but our investment in long-range aircraft, strategic bombing and the training of aces will make the skies ours from the moment our squadrons take off.",
+    "reward": "1 x 100% research bonus for strategic bombers or heavy aircraft."
+  },
+  "rk_t1": {
+    "title": "Covert Psychological War",
+    "desc": "Diplomats and censors have never understood the language of youthful rebellion. Conservatives warned that rock bands and peace rallies would sap our will to fight. Then she showed how the same songs could reach young people across the enemy frontier. The intelligence service promptly found the money for a psychological warfare programme.",
+    "reward": "Establish an intelligence agency if needed, unlock Psychological Warfare for free and gain 1 permanent operative slot. Without La Resistance, gain +20% decryption and +75 political power instead."
+  },
+  "rk_t2": {
+    "title": "Shortwave Across Borders",
+    "desc": "Our rivals hide behind high walls and strict censorship. We shall send our wildest drumbeats over the border. The hawks will dislike the powerful shortwave stations on our frontier, yet a few transmitters can shake the loyalty of a generation abroad and inspire young people at home to challenge old conventions.",
+    "reward": "+75 political power."
+  },
+  "rk_t3": {
+    "title": "Let the Young Think Freely",
+    "desc": "The spirit of rock lies in questioning authority and defying stale dogma. Let that rebellious energy loose in our universities and civic life. A government bent on conquest will face a higher political price, but our science and culture will flourish, and our people will defend their freedom to the last.",
+    "reward": "1 x 100% general research bonus."
+  },
+  "end_s1": {
+    "title": "A Project of Wonders",
+    "desc": "The conventional arms race consumes resources without end. To hold our own among the great powers, we must be the first to complete a project that changes the rules of war. With our finest scientists and most secret facilities working towards a single breakthrough, the balance of technology is about to tip in our favour.",
+    "reward": "1 nuclear research facility in a core state and 1 x 100% nuclear or aerospace research bonus. Without Gotterdammerung or a suitable site, replace the facility with 1 x 100% electronics or industry research bonus."
+  },
+  "end_s2": {
+    "title": "Master the Unseen Front",
+    "desc": "The deadliest blow often falls before the first gun fires. Our agents, codebreakers and cross-border broadcasters now work together. Walls and censorship offer the enemy little protection as we quietly shape public opinion and the course of events behind the lines.",
+    "reward": "+100 political power. Unlock Culture on the Airwaves for 35 PP, granting +20% resistance growth and -20% compliance growth in our occupied territory for 60 days with a 180-day cooldown."
+  },
+  "qy_t1": {
+    "title": "Reform High Command",
+    "desc": "The army, navy and air force have clung to old habits and fought over appropriations while our doctrine stagnated. Our decisive new commander will reorganise headquarters and bring the service manuals into line. Any chief who wants a share of next year's budget must first prove the case at the sand table.",
+    "reward": "+35 army, navy and air experience each, and +30 command power."
+  },
+  "qy_t2": {
+    "title": "Seize the Initiative",
+    "desc": "On a board where every move changes the game, three rounds of parliamentary debate can cost us the initiative. High Command will have the authority to declare war first and direct operations as events unfold. Our well-organised forces can strike before the enemy has finished mobilising.",
+    "reward": "+40 command power and +5% war support."
+  },
+  "qy_t3": {
+    "title": "Armoured Lightning",
+    "desc": "We must avoid a return to the blood-soaked trenches of the last war. Fast armoured and mechanised formations will drive deep into the enemy line, split it and close the ring. Let our best designers forge the armoured spearhead and our quartermasters keep it fuelled. Speed and armour-piercing fire will do the rest.",
+    "reward": "1 x 100% research bonus for armour or mechanised equipment."
+  },
+  "pt_t1": {
+    "title": "Field Assault Corps",
+    "desc": "Scattering our best soldiers along static defences has dulled the army's offensive edge. She will gather these veterans into an assault corps under her direct command, ready to take on the hardest sectors of the front. The first roll of drums on the parade ground has already transformed morale throughout the ranks.",
+    "reward": "+40 army experience."
+  },
+  "pt_t2": {
+    "title": "Guns and Special Forces",
+    "desc": "Infantry and heavy guns must move in close concert on the plains. In the mountains, the jungle and the depths of winter we need assault troops who can keep moving. We shall link infantry and artillery fire, recover equipment on the battlefield and expand our all-weather special forces.",
+    "reward": "1 x 100% research bonus for artillery or special forces."
+  },
+  "pt_t3": {
+    "title": "The Breakthrough Corps",
+    "desc": "The enemy hopes to wear us down behind concrete and steel. We shall concentrate our heaviest fire at the point of attack and hold every yard of ground we take with disciplined ranks. Where the war drums sound, even the strongest fortress will become a footnote in the history of our advance.",
+    "reward": "+50 army experience and +5% war support."
+  },
+  "sl_t1": {
+    "title": "Expand the Naval Schools",
+    "desc": "Our navy and defence industries have plenty of eager recruits. What they lack are young people trained in mechanics, navigation and wireless. With her support, coastal naval schools and secondary schools will overhaul practical instruction while the yards add new slipways. There will be no shortage of applicants for a life at sea.",
+    "reward": "2 coastal dockyards and +40 navy experience."
+  },
+  "sl_t2": {
+    "title": "Damage Control at Sea",
+    "desc": "A capital ship takes years to build and seconds to lose in a magazine explosion. A fleet without escorts can scarcely leave home waters. She may look like the model pupil next door, but aboard the training ship she times every flood-control drill and ocean passage more strictly than the oldest captain.",
+    "reward": "60 convoys and 1 x 100% naval research bonus."
+  },
+  "sl_t3a": {
+    "title": "A Blue-Water Fleet",
+    "desc": "To face the established naval powers on the open ocean, we shall send cadets into the yards to help modernise ageing warships at modest cost. Efficient dockyards and a sound capital ship doctrine will steadily give our fleet the advantage far from home.",
+    "reward": "2 additional coastal dockyards."
+  },
+  "sl_t3b": {
+    "title": "Wolf Packs and Landings",
+    "desc": "Matching a naval giant ton for ton in battleships would cost a fortune. Instead, elusive submarine packs will cut the enemy's sea lanes. With the young engineers trained at our naval schools, we can also assemble an amphibious force ready to land on an unsuspecting shore.",
+    "reward": "1 x 100% research bonus for submarines or amphibious warfare and 1 x 100% research bonus for electronics or industry."
+  },
+  "end_m1": {
+    "title": "The Joint Chiefs of Staff",
+    "desc": "The days of three services fighting separate wars must end. A council of joint chiefs with authority over all three will bring air support, ground formations and naval power under a common plan. At last our forces can strike together, each service lending its strength to the others.",
+    "reward": "+60 command power, +30 army, navy and air experience each, and 1 x 50% doctrine cost reduction for any of the three services."
+  },
+  "end_m2": {
+    "title": "A Veteran Officer Corps",
+    "desc": "However carefully we plan, officers and soldiers under fire must still judge the moment and pull the trigger. We shall break the hold of seniority and promote those who have proved themselves in battle. Veterans at the heart of our command will keep the army fighting through the worst weather and the most desperate odds.",
+    "reward": "+40 army, navy and air experience each, and +10% war support."
+  },
+  "finale_a": {
+    "title": "Absolute Resonance",
+    "desc": "Years of working together have made the Inner Circle our most effective instrument of government. We shall formally concentrate the great powers of state in the Resonance Council. Cabinet changes will meet little resistance, and the will of the highest authority will reach every corner of the empire without delay.",
+    "reward": ""
+  },
+  "finale_b": {
+    "title": "An Open Cabinet",
+    "desc": "The Inner Circle was entrusted with kindling the creative powers of an entire nation. With the great work of institutional reform complete, we shall share the fruits of science, industry and education with everyone. Every citizen will have a part to play in the grand concert of our age.",
+    "reward": ""
+  }
+}

@@ -1,0 +1,55 @@
+# Checks whether a seat's dynamic modifier is missing or still using a legacy generic modifier.
+
+lty_slot_1_dm_out_of_sync = {
+	OR = {
+		has_dynamic_modifier = { modifier = lty_dm_slot_1 }
+		AND = { check_variable = { lty_slot_1_id = 1 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_v4 } } }
+		AND = { check_variable = { lty_slot_1_id = 2 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_yuming } } }
+		AND = { check_variable = { lty_slot_1_id = 3 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_v4j } } }
+		AND = { check_variable = { lty_slot_1_id = 4 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_shiguang } } }
+		AND = { check_variable = { lty_slot_1_id = 5 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_eshifu } } }
+		AND = { check_variable = { lty_slot_1_id = 6 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_sanyueyu } } }
+		AND = { check_variable = { lty_slot_1_id = 7 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_ai } } }
+		AND = { check_variable = { lty_slot_1_id = 8 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_yehangxing } } }
+		AND = { check_variable = { lty_slot_1_id = 9 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_rock } } }
+		AND = { check_variable = { lty_slot_1_id = 10 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_quanyu } } }
+		AND = { check_variable = { lty_slot_1_id = 11 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_potianguang } } }
+		AND = { check_variable = { lty_slot_1_id = 12 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_sailor } } }
+	}
+}
+
+lty_slot_2_dm_out_of_sync = {
+	OR = {
+		has_dynamic_modifier = { modifier = lty_dm_slot_2 }
+		AND = { check_variable = { lty_slot_2_id = 1 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_v4 } } }
+		AND = { check_variable = { lty_slot_2_id = 2 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_yuming } } }
+		AND = { check_variable = { lty_slot_2_id = 3 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_v4j } } }
+		AND = { check_variable = { lty_slot_2_id = 4 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_shiguang } } }
+		AND = { check_variable = { lty_slot_2_id = 5 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_eshifu } } }
+		AND = { check_variable = { lty_slot_2_id = 6 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_sanyueyu } } }
+		AND = { check_variable = { lty_slot_2_id = 7 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_ai } } }
+		AND = { check_variable = { lty_slot_2_id = 8 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_yehangxing } } }
+		AND = { check_variable = { lty_slot_2_id = 9 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_rock } } }
+		AND = { check_variable = { lty_slot_2_id = 10 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_quanyu } } }
+		AND = { check_variable = { lty_slot_2_id = 11 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_potianguang } } }
+		AND = { check_variable = { lty_slot_2_id = 12 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_sailor } } }
+	}
+}
+
+lty_slot_3_dm_out_of_sync = {
+	OR = {
+		has_dynamic_modifier = { modifier = lty_dm_slot_3 }
+		AND = { check_variable = { lty_slot_3_id = 1 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_v4 } } }
+		AND = { check_variable = { lty_slot_3_id = 2 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_yuming } } }
+		AND = { check_variable = { lty_slot_3_id = 3 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_v4j } } }
+		AND = { check_variable = { lty_slot_3_id = 4 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_shiguang } } }
+		AND = { check_variable = { lty_slot_3_id = 5 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_eshifu } } }
+		AND = { check_variable = { lty_slot_3_id = 6 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_sanyueyu } } }
+		AND = { check_variable = { lty_slot_3_id = 7 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_ai } } }
+		AND = { check_variable = { lty_slot_3_id = 8 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_yehangxing } } }
+		AND = { check_variable = { lty_slot_3_id = 9 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_rock } } }
+		AND = { check_variable = { lty_slot_3_id = 10 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_quanyu } } }
+		AND = { check_variable = { lty_slot_3_id = 11 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_potianguang } } }
+		AND = { check_variable = { lty_slot_3_id = 12 } NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_sailor } } }
+	}
+}

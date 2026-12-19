@@ -1,0 +1,35 @@
+add_namespace = lty_rock_event
+
+country_event = {
+	id = lty_rock_event.1
+	title = lty_rock_event.1.t
+	desc = lty_rock_event.1.d
+	picture = GFX_report_event_lty_complete_events_lty_rk_t3
+	is_triggered_only = yes
+
+	trigger = {
+		is_ai = no
+	}
+
+	option = {
+		name = lty_rock_event.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = lty_rock_event.2
+	title = lty_rock_event.2.t
+	desc = lty_rock_event.2.d
+	picture = GFX_report_event_lty_complete_events_lty_rk_t2
+	is_triggered_only = yes
+
+	trigger = {
+		is_ai = no
+	}
+
+	option = {
+		name = lty_rock_event.2.a
+		add_political_power = 25
+	}
+}

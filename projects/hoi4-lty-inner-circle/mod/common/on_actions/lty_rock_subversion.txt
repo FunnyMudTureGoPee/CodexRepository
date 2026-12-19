@@ -1,0 +1,87 @@
+on_actions = {
+	# ROOT is civil war winner, FROM gets annexed.
+	on_civil_war_end = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = lty_rock_color_rev_rebel
+					has_variable = lty_rock_sponsor
+					var:lty_rock_sponsor = { is_ai = no }
+				}
+				lty_rock_finalize_color_revolution = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = lty_rock_cw_loyalist
+					FROM = { has_country_flag = lty_rock_color_rev_rebel }
+				}
+				clr_country_flag = lty_rock_cw_loyalist
+				clear_variable = lty_rock_cw_sponsor
+			}
+		}
+	}
+
+	# Peaceful ruling-party change without civil war -> auto-puppet.
+	on_ruling_party_change = {
+		effect = {
+			if = {
+				limit = {
+					lty_rock_peaceful_flip_ready = yes
+				}
+				lty_rock_finalize_peaceful_flip = yes
+			}
+		}
+	}
+
+	on_government_change = {
+		effect = {
+			if = {
+				limit = {
+					lty_rock_peaceful_flip_ready = yes
+				}
+				lty_rock_finalize_peaceful_flip = yes
+			}
+		}
+	}
+
+	# Safety net if a color revolution concludes via a multi-party peace conference.
+	on_peaceconference_ended = {
+		effect = {
+			if = {
+				limit = { is_ai = no }
+				every_other_country = {
+					limit = {
+						has_country_flag = lty_rock_color_rev_rebel
+						has_civil_war = no
+						exists = yes
+						NOT = { is_subject_of = ROOT }
+						var:lty_rock_sponsor = { tag = ROOT }
+					}
+					lty_rock_finalize_color_revolution = yes
+				}
+			}
+		}
+	}
+
+	# Daily safety net for both civil war completion and peaceful regime change.
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = lty_rock_color_rev_rebel
+					has_civil_war = no
+					exists = yes
+					has_variable = lty_rock_sponsor
+					var:lty_rock_sponsor = { is_ai = no }
+				}
+				lty_rock_finalize_color_revolution = yes
+			}
+			if = {
+				limit = {
+					lty_rock_peaceful_flip_ready = yes
+				}
+				lty_rock_finalize_peaceful_flip = yes
+			}
+		}
+	}
+}

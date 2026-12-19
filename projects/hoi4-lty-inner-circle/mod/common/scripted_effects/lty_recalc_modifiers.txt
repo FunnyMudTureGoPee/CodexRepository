@@ -1,0 +1,3324 @@
+lty_recalculate_all_modifiers = {
+	if = {
+		limit = { is_ai = no }
+		if = {
+			limit = { has_offensive_war = yes }
+			set_variable = { lty_war_state = 2 }
+		}
+		else_if = {
+			limit = { has_war = yes }
+			set_variable = { lty_war_state = 1 }
+		}
+		else = {
+			set_variable = { lty_war_state = 0 }
+		}
+		if = {
+			limit = { OR = { NOT = { has_variable = lty_navy_snapshot_k } NOT = { check_variable = { lty_navy_snapshot_k = deployed_navy_manpower_k } } } }
+			set_variable = { lty_navy_snapshot_k = deployed_navy_manpower_k }
+			set_variable = { lty_navy_share = 0 }
+			if = {
+				limit = { check_variable = { max_manpower_k > 0 } }
+				set_variable = { lty_navy_share = lty_navy_snapshot_k }
+				divide_variable = { lty_navy_share = max_manpower_k }
+				clamp_variable = { var = lty_navy_share min = 0 max = 1 }
+			}
+		}
+		# Seat 1: clear every contribution before evaluating the occupant.
+		set_variable = { lty_s1_acclimatization_cold_climate_gain_factor = 0 }
+		set_variable = { lty_s1_acclimatization_hot_climate_gain_factor = 0 }
+		set_variable = { lty_s1_air_ace_generation_chance_factor = 0 }
+		set_variable = { lty_s1_air_cas_present_factor = 0 }
+		set_variable = { lty_s1_air_chief_cost_factor = 0 }
+		set_variable = { lty_s1_air_doctrine_cost_factor = 0 }
+		set_variable = { lty_s1_air_equipment_upgrade_xp_cost = 0 }
+		set_variable = { lty_s1_air_manpower_requirement_factor = 0 }
+		set_variable = { lty_s1_air_mission_efficiency = 0 }
+		set_variable = { lty_s1_air_night_penalty = 0 }
+		set_variable = { lty_s1_air_range_factor = 0 }
+		set_variable = { lty_s1_air_strategic_bomber_bombing_factor = 0 }
+		set_variable = { lty_s1_air_superiority_efficiency = 0 }
+		set_variable = { lty_s1_air_volunteer_cap = 0 }
+		set_variable = { lty_s1_air_weather_penalty = 0 }
+		set_variable = { lty_s1_airforce_intel_factor = 0 }
+		set_variable = { lty_s1_amphibious_invasion = 0 }
+		set_variable = { lty_s1_annex_cost_factor = 0 }
+		set_variable = { lty_s1_army_armor_attack_factor = 0 }
+		set_variable = { lty_s1_army_armor_defence_factor = 0 }
+		set_variable = { lty_s1_army_artillery_attack_factor = 0 }
+		set_variable = { lty_s1_army_attack_factor = 0 }
+		set_variable = { lty_s1_army_chief_cost_factor = 0 }
+		set_variable = { lty_s1_army_core_attack_factor = 0 }
+		set_variable = { lty_s1_army_core_defence_factor = 0 }
+		set_variable = { lty_s1_army_fuel_consumption_factor = 0 }
+		set_variable = { lty_s1_army_morale_factor = 0 }
+		set_variable = { lty_s1_army_org_factor = 0 }
+		set_variable = { lty_s1_army_speed_factor = 0 }
+		set_variable = { lty_s1_attrition = 0 }
+		set_variable = { lty_s1_boost_ideology_mission_factor = 0 }
+		set_variable = { lty_s1_breakthrough_factor = 0 }
+		set_variable = { lty_s1_casualty_trickleback = 0 }
+		set_variable = { lty_s1_cic_construction_boost_factor = 0 }
+		set_variable = { lty_s1_civilian_intel_factor = 0 }
+		set_variable = { lty_s1_command_abilities_cost_factor = 0 }
+		set_variable = { lty_s1_command_power_gain_mult = 0 }
+		set_variable = { lty_s1_compliance_gain = 0 }
+		set_variable = { lty_s1_compliance_growth_on_our_occupied_states = 0 }
+		set_variable = { lty_s1_conscription = 0 }
+		set_variable = { lty_s1_conscription_factor = 0 }
+		set_variable = { lty_s1_consumer_goods_factor = 0 }
+		set_variable = { lty_s1_conversion_cost_civ_to_mil_factor = 0 }
+		set_variable = { lty_s1_convoy_escort_efficiency = 0 }
+		set_variable = { lty_s1_convoy_raiding_efficiency_factor = 0 }
+		set_variable = { lty_s1_coordination_bonus = 0 }
+		set_variable = { lty_s1_critical_receive_chance = 0 }
+		set_variable = { lty_s1_decryption_factor = 0 }
+		set_variable = { lty_s1_decryption_power_factor = 0 }
+		set_variable = { lty_s1_defensive_war_stability_factor = 0 }
+		set_variable = { lty_s1_economy_cost_factor = 0 }
+		set_variable = { lty_s1_equipment_capture_factor = 0 }
+		set_variable = { lty_s1_equipment_conversion_speed = 0 }
+		set_variable = { lty_s1_experience_gain_air = 0 }
+		set_variable = { lty_s1_experience_gain_air_factor = 0 }
+		set_variable = { lty_s1_experience_gain_army = 0 }
+		set_variable = { lty_s1_experience_gain_army_factor = 0 }
+		set_variable = { lty_s1_experience_gain_factor = 0 }
+		set_variable = { lty_s1_experience_gain_navy = 0 }
+		set_variable = { lty_s1_experience_loss_factor = 0 }
+		set_variable = { lty_s1_faction_trade_opinion_factor = 0 }
+		set_variable = { lty_s1_fortification_damage = 0 }
+		set_variable = { lty_s1_fuel_gain_factor_from_states = 0 }
+		set_variable = { lty_s1_generate_wargoal_tension = 0 }
+		set_variable = { lty_s1_global_building_slots_factor = 0 }
+		set_variable = { lty_s1_guarantee_cost = 0 }
+		set_variable = { lty_s1_heat_attrition_factor = 0 }
+		set_variable = { lty_s1_high_command_cost_factor = 0 }
+		set_variable = { lty_s1_improve_relations_maintain_cost_factor = 0 }
+		set_variable = { lty_s1_industrial_capacity_dockyard = 0 }
+		set_variable = { lty_s1_industrial_capacity_factory = 0 }
+		set_variable = { lty_s1_industry_free_repair_factor = 0 }
+		set_variable = { lty_s1_industry_repair_factor = 0 }
+		set_variable = { lty_s1_initiative_factor = 0 }
+		set_variable = { lty_s1_intel_from_operatives_factor = 0 }
+		set_variable = { lty_s1_intel_network_gain_factor = 0 }
+		set_variable = { lty_s1_invasion_preparation = 0 }
+		set_variable = { lty_s1_join_faction_tension = 0 }
+		set_variable = { lty_s1_justify_war_goal_time = 0 }
+		set_variable = { lty_s1_land_doctrine_cost_factor = 0 }
+		set_variable = { lty_s1_land_equipment_upgrade_xp_cost = 0 }
+		set_variable = { lty_s1_land_reinforce_rate = 0 }
+		set_variable = { lty_s1_lend_lease_tension = 0 }
+		set_variable = { lty_s1_license_production_speed = 0 }
+		set_variable = { lty_s1_license_purchase_cost = 0 }
+		set_variable = { lty_s1_line_change_production_efficiency_factor = 0 }
+		set_variable = { lty_s1_local_resources_factor = 0 }
+		set_variable = { lty_s1_max_command_power = 0 }
+		set_variable = { lty_s1_max_dig_in_factor = 0 }
+		set_variable = { lty_s1_max_fuel_factor = 0 }
+		set_variable = { lty_s1_max_planning = 0 }
+		set_variable = { lty_s1_military_industrial_organization_funds_gain = 0 }
+		set_variable = { lty_s1_military_industrial_organization_research_bonus = 0 }
+		set_variable = { lty_s1_military_leader_cost_factor = 0 }
+		set_variable = { lty_s1_mobilization_laws_cost_factor = 0 }
+		set_variable = { lty_s1_mobilization_speed = 0 }
+		set_variable = { lty_s1_naval_critical_effect_factor = 0 }
+		set_variable = { lty_s1_naval_doctrine_cost_factor = 0 }
+		set_variable = { lty_s1_navy_capital_ship_attack_factor = 0 }
+		set_variable = { lty_s1_navy_chief_cost_factor = 0 }
+		set_variable = { lty_s1_navy_max_range_factor = 0 }
+		set_variable = { lty_s1_navy_weather_penalty = 0 }
+		set_variable = { lty_s1_no_supply_grace = 0 }
+		set_variable = { lty_s1_non_core_manpower = 0 }
+		set_variable = { lty_s1_nuclear_production_factor = 0 }
+		set_variable = { lty_s1_operation_cost = 0 }
+		set_variable = { lty_s1_operation_outcome = 0 }
+		set_variable = { lty_s1_opinion_gain_monthly_factor = 0 }
+		set_variable = { lty_s1_opinion_gain_monthly_same_ideology_factor = 0 }
+		set_variable = { lty_s1_org_loss_when_moving = 0 }
+		set_variable = { lty_s1_out_of_supply_factor = 0 }
+		set_variable = { lty_s1_planning_speed = 0 }
+		set_variable = { lty_s1_political_advisor_cost_factor = 0 }
+		set_variable = { lty_s1_political_power_factor = 0 }
+		set_variable = { lty_s1_political_power_gain = 0 }
+		set_variable = { lty_s1_positioning = 0 }
+		set_variable = { lty_s1_production_factory_efficiency_gain_factor = 0 }
+		set_variable = { lty_s1_production_factory_max_efficiency_factor = 0 }
+		set_variable = { lty_s1_production_factory_start_efficiency_factor = 0 }
+		set_variable = { lty_s1_production_lack_of_resource_penalty_factor = 0 }
+		set_variable = { lty_s1_production_speed_air_base_factor = 0 }
+		set_variable = { lty_s1_production_speed_anti_air_building_factor = 0 }
+		set_variable = { lty_s1_production_speed_arms_factory_factor = 0 }
+		set_variable = { lty_s1_production_speed_buildings_factor = 0 }
+		set_variable = { lty_s1_production_speed_bunker_factor = 0 }
+		set_variable = { lty_s1_production_speed_dockyard_factor = 0 }
+		set_variable = { lty_s1_production_speed_facility_factor = 0 }
+		set_variable = { lty_s1_production_speed_industrial_complex_factor = 0 }
+		set_variable = { lty_s1_production_speed_infrastructure_factor = 0 }
+		set_variable = { lty_s1_production_speed_radar_station_factor = 0 }
+		set_variable = { lty_s1_production_speed_rail_way_factor = 0 }
+		set_variable = { lty_s1_production_speed_rocket_site_factor = 0 }
+		set_variable = { lty_s1_production_speed_supply_node_factor = 0 }
+		set_variable = { lty_s1_production_speed_synthetic_refinery_factor = 0 }
+		set_variable = { lty_s1_propaganda_mission_factor = 0 }
+		set_variable = { lty_s1_puppet_cost_factor = 0 }
+		set_variable = { lty_s1_recon_factor = 0 }
+		set_variable = { lty_s1_refit_ic_cost = 0 }
+		set_variable = { lty_s1_refit_speed = 0 }
+		set_variable = { lty_s1_required_garrison_factor = 0 }
+		set_variable = { lty_s1_research_sharing_per_country_bonus_factor = 0 }
+		set_variable = { lty_s1_research_speed_factor = 0 }
+		set_variable = { lty_s1_resistance_damage_to_garrison = 0 }
+		set_variable = { lty_s1_resistance_growth = 0 }
+		set_variable = { lty_s1_resistance_growth_on_our_occupied_states = 0 }
+		set_variable = { lty_s1_resistance_target = 0 }
+		set_variable = { lty_s1_scientist_xp_gain_factor = 0 }
+		set_variable = { lty_s1_send_volunteer_divisions_required = 0 }
+		set_variable = { lty_s1_send_volunteer_size = 0 }
+		set_variable = { lty_s1_send_volunteers_tension = 0 }
+		set_variable = { lty_s1_special_forces_attack_factor = 0 }
+		set_variable = { lty_s1_special_forces_cap = 0 }
+		set_variable = { lty_s1_special_forces_defence_factor = 0 }
+		set_variable = { lty_s1_special_project_speed_factor = 0 }
+		set_variable = { lty_s1_specialization_air_speed_factor = 0 }
+		set_variable = { lty_s1_stability_factor = 0 }
+		set_variable = { lty_s1_subjects_autonomy_gain = 0 }
+		set_variable = { lty_s1_subversive_activites_upkeep = 0 }
+		set_variable = { lty_s1_supply_consumption_factor = 0 }
+		set_variable = { lty_s1_supply_factor = 0 }
+		set_variable = { lty_s1_supply_node_range = 0 }
+		set_variable = { lty_s1_surrender_limit = 0 }
+		set_variable = { lty_s1_theorist_cost_factor = 0 }
+		set_variable = { lty_s1_trade_laws_cost_factor = 0 }
+		set_variable = { lty_s1_trade_opinion_factor = 0 }
+		set_variable = { lty_s1_training_time_factor = 0 }
+		set_variable = { lty_s1_truck_attrition_factor = 0 }
+		set_variable = { lty_s1_war_support_factor = 0 }
+		set_variable = { lty_s1_weekly_casualties_war_support = 0 }
+		set_variable = { lty_s1_winter_attrition_factor = 0 }
+		set_variable = { lty_s1_crew_rate = 0 }
+		if = {
+			limit = { check_variable = { lty_slot_1_id > 0 } }
+			if = {
+				limit = { check_variable = { lty_slot_1_id = 1 } }
+				# v4
+				add_to_variable = { lty_s1_political_power_gain = 0.1 }
+				add_to_variable = { lty_s1_stability_factor = 0.05 }
+				if = {
+					limit = { has_country_flag = lty_done_v4_t1 }
+					add_to_variable = { lty_s1_political_power_factor = 0.1 }
+					add_to_variable = { lty_s1_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_trade_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_mobilization_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_economy_cost_factor = -0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t2a }
+					add_to_variable = { lty_s1_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_production_speed_buildings_factor = 0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t3a }
+					add_to_variable = { lty_s1_mobilization_speed = 0.2 }
+					add_to_variable = { lty_s1_war_support_factor = 0.1 }
+					add_to_variable = { lty_s1_political_power_gain = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t2b }
+					add_to_variable = { lty_s1_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_theorist_cost_factor = -0.25 }
+					add_to_variable = { lty_s1_high_command_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_army_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_navy_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_air_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_political_power_gain = 0.15 }
+					add_to_variable = { lty_s1_command_power_gain_mult = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t3b }
+					add_to_variable = { lty_s1_max_command_power = 30 }
+					add_to_variable = { lty_s1_political_power_factor = 0.05 }
+					add_to_variable = { lty_s1_conscription_factor = 0.1 }
+					add_to_variable = { lty_s1_war_support_factor = 0.15 }
+					add_to_variable = { lty_s1_training_time_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_v4 }
+					add_to_variable = { lty_s1_political_power_gain = 0.05 }
+					add_to_variable = { lty_s1_political_power_factor = 0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.05 }
+					add_to_variable = { lty_s1_war_support_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 2 } }
+				# yuming
+				add_to_variable = { lty_s1_stability_factor = 0.05 }
+				add_to_variable = { lty_s1_required_garrison_factor = -0.1 }
+				add_to_variable = { lty_s1_resistance_target = -0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_ym_t1 }
+					add_to_variable = { lty_s1_resistance_growth = -0.15 }
+					add_to_variable = { lty_s1_resistance_damage_to_garrison = -0.15 }
+					add_to_variable = { lty_s1_required_garrison_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t2a }
+					add_to_variable = { lty_s1_compliance_gain = 0.02 }
+					add_to_variable = { lty_s1_non_core_manpower = 0.03 }
+					add_to_variable = { lty_s1_required_garrison_factor = -0.1 }
+					add_to_variable = { lty_s1_resistance_target = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t3a }
+					add_to_variable = { lty_s1_compliance_gain = 0.03 }
+					add_to_variable = { lty_s1_non_core_manpower = 0.05 }
+					add_to_variable = { lty_s1_local_resources_factor = 0.15 }
+					add_to_variable = { lty_s1_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s1_production_speed_buildings_factor = 0.05 }
+					add_to_variable = { lty_s1_annex_cost_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_yuming }
+					add_to_variable = { lty_s1_political_power_gain = 0.05 }
+					add_to_variable = { lty_s1_political_power_factor = 0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.05 }
+					add_to_variable = { lty_s1_war_support_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_yuming }
+					add_to_variable = { lty_s1_annex_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_puppet_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_lend_lease_tension = -0.3 }
+					add_to_variable = { lty_s1_send_volunteer_size = 1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t2b }
+					add_to_variable = { lty_s1_puppet_cost_factor = -0.25 }
+					add_to_variable = { lty_s1_subjects_autonomy_gain = -0.2 }
+					add_to_variable = { lty_s1_faction_trade_opinion_factor = 0.25 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t3b }
+					add_to_variable = { lty_s1_subjects_autonomy_gain = -0.3 }
+					add_to_variable = { lty_s1_research_sharing_per_country_bonus_factor = 0.2 }
+					add_to_variable = { lty_s1_political_power_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 3 } }
+				# v4j
+				add_to_variable = { lty_s1_improve_relations_maintain_cost_factor = -0.4 }
+				add_to_variable = { lty_s1_opinion_gain_monthly_factor = 0.4 }
+				add_to_variable = { lty_s1_opinion_gain_monthly_same_ideology_factor = 0.4 }
+				add_to_variable = { lty_s1_trade_opinion_factor = 0.25 }
+				add_to_variable = { lty_s1_trade_laws_cost_factor = -0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_vj_t1 }
+					add_to_variable = { lty_s1_trade_opinion_factor = 0.25 }
+					add_to_variable = { lty_s1_guarantee_cost = -0.3 }
+					add_to_variable = { lty_s1_join_faction_tension = -0.25 }
+					add_to_variable = { lty_s1_faction_trade_opinion_factor = 0.3 }
+					add_to_variable = { lty_s1_send_volunteer_size = 1 }
+					add_to_variable = { lty_s1_air_volunteer_cap = 1 }
+					add_to_variable = { lty_s1_send_volunteers_tension = -0.25 }
+					add_to_variable = { lty_s1_send_volunteer_divisions_required = -0.4 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t2 }
+					add_to_variable = { lty_s1_license_purchase_cost = -0.35 }
+					add_to_variable = { lty_s1_license_production_speed = 0.2 }
+					add_to_variable = { lty_s1_research_sharing_per_country_bonus_factor = 0.2 }
+					add_to_variable = { lty_s1_trade_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_send_volunteer_size = 1 }
+					add_to_variable = { lty_s1_send_volunteers_tension = -0.15 }
+					add_to_variable = { lty_s1_send_volunteer_divisions_required = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t3a }
+					add_to_variable = { lty_s1_send_volunteer_size = 2 }
+					add_to_variable = { lty_s1_air_volunteer_cap = 2 }
+					add_to_variable = { lty_s1_send_volunteers_tension = -0.1 }
+					add_to_variable = { lty_s1_send_volunteer_divisions_required = -0.1 }
+					add_to_variable = { lty_s1_experience_gain_army_factor = 0.2 }
+					add_to_variable = { lty_s1_experience_gain_air_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t3b }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_production_factory_efficiency_gain_factor = 0.1 }
+					add_to_variable = { lty_s1_license_purchase_cost = -0.15 }
+					add_to_variable = { lty_s1_production_factory_max_efficiency_factor = 0.08 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s1_cic_construction_boost_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s1_local_resources_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_v4j }
+					add_to_variable = { lty_s1_annex_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_puppet_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_lend_lease_tension = -0.3 }
+					add_to_variable = { lty_s1_send_volunteer_size = 1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 4 } }
+				# shiguang
+				add_to_variable = { lty_s1_production_speed_buildings_factor = 0.05 }
+				add_to_variable = { lty_s1_production_factory_efficiency_gain_factor = 0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_sg_t1a }
+					add_to_variable = { lty_s1_production_speed_industrial_complex_factor = 0.1 }
+					add_to_variable = { lty_s1_production_speed_synthetic_refinery_factor = 0.25 }
+					add_to_variable = { lty_s1_local_resources_factor = 0.15 }
+					add_to_variable = { lty_s1_production_speed_infrastructure_factor = 0.2 }
+					add_to_variable = { lty_s1_production_speed_rail_way_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t2a }
+					add_to_variable = { lty_s1_global_building_slots_factor = 0.15 }
+					add_to_variable = { lty_s1_fuel_gain_factor_from_states = 0.2 }
+					add_to_variable = { lty_s1_max_fuel_factor = 0.25 }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t3a }
+					add_to_variable = { lty_s1_production_speed_industrial_complex_factor = 0.05 }
+					add_to_variable = { lty_s1_conversion_cost_civ_to_mil_factor = -0.25 }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t1b }
+					add_to_variable = { lty_s1_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s1_industrial_capacity_factory = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t2b }
+					add_to_variable = { lty_s1_production_factory_max_efficiency_factor = 0.1 }
+					add_to_variable = { lty_s1_line_change_production_efficiency_factor = 0.15 }
+					add_to_variable = { lty_s1_production_factory_start_efficiency_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t3b }
+					add_to_variable = { lty_s1_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s1_production_factory_max_efficiency_factor = 0.05 }
+					add_to_variable = { lty_s1_equipment_conversion_speed = 0.25 }
+					add_to_variable = { lty_s1_production_lack_of_resource_penalty_factor = -0.25 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s1_military_industrial_organization_funds_gain = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_shiguang }
+					add_to_variable = { lty_s1_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s1_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s1_production_speed_supply_node_factor = 0.15 }
+					add_to_variable = { lty_s1_attrition = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_shiguang }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.1 }
+					add_to_variable = { lty_s1_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s1_surrender_limit = 0.1 }
+					add_to_variable = { lty_s1_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 5 } }
+				# eshifu
+				add_to_variable = { lty_s1_consumer_goods_factor = 0.03 }
+				add_to_variable = { lty_s1_attrition = -0.1 }
+				add_to_variable = { lty_s1_conscription = 0.005 }
+				if = {
+					limit = { has_country_flag = lty_done_es_t1 }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.03 }
+					add_to_variable = { lty_s1_stability_factor = 0.05 }
+					add_to_variable = { lty_s1_conscription = 0.01 }
+					add_to_variable = { lty_s1_conscription_factor = 0.15 }
+					add_to_variable = { lty_s1_supply_consumption_factor = -0.05 }
+					add_to_variable = { lty_s1_no_supply_grace = 12 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_es_t2 }
+					add_to_variable = { lty_s1_production_speed_supply_node_factor = 0.5 }
+					add_to_variable = { lty_s1_army_morale_factor = 0.2 }
+					add_to_variable = { lty_s1_land_reinforce_rate = 0.03 }
+					add_to_variable = { lty_s1_org_loss_when_moving = -0.15 }
+					add_to_variable = { lty_s1_attrition = -0.05 }
+					add_to_variable = { lty_s1_truck_attrition_factor = -0.25 }
+					add_to_variable = { lty_s1_no_supply_grace = 12 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_es_t3 }
+					add_to_variable = { lty_s1_supply_factor = 0.15 }
+					add_to_variable = { lty_s1_supply_consumption_factor = -0.15 }
+					add_to_variable = { lty_s1_out_of_supply_factor = -0.25 }
+					add_to_variable = { lty_s1_army_fuel_consumption_factor = -0.15 }
+					add_to_variable = { lty_s1_supply_node_range = 0.15 }
+					add_to_variable = { lty_s1_production_speed_rail_way_factor = 0.3 }
+					add_to_variable = { lty_s1_army_org_factor = 0.1 }
+					add_to_variable = { lty_s1_attrition = -0.1 }
+					add_to_variable = { lty_s1_winter_attrition_factor = -0.25 }
+					add_to_variable = { lty_s1_heat_attrition_factor = -0.25 }
+					add_to_variable = { lty_s1_no_supply_grace = 24 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_eshifu }
+					add_to_variable = { lty_s1_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s1_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s1_production_speed_supply_node_factor = 0.15 }
+					add_to_variable = { lty_s1_attrition = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_eshifu }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.1 }
+					add_to_variable = { lty_s1_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s1_surrender_limit = 0.1 }
+					add_to_variable = { lty_s1_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 6 } }
+				# sanyueyu
+				add_to_variable = { lty_s1_industry_repair_factor = 0.35 }
+				add_to_variable = { lty_s1_casualty_trickleback = 0.1 }
+				if = {
+					limit = { check_variable = { lty_war_state = 0 } }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_war_support_factor = -0.05 }
+				}
+				if = {
+					limit = { check_variable = { lty_war_state = 1 } }
+					add_to_variable = { lty_s1_war_support_factor = 0.1 }
+				}
+				if = {
+					limit = { check_variable = { lty_war_state = 2 } }
+					add_to_variable = { lty_s1_war_support_factor = -0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t1 }
+					add_to_variable = { lty_s1_industry_free_repair_factor = 0.2 }
+					add_to_variable = { lty_s1_experience_loss_factor = -0.1 }
+					add_to_variable = { lty_s1_weekly_casualties_war_support = 0.002 }
+					if = {
+						limit = { check_variable = { lty_war_state = 0 } }
+						add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t2 }
+					add_to_variable = { lty_s1_casualty_trickleback = 0.05 }
+					add_to_variable = { lty_s1_production_speed_bunker_factor = 0.2 }
+					add_to_variable = { lty_s1_production_speed_anti_air_building_factor = 0.2 }
+					add_to_variable = { lty_s1_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s1_army_core_defence_factor = 0.05 }
+					if = {
+						limit = { check_variable = { lty_war_state = 1 } }
+						add_to_variable = { lty_s1_stability_factor = 0.1 }
+					}
+					if = {
+						limit = { check_variable = { lty_war_state = 2 } }
+						add_to_variable = { lty_s1_stability_factor = -0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t3 }
+					add_to_variable = { lty_s1_industry_free_repair_factor = 0.15 }
+					add_to_variable = { lty_s1_casualty_trickleback = 0.1 }
+					add_to_variable = { lty_s1_experience_loss_factor = -0.1 }
+					add_to_variable = { lty_s1_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s1_army_core_defence_factor = 0.05 }
+					add_to_variable = { lty_s1_max_dig_in_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_sanyueyu }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.1 }
+					add_to_variable = { lty_s1_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s1_surrender_limit = 0.1 }
+					add_to_variable = { lty_s1_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 7 } }
+				# ai
+				add_to_variable = { lty_s1_research_speed_factor = 0.05 }
+				if = {
+					limit = { has_dlc = "Gotterdammerung" }
+					add_to_variable = { lty_s1_production_speed_facility_factor = 0.15 }
+				}
+				else = {
+					add_to_variable = { lty_s1_production_speed_radar_station_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t1 }
+					add_to_variable = { lty_s1_research_speed_factor = 0.05 }
+					add_to_variable = { lty_s1_decryption_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t2 }
+					add_to_variable = { lty_s1_production_factory_max_efficiency_factor = 0.03 }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s1_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s1_special_project_speed_factor = 0.1 }
+					}
+					else = {
+						add_to_variable = { lty_s1_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t3 }
+					add_to_variable = { lty_s1_research_speed_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s1_military_industrial_organization_research_bonus = 0.1 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s1_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s1_special_project_speed_factor = 0.15 }
+						add_to_variable = { lty_s1_scientist_xp_gain_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s1_nuclear_production_factor = 0.15 }
+						add_to_variable = { lty_s1_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 8 } }
+				# yehangxing
+				add_to_variable = { lty_s1_air_mission_efficiency = 0.05 }
+				add_to_variable = { lty_s1_production_speed_air_base_factor = 0.2 }
+				add_to_variable = { lty_s1_production_speed_radar_station_factor = 0.2 }
+				add_to_variable = { lty_s1_air_manpower_requirement_factor = 0.05 }
+				if = {
+					limit = { has_dlc = "La Resistance" }
+					add_to_variable = { lty_s1_decryption_power_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t1 }
+					add_to_variable = { lty_s1_experience_gain_air_factor = 0.15 }
+					add_to_variable = { lty_s1_air_equipment_upgrade_xp_cost = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s1_operation_outcome = 0.05 }
+					}
+					else = {
+						add_to_variable = { lty_s1_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t2a }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_decryption_power_factor = 0.2 }
+						add_to_variable = { lty_s1_civilian_intel_factor = 0.2 }
+						add_to_variable = { lty_s1_airforce_intel_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s1_recon_factor = 0.25 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t3a }
+					add_to_variable = { lty_s1_air_night_penalty = -0.2 }
+					add_to_variable = { lty_s1_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s1_air_superiority_efficiency = 0.15 }
+					add_to_variable = { lty_s1_air_manpower_requirement_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_operation_outcome = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t2b }
+					add_to_variable = { lty_s1_production_speed_rocket_site_factor = 0.25 }
+					add_to_variable = { lty_s1_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s1_air_superiority_efficiency = 0.1 }
+					add_to_variable = { lty_s1_air_manpower_requirement_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s1_specialization_air_speed_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s1_research_speed_factor = 0.05 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t3b }
+					add_to_variable = { lty_s1_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s1_air_superiority_efficiency = 0.05 }
+					add_to_variable = { lty_s1_air_strategic_bomber_bombing_factor = 0.15 }
+					add_to_variable = { lty_s1_air_range_factor = 0.15 }
+					add_to_variable = { lty_s1_air_ace_generation_chance_factor = 0.25 }
+					add_to_variable = { lty_s1_air_manpower_requirement_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s1_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s1_special_project_speed_factor = 0.15 }
+						add_to_variable = { lty_s1_scientist_xp_gain_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s1_nuclear_production_factor = 0.15 }
+						add_to_variable = { lty_s1_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing }
+					add_to_variable = { lty_s1_compliance_growth_on_our_occupied_states = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_operation_outcome = 0.15 }
+						add_to_variable = { lty_s1_operation_cost = -0.2 }
+						add_to_variable = { lty_s1_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s1_propaganda_mission_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s1_recon_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 9 } }
+				# rock
+				add_to_variable = { lty_s1_war_support_factor = -0.05 }
+				add_to_variable = { lty_s1_justify_war_goal_time = 0.1 }
+				add_to_variable = { lty_s1_stability_factor = -0.05 }
+				add_to_variable = { lty_s1_political_power_factor = 0.05 }
+				add_to_variable = { lty_s1_resistance_growth_on_our_occupied_states = 0.15 }
+				if = {
+					limit = { has_dlc = "La Resistance" }
+					add_to_variable = { lty_s1_intel_network_gain_factor = 0.15 }
+				}
+				else = {
+					add_to_variable = { lty_s1_recon_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t1 }
+					add_to_variable = { lty_s1_research_speed_factor = 0.02 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s1_propaganda_mission_factor = 0.2 }
+						add_to_variable = { lty_s1_intel_from_operatives_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s1_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t2 }
+					add_to_variable = { lty_s1_subversive_activites_upkeep = -0.3 }
+					add_to_variable = { lty_s1_resistance_growth_on_our_occupied_states = 0.2 }
+					add_to_variable = { lty_s1_research_speed_factor = 0.04 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_boost_ideology_mission_factor = 0.3 }
+					}
+					else = {
+						add_to_variable = { lty_s1_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t3 }
+					add_to_variable = { lty_s1_political_power_factor = 0.1 }
+					add_to_variable = { lty_s1_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s1_defensive_war_stability_factor = 0.25 }
+					add_to_variable = { lty_s1_army_core_defence_factor = 0.1 }
+					add_to_variable = { lty_s1_war_support_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock }
+					add_to_variable = { lty_s1_compliance_growth_on_our_occupied_states = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s1_operation_outcome = 0.15 }
+						add_to_variable = { lty_s1_operation_cost = -0.2 }
+						add_to_variable = { lty_s1_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s1_propaganda_mission_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s1_recon_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 10 } }
+				# quanyu
+				add_to_variable = { lty_s1_high_command_cost_factor = -0.1 }
+				add_to_variable = { lty_s1_experience_gain_army = 0.2 }
+				add_to_variable = { lty_s1_experience_gain_navy = 0.2 }
+				add_to_variable = { lty_s1_experience_gain_air = 0.2 }
+				add_to_variable = { lty_s1_command_power_gain_mult = 0.15 }
+				if = {
+					limit = { has_country_flag = lty_done_qy_t1 }
+					add_to_variable = { lty_s1_experience_gain_army_factor = 0.15 }
+					add_to_variable = { lty_s1_land_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_naval_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_air_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s1_military_leader_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_army_chief_cost_factor = -0.1 }
+					add_to_variable = { lty_s1_navy_chief_cost_factor = -0.1 }
+					add_to_variable = { lty_s1_air_chief_cost_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_qy_t2 }
+					add_to_variable = { lty_s1_justify_war_goal_time = -0.25 }
+					add_to_variable = { lty_s1_generate_wargoal_tension = -0.25 }
+					add_to_variable = { lty_s1_command_abilities_cost_factor = -0.2 }
+					add_to_variable = { lty_s1_army_org_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_qy_t3 }
+					add_to_variable = { lty_s1_army_armor_attack_factor = 0.1 }
+					add_to_variable = { lty_s1_army_armor_defence_factor = 0.05 }
+					add_to_variable = { lty_s1_army_speed_factor = 0.1 }
+					add_to_variable = { lty_s1_army_fuel_consumption_factor = -0.1 }
+					add_to_variable = { lty_s1_org_loss_when_moving = -0.15 }
+					add_to_variable = { lty_s1_land_equipment_upgrade_xp_cost = -0.3 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_quanyu }
+					add_to_variable = { lty_s1_initiative_factor = 0.1 }
+					add_to_variable = { lty_s1_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s1_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s1_planning_speed = 0.1 }
+					add_to_variable = { lty_s1_max_planning = 0.1 }
+					add_to_variable = { lty_s1_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_quanyu }
+					add_to_variable = { lty_s1_army_org_factor = 0.05 }
+					add_to_variable = { lty_s1_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s1_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s1_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s1_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s1_training_time_factor = -0.1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 11 } }
+				# potianguang
+				add_to_variable = { lty_s1_army_attack_factor = 0.05 }
+				add_to_variable = { lty_s1_army_core_attack_factor = 0.05 }
+				add_to_variable = { lty_s1_army_core_defence_factor = 0.05 }
+				if = {
+					limit = { has_country_flag = lty_done_pt_t1 }
+					add_to_variable = { lty_s1_breakthrough_factor = 0.05 }
+					add_to_variable = { lty_s1_planning_speed = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_pt_t2 }
+					add_to_variable = { lty_s1_army_artillery_attack_factor = 0.15 }
+					add_to_variable = { lty_s1_equipment_capture_factor = 0.1 }
+					add_to_variable = { lty_s1_special_forces_cap = 0.15 }
+					add_to_variable = { lty_s1_special_forces_attack_factor = 0.1 }
+					add_to_variable = { lty_s1_special_forces_defence_factor = 0.1 }
+					add_to_variable = { lty_s1_acclimatization_cold_climate_gain_factor = 0.2 }
+					add_to_variable = { lty_s1_acclimatization_hot_climate_gain_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_pt_t3 }
+					add_to_variable = { lty_s1_army_attack_factor = 0.05 }
+					add_to_variable = { lty_s1_breakthrough_factor = 0.1 }
+					add_to_variable = { lty_s1_fortification_damage = 0.2 }
+					add_to_variable = { lty_s1_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s1_army_core_defence_factor = 0.05 }
+					add_to_variable = { lty_s1_land_reinforce_rate = 0.015 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_potianguang }
+					add_to_variable = { lty_s1_initiative_factor = 0.1 }
+					add_to_variable = { lty_s1_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s1_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s1_planning_speed = 0.1 }
+					add_to_variable = { lty_s1_max_planning = 0.1 }
+					add_to_variable = { lty_s1_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_potianguang }
+					add_to_variable = { lty_s1_army_org_factor = 0.05 }
+					add_to_variable = { lty_s1_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s1_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s1_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s1_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s1_training_time_factor = -0.1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_1_id = 12 } }
+				# sailor
+				add_to_variable = { lty_s1_crew_rate = 0.1 }
+				add_to_variable = { lty_s1_production_speed_dockyard_factor = 0.15 }
+				add_to_variable = { lty_s1_conscription_factor = 0.05 }
+				add_to_variable = { lty_s1_research_speed_factor = 0.02 }
+				if = {
+					limit = { has_country_flag = lty_done_sl_t1 }
+					add_to_variable = { lty_s1_crew_rate = 0.05 }
+					add_to_variable = { lty_s1_production_speed_dockyard_factor = 0.05 }
+					add_to_variable = { lty_s1_training_time_factor = -0.1 }
+					add_to_variable = { lty_s1_conscription_factor = 0.05 }
+					add_to_variable = { lty_s1_stability_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t2 }
+					add_to_variable = { lty_s1_naval_critical_effect_factor = -0.25 }
+					add_to_variable = { lty_s1_navy_max_range_factor = 0.15 }
+					add_to_variable = { lty_s1_convoy_escort_efficiency = 0.15 }
+					add_to_variable = { lty_s1_crew_rate = 0.1 }
+					add_to_variable = { lty_s1_critical_receive_chance = -0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t3a }
+					add_to_variable = { lty_s1_industrial_capacity_dockyard = 0.15 }
+					add_to_variable = { lty_s1_refit_speed = 0.25 }
+					add_to_variable = { lty_s1_refit_ic_cost = -0.25 }
+					add_to_variable = { lty_s1_positioning = 0.15 }
+					add_to_variable = { lty_s1_navy_capital_ship_attack_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t3b }
+					add_to_variable = { lty_s1_convoy_raiding_efficiency_factor = 0.2 }
+					add_to_variable = { lty_s1_invasion_preparation = -0.2 }
+					add_to_variable = { lty_s1_amphibious_invasion = 0.2 }
+					add_to_variable = { lty_s1_stability_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_sailor }
+					add_to_variable = { lty_s1_initiative_factor = 0.1 }
+					add_to_variable = { lty_s1_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s1_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s1_planning_speed = 0.1 }
+					add_to_variable = { lty_s1_max_planning = 0.1 }
+					add_to_variable = { lty_s1_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_sailor }
+					add_to_variable = { lty_s1_army_org_factor = 0.05 }
+					add_to_variable = { lty_s1_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s1_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s1_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s1_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s1_training_time_factor = -0.1 }
+				}
+				multiply_variable = { lty_s1_crew_rate = lty_navy_share }
+				add_to_variable = { lty_s1_conscription_factor = lty_s1_crew_rate }
+			}
+			multiply_variable = { lty_s1_acclimatization_cold_climate_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_acclimatization_hot_climate_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_ace_generation_chance_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_cas_present_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_equipment_upgrade_xp_cost = lty_scale_factor }
+			multiply_variable = { lty_s1_air_manpower_requirement_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_mission_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s1_air_night_penalty = lty_scale_factor }
+			multiply_variable = { lty_s1_air_range_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_strategic_bomber_bombing_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_air_superiority_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s1_air_weather_penalty = lty_scale_factor }
+			multiply_variable = { lty_s1_airforce_intel_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_amphibious_invasion = lty_scale_factor }
+			multiply_variable = { lty_s1_annex_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_armor_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_armor_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_artillery_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_core_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_core_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_fuel_consumption_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_morale_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_org_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_army_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_attrition = lty_scale_factor }
+			multiply_variable = { lty_s1_boost_ideology_mission_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_breakthrough_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_casualty_trickleback = lty_scale_factor }
+			multiply_variable = { lty_s1_cic_construction_boost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_civilian_intel_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_command_abilities_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_command_power_gain_mult = lty_scale_factor }
+			multiply_variable = { lty_s1_compliance_gain = lty_scale_factor }
+			multiply_variable = { lty_s1_compliance_growth_on_our_occupied_states = lty_scale_factor }
+			multiply_variable = { lty_s1_conscription = lty_scale_factor }
+			multiply_variable = { lty_s1_conscription_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_consumer_goods_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_conversion_cost_civ_to_mil_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_convoy_escort_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s1_convoy_raiding_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_coordination_bonus = lty_scale_factor }
+			multiply_variable = { lty_s1_critical_receive_chance = lty_scale_factor }
+			multiply_variable = { lty_s1_decryption_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_decryption_power_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_defensive_war_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_economy_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_equipment_capture_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_equipment_conversion_speed = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_gain_air = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_gain_air_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_gain_army = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_gain_army_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_gain_navy = lty_scale_factor }
+			multiply_variable = { lty_s1_experience_loss_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_faction_trade_opinion_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_fortification_damage = lty_scale_factor }
+			multiply_variable = { lty_s1_fuel_gain_factor_from_states = lty_scale_factor }
+			multiply_variable = { lty_s1_generate_wargoal_tension = lty_scale_factor }
+			multiply_variable = { lty_s1_global_building_slots_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_guarantee_cost = lty_scale_factor }
+			multiply_variable = { lty_s1_heat_attrition_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_high_command_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_improve_relations_maintain_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_industrial_capacity_dockyard = lty_scale_factor }
+			multiply_variable = { lty_s1_industrial_capacity_factory = lty_scale_factor }
+			multiply_variable = { lty_s1_industry_free_repair_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_industry_repair_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_initiative_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_intel_from_operatives_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_intel_network_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_invasion_preparation = lty_scale_factor }
+			multiply_variable = { lty_s1_join_faction_tension = lty_scale_factor }
+			multiply_variable = { lty_s1_justify_war_goal_time = lty_scale_factor }
+			multiply_variable = { lty_s1_land_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_land_equipment_upgrade_xp_cost = lty_scale_factor }
+			multiply_variable = { lty_s1_land_reinforce_rate = lty_scale_factor }
+			multiply_variable = { lty_s1_lend_lease_tension = lty_scale_factor }
+			multiply_variable = { lty_s1_license_production_speed = lty_scale_factor }
+			multiply_variable = { lty_s1_license_purchase_cost = lty_scale_factor }
+			multiply_variable = { lty_s1_line_change_production_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_local_resources_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_max_dig_in_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_max_fuel_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_max_planning = lty_scale_factor }
+			multiply_variable = { lty_s1_military_industrial_organization_funds_gain = lty_scale_factor }
+			multiply_variable = { lty_s1_military_industrial_organization_research_bonus = lty_scale_factor }
+			multiply_variable = { lty_s1_military_leader_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_mobilization_laws_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_mobilization_speed = lty_scale_factor }
+			multiply_variable = { lty_s1_naval_critical_effect_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_naval_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_navy_capital_ship_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_navy_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_navy_max_range_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_navy_weather_penalty = lty_scale_factor }
+			multiply_variable = { lty_s1_non_core_manpower = lty_scale_factor }
+			multiply_variable = { lty_s1_nuclear_production_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_operation_cost = lty_scale_factor }
+			multiply_variable = { lty_s1_operation_outcome = lty_scale_factor }
+			multiply_variable = { lty_s1_opinion_gain_monthly_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_opinion_gain_monthly_same_ideology_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_org_loss_when_moving = lty_scale_factor }
+			multiply_variable = { lty_s1_out_of_supply_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_planning_speed = lty_scale_factor }
+			multiply_variable = { lty_s1_political_advisor_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_political_power_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_political_power_gain = lty_scale_factor }
+			multiply_variable = { lty_s1_positioning = lty_scale_factor }
+			multiply_variable = { lty_s1_production_factory_efficiency_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_factory_max_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_factory_start_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_lack_of_resource_penalty_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_air_base_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_anti_air_building_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_arms_factory_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_buildings_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_bunker_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_dockyard_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_facility_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_industrial_complex_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_infrastructure_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_radar_station_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_rail_way_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_rocket_site_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_supply_node_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_production_speed_synthetic_refinery_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_propaganda_mission_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_puppet_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_recon_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_refit_ic_cost = lty_scale_factor }
+			multiply_variable = { lty_s1_refit_speed = lty_scale_factor }
+			multiply_variable = { lty_s1_required_garrison_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_research_sharing_per_country_bonus_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_research_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_resistance_damage_to_garrison = lty_scale_factor }
+			multiply_variable = { lty_s1_resistance_growth = lty_scale_factor }
+			multiply_variable = { lty_s1_resistance_growth_on_our_occupied_states = lty_scale_factor }
+			multiply_variable = { lty_s1_resistance_target = lty_scale_factor }
+			multiply_variable = { lty_s1_scientist_xp_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_send_volunteer_divisions_required = lty_scale_factor }
+			multiply_variable = { lty_s1_send_volunteers_tension = lty_scale_factor }
+			multiply_variable = { lty_s1_special_forces_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_special_forces_cap = lty_scale_factor }
+			multiply_variable = { lty_s1_special_forces_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_special_project_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_specialization_air_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_subjects_autonomy_gain = lty_scale_factor }
+			multiply_variable = { lty_s1_subversive_activites_upkeep = lty_scale_factor }
+			multiply_variable = { lty_s1_supply_consumption_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_supply_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_supply_node_range = lty_scale_factor }
+			multiply_variable = { lty_s1_surrender_limit = lty_scale_factor }
+			multiply_variable = { lty_s1_theorist_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_trade_laws_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_trade_opinion_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_training_time_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_truck_attrition_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_war_support_factor = lty_scale_factor }
+			multiply_variable = { lty_s1_weekly_casualties_war_support = lty_scale_factor }
+			multiply_variable = { lty_s1_winter_attrition_factor = lty_scale_factor }
+		}
+		lty_sync_slot_1_dm = yes
+
+		# Seat 2: clear every contribution before evaluating the occupant.
+		set_variable = { lty_s2_acclimatization_cold_climate_gain_factor = 0 }
+		set_variable = { lty_s2_acclimatization_hot_climate_gain_factor = 0 }
+		set_variable = { lty_s2_air_ace_generation_chance_factor = 0 }
+		set_variable = { lty_s2_air_cas_present_factor = 0 }
+		set_variable = { lty_s2_air_chief_cost_factor = 0 }
+		set_variable = { lty_s2_air_doctrine_cost_factor = 0 }
+		set_variable = { lty_s2_air_equipment_upgrade_xp_cost = 0 }
+		set_variable = { lty_s2_air_manpower_requirement_factor = 0 }
+		set_variable = { lty_s2_air_mission_efficiency = 0 }
+		set_variable = { lty_s2_air_night_penalty = 0 }
+		set_variable = { lty_s2_air_range_factor = 0 }
+		set_variable = { lty_s2_air_strategic_bomber_bombing_factor = 0 }
+		set_variable = { lty_s2_air_superiority_efficiency = 0 }
+		set_variable = { lty_s2_air_volunteer_cap = 0 }
+		set_variable = { lty_s2_air_weather_penalty = 0 }
+		set_variable = { lty_s2_airforce_intel_factor = 0 }
+		set_variable = { lty_s2_amphibious_invasion = 0 }
+		set_variable = { lty_s2_annex_cost_factor = 0 }
+		set_variable = { lty_s2_army_armor_attack_factor = 0 }
+		set_variable = { lty_s2_army_armor_defence_factor = 0 }
+		set_variable = { lty_s2_army_artillery_attack_factor = 0 }
+		set_variable = { lty_s2_army_attack_factor = 0 }
+		set_variable = { lty_s2_army_chief_cost_factor = 0 }
+		set_variable = { lty_s2_army_core_attack_factor = 0 }
+		set_variable = { lty_s2_army_core_defence_factor = 0 }
+		set_variable = { lty_s2_army_fuel_consumption_factor = 0 }
+		set_variable = { lty_s2_army_morale_factor = 0 }
+		set_variable = { lty_s2_army_org_factor = 0 }
+		set_variable = { lty_s2_army_speed_factor = 0 }
+		set_variable = { lty_s2_attrition = 0 }
+		set_variable = { lty_s2_boost_ideology_mission_factor = 0 }
+		set_variable = { lty_s2_breakthrough_factor = 0 }
+		set_variable = { lty_s2_casualty_trickleback = 0 }
+		set_variable = { lty_s2_cic_construction_boost_factor = 0 }
+		set_variable = { lty_s2_civilian_intel_factor = 0 }
+		set_variable = { lty_s2_command_abilities_cost_factor = 0 }
+		set_variable = { lty_s2_command_power_gain_mult = 0 }
+		set_variable = { lty_s2_compliance_gain = 0 }
+		set_variable = { lty_s2_compliance_growth_on_our_occupied_states = 0 }
+		set_variable = { lty_s2_conscription = 0 }
+		set_variable = { lty_s2_conscription_factor = 0 }
+		set_variable = { lty_s2_consumer_goods_factor = 0 }
+		set_variable = { lty_s2_conversion_cost_civ_to_mil_factor = 0 }
+		set_variable = { lty_s2_convoy_escort_efficiency = 0 }
+		set_variable = { lty_s2_convoy_raiding_efficiency_factor = 0 }
+		set_variable = { lty_s2_coordination_bonus = 0 }
+		set_variable = { lty_s2_critical_receive_chance = 0 }
+		set_variable = { lty_s2_decryption_factor = 0 }
+		set_variable = { lty_s2_decryption_power_factor = 0 }
+		set_variable = { lty_s2_defensive_war_stability_factor = 0 }
+		set_variable = { lty_s2_economy_cost_factor = 0 }
+		set_variable = { lty_s2_equipment_capture_factor = 0 }
+		set_variable = { lty_s2_equipment_conversion_speed = 0 }
+		set_variable = { lty_s2_experience_gain_air = 0 }
+		set_variable = { lty_s2_experience_gain_air_factor = 0 }
+		set_variable = { lty_s2_experience_gain_army = 0 }
+		set_variable = { lty_s2_experience_gain_army_factor = 0 }
+		set_variable = { lty_s2_experience_gain_factor = 0 }
+		set_variable = { lty_s2_experience_gain_navy = 0 }
+		set_variable = { lty_s2_experience_loss_factor = 0 }
+		set_variable = { lty_s2_faction_trade_opinion_factor = 0 }
+		set_variable = { lty_s2_fortification_damage = 0 }
+		set_variable = { lty_s2_fuel_gain_factor_from_states = 0 }
+		set_variable = { lty_s2_generate_wargoal_tension = 0 }
+		set_variable = { lty_s2_global_building_slots_factor = 0 }
+		set_variable = { lty_s2_guarantee_cost = 0 }
+		set_variable = { lty_s2_heat_attrition_factor = 0 }
+		set_variable = { lty_s2_high_command_cost_factor = 0 }
+		set_variable = { lty_s2_improve_relations_maintain_cost_factor = 0 }
+		set_variable = { lty_s2_industrial_capacity_dockyard = 0 }
+		set_variable = { lty_s2_industrial_capacity_factory = 0 }
+		set_variable = { lty_s2_industry_free_repair_factor = 0 }
+		set_variable = { lty_s2_industry_repair_factor = 0 }
+		set_variable = { lty_s2_initiative_factor = 0 }
+		set_variable = { lty_s2_intel_from_operatives_factor = 0 }
+		set_variable = { lty_s2_intel_network_gain_factor = 0 }
+		set_variable = { lty_s2_invasion_preparation = 0 }
+		set_variable = { lty_s2_join_faction_tension = 0 }
+		set_variable = { lty_s2_justify_war_goal_time = 0 }
+		set_variable = { lty_s2_land_doctrine_cost_factor = 0 }
+		set_variable = { lty_s2_land_equipment_upgrade_xp_cost = 0 }
+		set_variable = { lty_s2_land_reinforce_rate = 0 }
+		set_variable = { lty_s2_lend_lease_tension = 0 }
+		set_variable = { lty_s2_license_production_speed = 0 }
+		set_variable = { lty_s2_license_purchase_cost = 0 }
+		set_variable = { lty_s2_line_change_production_efficiency_factor = 0 }
+		set_variable = { lty_s2_local_resources_factor = 0 }
+		set_variable = { lty_s2_max_command_power = 0 }
+		set_variable = { lty_s2_max_dig_in_factor = 0 }
+		set_variable = { lty_s2_max_fuel_factor = 0 }
+		set_variable = { lty_s2_max_planning = 0 }
+		set_variable = { lty_s2_military_industrial_organization_funds_gain = 0 }
+		set_variable = { lty_s2_military_industrial_organization_research_bonus = 0 }
+		set_variable = { lty_s2_military_leader_cost_factor = 0 }
+		set_variable = { lty_s2_mobilization_laws_cost_factor = 0 }
+		set_variable = { lty_s2_mobilization_speed = 0 }
+		set_variable = { lty_s2_naval_critical_effect_factor = 0 }
+		set_variable = { lty_s2_naval_doctrine_cost_factor = 0 }
+		set_variable = { lty_s2_navy_capital_ship_attack_factor = 0 }
+		set_variable = { lty_s2_navy_chief_cost_factor = 0 }
+		set_variable = { lty_s2_navy_max_range_factor = 0 }
+		set_variable = { lty_s2_navy_weather_penalty = 0 }
+		set_variable = { lty_s2_no_supply_grace = 0 }
+		set_variable = { lty_s2_non_core_manpower = 0 }
+		set_variable = { lty_s2_nuclear_production_factor = 0 }
+		set_variable = { lty_s2_operation_cost = 0 }
+		set_variable = { lty_s2_operation_outcome = 0 }
+		set_variable = { lty_s2_opinion_gain_monthly_factor = 0 }
+		set_variable = { lty_s2_opinion_gain_monthly_same_ideology_factor = 0 }
+		set_variable = { lty_s2_org_loss_when_moving = 0 }
+		set_variable = { lty_s2_out_of_supply_factor = 0 }
+		set_variable = { lty_s2_planning_speed = 0 }
+		set_variable = { lty_s2_political_advisor_cost_factor = 0 }
+		set_variable = { lty_s2_political_power_factor = 0 }
+		set_variable = { lty_s2_political_power_gain = 0 }
+		set_variable = { lty_s2_positioning = 0 }
+		set_variable = { lty_s2_production_factory_efficiency_gain_factor = 0 }
+		set_variable = { lty_s2_production_factory_max_efficiency_factor = 0 }
+		set_variable = { lty_s2_production_factory_start_efficiency_factor = 0 }
+		set_variable = { lty_s2_production_lack_of_resource_penalty_factor = 0 }
+		set_variable = { lty_s2_production_speed_air_base_factor = 0 }
+		set_variable = { lty_s2_production_speed_anti_air_building_factor = 0 }
+		set_variable = { lty_s2_production_speed_arms_factory_factor = 0 }
+		set_variable = { lty_s2_production_speed_buildings_factor = 0 }
+		set_variable = { lty_s2_production_speed_bunker_factor = 0 }
+		set_variable = { lty_s2_production_speed_dockyard_factor = 0 }
+		set_variable = { lty_s2_production_speed_facility_factor = 0 }
+		set_variable = { lty_s2_production_speed_industrial_complex_factor = 0 }
+		set_variable = { lty_s2_production_speed_infrastructure_factor = 0 }
+		set_variable = { lty_s2_production_speed_radar_station_factor = 0 }
+		set_variable = { lty_s2_production_speed_rail_way_factor = 0 }
+		set_variable = { lty_s2_production_speed_rocket_site_factor = 0 }
+		set_variable = { lty_s2_production_speed_supply_node_factor = 0 }
+		set_variable = { lty_s2_production_speed_synthetic_refinery_factor = 0 }
+		set_variable = { lty_s2_propaganda_mission_factor = 0 }
+		set_variable = { lty_s2_puppet_cost_factor = 0 }
+		set_variable = { lty_s2_recon_factor = 0 }
+		set_variable = { lty_s2_refit_ic_cost = 0 }
+		set_variable = { lty_s2_refit_speed = 0 }
+		set_variable = { lty_s2_required_garrison_factor = 0 }
+		set_variable = { lty_s2_research_sharing_per_country_bonus_factor = 0 }
+		set_variable = { lty_s2_research_speed_factor = 0 }
+		set_variable = { lty_s2_resistance_damage_to_garrison = 0 }
+		set_variable = { lty_s2_resistance_growth = 0 }
+		set_variable = { lty_s2_resistance_growth_on_our_occupied_states = 0 }
+		set_variable = { lty_s2_resistance_target = 0 }
+		set_variable = { lty_s2_scientist_xp_gain_factor = 0 }
+		set_variable = { lty_s2_send_volunteer_divisions_required = 0 }
+		set_variable = { lty_s2_send_volunteer_size = 0 }
+		set_variable = { lty_s2_send_volunteers_tension = 0 }
+		set_variable = { lty_s2_special_forces_attack_factor = 0 }
+		set_variable = { lty_s2_special_forces_cap = 0 }
+		set_variable = { lty_s2_special_forces_defence_factor = 0 }
+		set_variable = { lty_s2_special_project_speed_factor = 0 }
+		set_variable = { lty_s2_specialization_air_speed_factor = 0 }
+		set_variable = { lty_s2_stability_factor = 0 }
+		set_variable = { lty_s2_subjects_autonomy_gain = 0 }
+		set_variable = { lty_s2_subversive_activites_upkeep = 0 }
+		set_variable = { lty_s2_supply_consumption_factor = 0 }
+		set_variable = { lty_s2_supply_factor = 0 }
+		set_variable = { lty_s2_supply_node_range = 0 }
+		set_variable = { lty_s2_surrender_limit = 0 }
+		set_variable = { lty_s2_theorist_cost_factor = 0 }
+		set_variable = { lty_s2_trade_laws_cost_factor = 0 }
+		set_variable = { lty_s2_trade_opinion_factor = 0 }
+		set_variable = { lty_s2_training_time_factor = 0 }
+		set_variable = { lty_s2_truck_attrition_factor = 0 }
+		set_variable = { lty_s2_war_support_factor = 0 }
+		set_variable = { lty_s2_weekly_casualties_war_support = 0 }
+		set_variable = { lty_s2_winter_attrition_factor = 0 }
+		set_variable = { lty_s2_crew_rate = 0 }
+		if = {
+			limit = { check_variable = { lty_slot_2_id > 0 } }
+			if = {
+				limit = { check_variable = { lty_slot_2_id = 1 } }
+				# v4
+				add_to_variable = { lty_s2_political_power_gain = 0.1 }
+				add_to_variable = { lty_s2_stability_factor = 0.05 }
+				if = {
+					limit = { has_country_flag = lty_done_v4_t1 }
+					add_to_variable = { lty_s2_political_power_factor = 0.1 }
+					add_to_variable = { lty_s2_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_trade_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_mobilization_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_economy_cost_factor = -0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t2a }
+					add_to_variable = { lty_s2_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_production_speed_buildings_factor = 0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t3a }
+					add_to_variable = { lty_s2_mobilization_speed = 0.2 }
+					add_to_variable = { lty_s2_war_support_factor = 0.1 }
+					add_to_variable = { lty_s2_political_power_gain = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t2b }
+					add_to_variable = { lty_s2_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_theorist_cost_factor = -0.25 }
+					add_to_variable = { lty_s2_high_command_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_army_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_navy_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_air_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_political_power_gain = 0.15 }
+					add_to_variable = { lty_s2_command_power_gain_mult = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t3b }
+					add_to_variable = { lty_s2_max_command_power = 30 }
+					add_to_variable = { lty_s2_political_power_factor = 0.05 }
+					add_to_variable = { lty_s2_conscription_factor = 0.1 }
+					add_to_variable = { lty_s2_war_support_factor = 0.15 }
+					add_to_variable = { lty_s2_training_time_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_v4 }
+					add_to_variable = { lty_s2_political_power_gain = 0.05 }
+					add_to_variable = { lty_s2_political_power_factor = 0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.05 }
+					add_to_variable = { lty_s2_war_support_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 2 } }
+				# yuming
+				add_to_variable = { lty_s2_stability_factor = 0.05 }
+				add_to_variable = { lty_s2_required_garrison_factor = -0.1 }
+				add_to_variable = { lty_s2_resistance_target = -0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_ym_t1 }
+					add_to_variable = { lty_s2_resistance_growth = -0.15 }
+					add_to_variable = { lty_s2_resistance_damage_to_garrison = -0.15 }
+					add_to_variable = { lty_s2_required_garrison_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t2a }
+					add_to_variable = { lty_s2_compliance_gain = 0.02 }
+					add_to_variable = { lty_s2_non_core_manpower = 0.03 }
+					add_to_variable = { lty_s2_required_garrison_factor = -0.1 }
+					add_to_variable = { lty_s2_resistance_target = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t3a }
+					add_to_variable = { lty_s2_compliance_gain = 0.03 }
+					add_to_variable = { lty_s2_non_core_manpower = 0.05 }
+					add_to_variable = { lty_s2_local_resources_factor = 0.15 }
+					add_to_variable = { lty_s2_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s2_production_speed_buildings_factor = 0.05 }
+					add_to_variable = { lty_s2_annex_cost_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_yuming }
+					add_to_variable = { lty_s2_political_power_gain = 0.05 }
+					add_to_variable = { lty_s2_political_power_factor = 0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.05 }
+					add_to_variable = { lty_s2_war_support_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_yuming }
+					add_to_variable = { lty_s2_annex_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_puppet_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_lend_lease_tension = -0.3 }
+					add_to_variable = { lty_s2_send_volunteer_size = 1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t2b }
+					add_to_variable = { lty_s2_puppet_cost_factor = -0.25 }
+					add_to_variable = { lty_s2_subjects_autonomy_gain = -0.2 }
+					add_to_variable = { lty_s2_faction_trade_opinion_factor = 0.25 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t3b }
+					add_to_variable = { lty_s2_subjects_autonomy_gain = -0.3 }
+					add_to_variable = { lty_s2_research_sharing_per_country_bonus_factor = 0.2 }
+					add_to_variable = { lty_s2_political_power_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 3 } }
+				# v4j
+				add_to_variable = { lty_s2_improve_relations_maintain_cost_factor = -0.4 }
+				add_to_variable = { lty_s2_opinion_gain_monthly_factor = 0.4 }
+				add_to_variable = { lty_s2_opinion_gain_monthly_same_ideology_factor = 0.4 }
+				add_to_variable = { lty_s2_trade_opinion_factor = 0.25 }
+				add_to_variable = { lty_s2_trade_laws_cost_factor = -0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_vj_t1 }
+					add_to_variable = { lty_s2_trade_opinion_factor = 0.25 }
+					add_to_variable = { lty_s2_guarantee_cost = -0.3 }
+					add_to_variable = { lty_s2_join_faction_tension = -0.25 }
+					add_to_variable = { lty_s2_faction_trade_opinion_factor = 0.3 }
+					add_to_variable = { lty_s2_send_volunteer_size = 1 }
+					add_to_variable = { lty_s2_air_volunteer_cap = 1 }
+					add_to_variable = { lty_s2_send_volunteers_tension = -0.25 }
+					add_to_variable = { lty_s2_send_volunteer_divisions_required = -0.4 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t2 }
+					add_to_variable = { lty_s2_license_purchase_cost = -0.35 }
+					add_to_variable = { lty_s2_license_production_speed = 0.2 }
+					add_to_variable = { lty_s2_research_sharing_per_country_bonus_factor = 0.2 }
+					add_to_variable = { lty_s2_trade_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_send_volunteer_size = 1 }
+					add_to_variable = { lty_s2_send_volunteers_tension = -0.15 }
+					add_to_variable = { lty_s2_send_volunteer_divisions_required = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t3a }
+					add_to_variable = { lty_s2_send_volunteer_size = 2 }
+					add_to_variable = { lty_s2_air_volunteer_cap = 2 }
+					add_to_variable = { lty_s2_send_volunteers_tension = -0.1 }
+					add_to_variable = { lty_s2_send_volunteer_divisions_required = -0.1 }
+					add_to_variable = { lty_s2_experience_gain_army_factor = 0.2 }
+					add_to_variable = { lty_s2_experience_gain_air_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t3b }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_production_factory_efficiency_gain_factor = 0.1 }
+					add_to_variable = { lty_s2_license_purchase_cost = -0.15 }
+					add_to_variable = { lty_s2_production_factory_max_efficiency_factor = 0.08 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s2_cic_construction_boost_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s2_local_resources_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_v4j }
+					add_to_variable = { lty_s2_annex_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_puppet_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_lend_lease_tension = -0.3 }
+					add_to_variable = { lty_s2_send_volunteer_size = 1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 4 } }
+				# shiguang
+				add_to_variable = { lty_s2_production_speed_buildings_factor = 0.05 }
+				add_to_variable = { lty_s2_production_factory_efficiency_gain_factor = 0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_sg_t1a }
+					add_to_variable = { lty_s2_production_speed_industrial_complex_factor = 0.1 }
+					add_to_variable = { lty_s2_production_speed_synthetic_refinery_factor = 0.25 }
+					add_to_variable = { lty_s2_local_resources_factor = 0.15 }
+					add_to_variable = { lty_s2_production_speed_infrastructure_factor = 0.2 }
+					add_to_variable = { lty_s2_production_speed_rail_way_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t2a }
+					add_to_variable = { lty_s2_global_building_slots_factor = 0.15 }
+					add_to_variable = { lty_s2_fuel_gain_factor_from_states = 0.2 }
+					add_to_variable = { lty_s2_max_fuel_factor = 0.25 }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t3a }
+					add_to_variable = { lty_s2_production_speed_industrial_complex_factor = 0.05 }
+					add_to_variable = { lty_s2_conversion_cost_civ_to_mil_factor = -0.25 }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t1b }
+					add_to_variable = { lty_s2_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s2_industrial_capacity_factory = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t2b }
+					add_to_variable = { lty_s2_production_factory_max_efficiency_factor = 0.1 }
+					add_to_variable = { lty_s2_line_change_production_efficiency_factor = 0.15 }
+					add_to_variable = { lty_s2_production_factory_start_efficiency_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t3b }
+					add_to_variable = { lty_s2_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s2_production_factory_max_efficiency_factor = 0.05 }
+					add_to_variable = { lty_s2_equipment_conversion_speed = 0.25 }
+					add_to_variable = { lty_s2_production_lack_of_resource_penalty_factor = -0.25 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s2_military_industrial_organization_funds_gain = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_shiguang }
+					add_to_variable = { lty_s2_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s2_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s2_production_speed_supply_node_factor = 0.15 }
+					add_to_variable = { lty_s2_attrition = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_shiguang }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.1 }
+					add_to_variable = { lty_s2_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s2_surrender_limit = 0.1 }
+					add_to_variable = { lty_s2_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 5 } }
+				# eshifu
+				add_to_variable = { lty_s2_consumer_goods_factor = 0.03 }
+				add_to_variable = { lty_s2_attrition = -0.1 }
+				add_to_variable = { lty_s2_conscription = 0.005 }
+				if = {
+					limit = { has_country_flag = lty_done_es_t1 }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.03 }
+					add_to_variable = { lty_s2_stability_factor = 0.05 }
+					add_to_variable = { lty_s2_conscription = 0.01 }
+					add_to_variable = { lty_s2_conscription_factor = 0.15 }
+					add_to_variable = { lty_s2_supply_consumption_factor = -0.05 }
+					add_to_variable = { lty_s2_no_supply_grace = 12 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_es_t2 }
+					add_to_variable = { lty_s2_production_speed_supply_node_factor = 0.5 }
+					add_to_variable = { lty_s2_army_morale_factor = 0.2 }
+					add_to_variable = { lty_s2_land_reinforce_rate = 0.03 }
+					add_to_variable = { lty_s2_org_loss_when_moving = -0.15 }
+					add_to_variable = { lty_s2_attrition = -0.05 }
+					add_to_variable = { lty_s2_truck_attrition_factor = -0.25 }
+					add_to_variable = { lty_s2_no_supply_grace = 12 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_es_t3 }
+					add_to_variable = { lty_s2_supply_factor = 0.15 }
+					add_to_variable = { lty_s2_supply_consumption_factor = -0.15 }
+					add_to_variable = { lty_s2_out_of_supply_factor = -0.25 }
+					add_to_variable = { lty_s2_army_fuel_consumption_factor = -0.15 }
+					add_to_variable = { lty_s2_supply_node_range = 0.15 }
+					add_to_variable = { lty_s2_production_speed_rail_way_factor = 0.3 }
+					add_to_variable = { lty_s2_army_org_factor = 0.1 }
+					add_to_variable = { lty_s2_attrition = -0.1 }
+					add_to_variable = { lty_s2_winter_attrition_factor = -0.25 }
+					add_to_variable = { lty_s2_heat_attrition_factor = -0.25 }
+					add_to_variable = { lty_s2_no_supply_grace = 24 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_eshifu }
+					add_to_variable = { lty_s2_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s2_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s2_production_speed_supply_node_factor = 0.15 }
+					add_to_variable = { lty_s2_attrition = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_eshifu }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.1 }
+					add_to_variable = { lty_s2_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s2_surrender_limit = 0.1 }
+					add_to_variable = { lty_s2_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 6 } }
+				# sanyueyu
+				add_to_variable = { lty_s2_industry_repair_factor = 0.35 }
+				add_to_variable = { lty_s2_casualty_trickleback = 0.1 }
+				if = {
+					limit = { check_variable = { lty_war_state = 0 } }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_war_support_factor = -0.05 }
+				}
+				if = {
+					limit = { check_variable = { lty_war_state = 1 } }
+					add_to_variable = { lty_s2_war_support_factor = 0.1 }
+				}
+				if = {
+					limit = { check_variable = { lty_war_state = 2 } }
+					add_to_variable = { lty_s2_war_support_factor = -0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t1 }
+					add_to_variable = { lty_s2_industry_free_repair_factor = 0.2 }
+					add_to_variable = { lty_s2_experience_loss_factor = -0.1 }
+					add_to_variable = { lty_s2_weekly_casualties_war_support = 0.002 }
+					if = {
+						limit = { check_variable = { lty_war_state = 0 } }
+						add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t2 }
+					add_to_variable = { lty_s2_casualty_trickleback = 0.05 }
+					add_to_variable = { lty_s2_production_speed_bunker_factor = 0.2 }
+					add_to_variable = { lty_s2_production_speed_anti_air_building_factor = 0.2 }
+					add_to_variable = { lty_s2_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s2_army_core_defence_factor = 0.05 }
+					if = {
+						limit = { check_variable = { lty_war_state = 1 } }
+						add_to_variable = { lty_s2_stability_factor = 0.1 }
+					}
+					if = {
+						limit = { check_variable = { lty_war_state = 2 } }
+						add_to_variable = { lty_s2_stability_factor = -0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t3 }
+					add_to_variable = { lty_s2_industry_free_repair_factor = 0.15 }
+					add_to_variable = { lty_s2_casualty_trickleback = 0.1 }
+					add_to_variable = { lty_s2_experience_loss_factor = -0.1 }
+					add_to_variable = { lty_s2_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s2_army_core_defence_factor = 0.05 }
+					add_to_variable = { lty_s2_max_dig_in_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_sanyueyu }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.1 }
+					add_to_variable = { lty_s2_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s2_surrender_limit = 0.1 }
+					add_to_variable = { lty_s2_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 7 } }
+				# ai
+				add_to_variable = { lty_s2_research_speed_factor = 0.05 }
+				if = {
+					limit = { has_dlc = "Gotterdammerung" }
+					add_to_variable = { lty_s2_production_speed_facility_factor = 0.15 }
+				}
+				else = {
+					add_to_variable = { lty_s2_production_speed_radar_station_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t1 }
+					add_to_variable = { lty_s2_research_speed_factor = 0.05 }
+					add_to_variable = { lty_s2_decryption_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t2 }
+					add_to_variable = { lty_s2_production_factory_max_efficiency_factor = 0.03 }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s2_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s2_special_project_speed_factor = 0.1 }
+					}
+					else = {
+						add_to_variable = { lty_s2_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t3 }
+					add_to_variable = { lty_s2_research_speed_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s2_military_industrial_organization_research_bonus = 0.1 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s2_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s2_special_project_speed_factor = 0.15 }
+						add_to_variable = { lty_s2_scientist_xp_gain_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s2_nuclear_production_factor = 0.15 }
+						add_to_variable = { lty_s2_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 8 } }
+				# yehangxing
+				add_to_variable = { lty_s2_air_mission_efficiency = 0.05 }
+				add_to_variable = { lty_s2_production_speed_air_base_factor = 0.2 }
+				add_to_variable = { lty_s2_production_speed_radar_station_factor = 0.2 }
+				add_to_variable = { lty_s2_air_manpower_requirement_factor = 0.05 }
+				if = {
+					limit = { has_dlc = "La Resistance" }
+					add_to_variable = { lty_s2_decryption_power_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t1 }
+					add_to_variable = { lty_s2_experience_gain_air_factor = 0.15 }
+					add_to_variable = { lty_s2_air_equipment_upgrade_xp_cost = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s2_operation_outcome = 0.05 }
+					}
+					else = {
+						add_to_variable = { lty_s2_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t2a }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_decryption_power_factor = 0.2 }
+						add_to_variable = { lty_s2_civilian_intel_factor = 0.2 }
+						add_to_variable = { lty_s2_airforce_intel_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s2_recon_factor = 0.25 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t3a }
+					add_to_variable = { lty_s2_air_night_penalty = -0.2 }
+					add_to_variable = { lty_s2_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s2_air_superiority_efficiency = 0.15 }
+					add_to_variable = { lty_s2_air_manpower_requirement_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_operation_outcome = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t2b }
+					add_to_variable = { lty_s2_production_speed_rocket_site_factor = 0.25 }
+					add_to_variable = { lty_s2_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s2_air_superiority_efficiency = 0.1 }
+					add_to_variable = { lty_s2_air_manpower_requirement_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s2_specialization_air_speed_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s2_research_speed_factor = 0.05 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t3b }
+					add_to_variable = { lty_s2_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s2_air_superiority_efficiency = 0.05 }
+					add_to_variable = { lty_s2_air_strategic_bomber_bombing_factor = 0.15 }
+					add_to_variable = { lty_s2_air_range_factor = 0.15 }
+					add_to_variable = { lty_s2_air_ace_generation_chance_factor = 0.25 }
+					add_to_variable = { lty_s2_air_manpower_requirement_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s2_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s2_special_project_speed_factor = 0.15 }
+						add_to_variable = { lty_s2_scientist_xp_gain_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s2_nuclear_production_factor = 0.15 }
+						add_to_variable = { lty_s2_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing }
+					add_to_variable = { lty_s2_compliance_growth_on_our_occupied_states = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_operation_outcome = 0.15 }
+						add_to_variable = { lty_s2_operation_cost = -0.2 }
+						add_to_variable = { lty_s2_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s2_propaganda_mission_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s2_recon_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 9 } }
+				# rock
+				add_to_variable = { lty_s2_war_support_factor = -0.05 }
+				add_to_variable = { lty_s2_justify_war_goal_time = 0.1 }
+				add_to_variable = { lty_s2_stability_factor = -0.05 }
+				add_to_variable = { lty_s2_political_power_factor = 0.05 }
+				add_to_variable = { lty_s2_resistance_growth_on_our_occupied_states = 0.15 }
+				if = {
+					limit = { has_dlc = "La Resistance" }
+					add_to_variable = { lty_s2_intel_network_gain_factor = 0.15 }
+				}
+				else = {
+					add_to_variable = { lty_s2_recon_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t1 }
+					add_to_variable = { lty_s2_research_speed_factor = 0.02 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s2_propaganda_mission_factor = 0.2 }
+						add_to_variable = { lty_s2_intel_from_operatives_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s2_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t2 }
+					add_to_variable = { lty_s2_subversive_activites_upkeep = -0.3 }
+					add_to_variable = { lty_s2_resistance_growth_on_our_occupied_states = 0.2 }
+					add_to_variable = { lty_s2_research_speed_factor = 0.04 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_boost_ideology_mission_factor = 0.3 }
+					}
+					else = {
+						add_to_variable = { lty_s2_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t3 }
+					add_to_variable = { lty_s2_political_power_factor = 0.1 }
+					add_to_variable = { lty_s2_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s2_defensive_war_stability_factor = 0.25 }
+					add_to_variable = { lty_s2_army_core_defence_factor = 0.1 }
+					add_to_variable = { lty_s2_war_support_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock }
+					add_to_variable = { lty_s2_compliance_growth_on_our_occupied_states = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s2_operation_outcome = 0.15 }
+						add_to_variable = { lty_s2_operation_cost = -0.2 }
+						add_to_variable = { lty_s2_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s2_propaganda_mission_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s2_recon_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 10 } }
+				# quanyu
+				add_to_variable = { lty_s2_high_command_cost_factor = -0.1 }
+				add_to_variable = { lty_s2_experience_gain_army = 0.2 }
+				add_to_variable = { lty_s2_experience_gain_navy = 0.2 }
+				add_to_variable = { lty_s2_experience_gain_air = 0.2 }
+				add_to_variable = { lty_s2_command_power_gain_mult = 0.15 }
+				if = {
+					limit = { has_country_flag = lty_done_qy_t1 }
+					add_to_variable = { lty_s2_experience_gain_army_factor = 0.15 }
+					add_to_variable = { lty_s2_land_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_naval_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_air_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s2_military_leader_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_army_chief_cost_factor = -0.1 }
+					add_to_variable = { lty_s2_navy_chief_cost_factor = -0.1 }
+					add_to_variable = { lty_s2_air_chief_cost_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_qy_t2 }
+					add_to_variable = { lty_s2_justify_war_goal_time = -0.25 }
+					add_to_variable = { lty_s2_generate_wargoal_tension = -0.25 }
+					add_to_variable = { lty_s2_command_abilities_cost_factor = -0.2 }
+					add_to_variable = { lty_s2_army_org_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_qy_t3 }
+					add_to_variable = { lty_s2_army_armor_attack_factor = 0.1 }
+					add_to_variable = { lty_s2_army_armor_defence_factor = 0.05 }
+					add_to_variable = { lty_s2_army_speed_factor = 0.1 }
+					add_to_variable = { lty_s2_army_fuel_consumption_factor = -0.1 }
+					add_to_variable = { lty_s2_org_loss_when_moving = -0.15 }
+					add_to_variable = { lty_s2_land_equipment_upgrade_xp_cost = -0.3 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_quanyu }
+					add_to_variable = { lty_s2_initiative_factor = 0.1 }
+					add_to_variable = { lty_s2_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s2_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s2_planning_speed = 0.1 }
+					add_to_variable = { lty_s2_max_planning = 0.1 }
+					add_to_variable = { lty_s2_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_quanyu }
+					add_to_variable = { lty_s2_army_org_factor = 0.05 }
+					add_to_variable = { lty_s2_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s2_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s2_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s2_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s2_training_time_factor = -0.1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 11 } }
+				# potianguang
+				add_to_variable = { lty_s2_army_attack_factor = 0.05 }
+				add_to_variable = { lty_s2_army_core_attack_factor = 0.05 }
+				add_to_variable = { lty_s2_army_core_defence_factor = 0.05 }
+				if = {
+					limit = { has_country_flag = lty_done_pt_t1 }
+					add_to_variable = { lty_s2_breakthrough_factor = 0.05 }
+					add_to_variable = { lty_s2_planning_speed = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_pt_t2 }
+					add_to_variable = { lty_s2_army_artillery_attack_factor = 0.15 }
+					add_to_variable = { lty_s2_equipment_capture_factor = 0.1 }
+					add_to_variable = { lty_s2_special_forces_cap = 0.15 }
+					add_to_variable = { lty_s2_special_forces_attack_factor = 0.1 }
+					add_to_variable = { lty_s2_special_forces_defence_factor = 0.1 }
+					add_to_variable = { lty_s2_acclimatization_cold_climate_gain_factor = 0.2 }
+					add_to_variable = { lty_s2_acclimatization_hot_climate_gain_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_pt_t3 }
+					add_to_variable = { lty_s2_army_attack_factor = 0.05 }
+					add_to_variable = { lty_s2_breakthrough_factor = 0.1 }
+					add_to_variable = { lty_s2_fortification_damage = 0.2 }
+					add_to_variable = { lty_s2_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s2_army_core_defence_factor = 0.05 }
+					add_to_variable = { lty_s2_land_reinforce_rate = 0.015 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_potianguang }
+					add_to_variable = { lty_s2_initiative_factor = 0.1 }
+					add_to_variable = { lty_s2_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s2_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s2_planning_speed = 0.1 }
+					add_to_variable = { lty_s2_max_planning = 0.1 }
+					add_to_variable = { lty_s2_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_potianguang }
+					add_to_variable = { lty_s2_army_org_factor = 0.05 }
+					add_to_variable = { lty_s2_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s2_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s2_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s2_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s2_training_time_factor = -0.1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_2_id = 12 } }
+				# sailor
+				add_to_variable = { lty_s2_crew_rate = 0.1 }
+				add_to_variable = { lty_s2_production_speed_dockyard_factor = 0.15 }
+				add_to_variable = { lty_s2_conscription_factor = 0.05 }
+				add_to_variable = { lty_s2_research_speed_factor = 0.02 }
+				if = {
+					limit = { has_country_flag = lty_done_sl_t1 }
+					add_to_variable = { lty_s2_crew_rate = 0.05 }
+					add_to_variable = { lty_s2_production_speed_dockyard_factor = 0.05 }
+					add_to_variable = { lty_s2_training_time_factor = -0.1 }
+					add_to_variable = { lty_s2_conscription_factor = 0.05 }
+					add_to_variable = { lty_s2_stability_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t2 }
+					add_to_variable = { lty_s2_naval_critical_effect_factor = -0.25 }
+					add_to_variable = { lty_s2_navy_max_range_factor = 0.15 }
+					add_to_variable = { lty_s2_convoy_escort_efficiency = 0.15 }
+					add_to_variable = { lty_s2_crew_rate = 0.1 }
+					add_to_variable = { lty_s2_critical_receive_chance = -0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t3a }
+					add_to_variable = { lty_s2_industrial_capacity_dockyard = 0.15 }
+					add_to_variable = { lty_s2_refit_speed = 0.25 }
+					add_to_variable = { lty_s2_refit_ic_cost = -0.25 }
+					add_to_variable = { lty_s2_positioning = 0.15 }
+					add_to_variable = { lty_s2_navy_capital_ship_attack_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t3b }
+					add_to_variable = { lty_s2_convoy_raiding_efficiency_factor = 0.2 }
+					add_to_variable = { lty_s2_invasion_preparation = -0.2 }
+					add_to_variable = { lty_s2_amphibious_invasion = 0.2 }
+					add_to_variable = { lty_s2_stability_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_sailor }
+					add_to_variable = { lty_s2_initiative_factor = 0.1 }
+					add_to_variable = { lty_s2_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s2_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s2_planning_speed = 0.1 }
+					add_to_variable = { lty_s2_max_planning = 0.1 }
+					add_to_variable = { lty_s2_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_sailor }
+					add_to_variable = { lty_s2_army_org_factor = 0.05 }
+					add_to_variable = { lty_s2_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s2_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s2_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s2_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s2_training_time_factor = -0.1 }
+				}
+				multiply_variable = { lty_s2_crew_rate = lty_navy_share }
+				add_to_variable = { lty_s2_conscription_factor = lty_s2_crew_rate }
+			}
+			multiply_variable = { lty_s2_acclimatization_cold_climate_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_acclimatization_hot_climate_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_ace_generation_chance_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_cas_present_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_equipment_upgrade_xp_cost = lty_scale_factor }
+			multiply_variable = { lty_s2_air_manpower_requirement_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_mission_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s2_air_night_penalty = lty_scale_factor }
+			multiply_variable = { lty_s2_air_range_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_strategic_bomber_bombing_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_air_superiority_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s2_air_weather_penalty = lty_scale_factor }
+			multiply_variable = { lty_s2_airforce_intel_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_amphibious_invasion = lty_scale_factor }
+			multiply_variable = { lty_s2_annex_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_armor_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_armor_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_artillery_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_core_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_core_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_fuel_consumption_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_morale_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_org_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_army_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_attrition = lty_scale_factor }
+			multiply_variable = { lty_s2_boost_ideology_mission_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_breakthrough_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_casualty_trickleback = lty_scale_factor }
+			multiply_variable = { lty_s2_cic_construction_boost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_civilian_intel_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_command_abilities_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_command_power_gain_mult = lty_scale_factor }
+			multiply_variable = { lty_s2_compliance_gain = lty_scale_factor }
+			multiply_variable = { lty_s2_compliance_growth_on_our_occupied_states = lty_scale_factor }
+			multiply_variable = { lty_s2_conscription = lty_scale_factor }
+			multiply_variable = { lty_s2_conscription_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_consumer_goods_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_conversion_cost_civ_to_mil_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_convoy_escort_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s2_convoy_raiding_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_coordination_bonus = lty_scale_factor }
+			multiply_variable = { lty_s2_critical_receive_chance = lty_scale_factor }
+			multiply_variable = { lty_s2_decryption_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_decryption_power_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_defensive_war_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_economy_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_equipment_capture_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_equipment_conversion_speed = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_gain_air = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_gain_air_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_gain_army = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_gain_army_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_gain_navy = lty_scale_factor }
+			multiply_variable = { lty_s2_experience_loss_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_faction_trade_opinion_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_fortification_damage = lty_scale_factor }
+			multiply_variable = { lty_s2_fuel_gain_factor_from_states = lty_scale_factor }
+			multiply_variable = { lty_s2_generate_wargoal_tension = lty_scale_factor }
+			multiply_variable = { lty_s2_global_building_slots_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_guarantee_cost = lty_scale_factor }
+			multiply_variable = { lty_s2_heat_attrition_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_high_command_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_improve_relations_maintain_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_industrial_capacity_dockyard = lty_scale_factor }
+			multiply_variable = { lty_s2_industrial_capacity_factory = lty_scale_factor }
+			multiply_variable = { lty_s2_industry_free_repair_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_industry_repair_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_initiative_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_intel_from_operatives_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_intel_network_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_invasion_preparation = lty_scale_factor }
+			multiply_variable = { lty_s2_join_faction_tension = lty_scale_factor }
+			multiply_variable = { lty_s2_justify_war_goal_time = lty_scale_factor }
+			multiply_variable = { lty_s2_land_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_land_equipment_upgrade_xp_cost = lty_scale_factor }
+			multiply_variable = { lty_s2_land_reinforce_rate = lty_scale_factor }
+			multiply_variable = { lty_s2_lend_lease_tension = lty_scale_factor }
+			multiply_variable = { lty_s2_license_production_speed = lty_scale_factor }
+			multiply_variable = { lty_s2_license_purchase_cost = lty_scale_factor }
+			multiply_variable = { lty_s2_line_change_production_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_local_resources_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_max_dig_in_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_max_fuel_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_max_planning = lty_scale_factor }
+			multiply_variable = { lty_s2_military_industrial_organization_funds_gain = lty_scale_factor }
+			multiply_variable = { lty_s2_military_industrial_organization_research_bonus = lty_scale_factor }
+			multiply_variable = { lty_s2_military_leader_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_mobilization_laws_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_mobilization_speed = lty_scale_factor }
+			multiply_variable = { lty_s2_naval_critical_effect_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_naval_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_navy_capital_ship_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_navy_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_navy_max_range_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_navy_weather_penalty = lty_scale_factor }
+			multiply_variable = { lty_s2_non_core_manpower = lty_scale_factor }
+			multiply_variable = { lty_s2_nuclear_production_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_operation_cost = lty_scale_factor }
+			multiply_variable = { lty_s2_operation_outcome = lty_scale_factor }
+			multiply_variable = { lty_s2_opinion_gain_monthly_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_opinion_gain_monthly_same_ideology_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_org_loss_when_moving = lty_scale_factor }
+			multiply_variable = { lty_s2_out_of_supply_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_planning_speed = lty_scale_factor }
+			multiply_variable = { lty_s2_political_advisor_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_political_power_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_political_power_gain = lty_scale_factor }
+			multiply_variable = { lty_s2_positioning = lty_scale_factor }
+			multiply_variable = { lty_s2_production_factory_efficiency_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_factory_max_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_factory_start_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_lack_of_resource_penalty_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_air_base_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_anti_air_building_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_arms_factory_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_buildings_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_bunker_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_dockyard_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_facility_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_industrial_complex_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_infrastructure_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_radar_station_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_rail_way_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_rocket_site_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_supply_node_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_production_speed_synthetic_refinery_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_propaganda_mission_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_puppet_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_recon_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_refit_ic_cost = lty_scale_factor }
+			multiply_variable = { lty_s2_refit_speed = lty_scale_factor }
+			multiply_variable = { lty_s2_required_garrison_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_research_sharing_per_country_bonus_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_research_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_resistance_damage_to_garrison = lty_scale_factor }
+			multiply_variable = { lty_s2_resistance_growth = lty_scale_factor }
+			multiply_variable = { lty_s2_resistance_growth_on_our_occupied_states = lty_scale_factor }
+			multiply_variable = { lty_s2_resistance_target = lty_scale_factor }
+			multiply_variable = { lty_s2_scientist_xp_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_send_volunteer_divisions_required = lty_scale_factor }
+			multiply_variable = { lty_s2_send_volunteers_tension = lty_scale_factor }
+			multiply_variable = { lty_s2_special_forces_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_special_forces_cap = lty_scale_factor }
+			multiply_variable = { lty_s2_special_forces_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_special_project_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_specialization_air_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_subjects_autonomy_gain = lty_scale_factor }
+			multiply_variable = { lty_s2_subversive_activites_upkeep = lty_scale_factor }
+			multiply_variable = { lty_s2_supply_consumption_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_supply_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_supply_node_range = lty_scale_factor }
+			multiply_variable = { lty_s2_surrender_limit = lty_scale_factor }
+			multiply_variable = { lty_s2_theorist_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_trade_laws_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_trade_opinion_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_training_time_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_truck_attrition_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_war_support_factor = lty_scale_factor }
+			multiply_variable = { lty_s2_weekly_casualties_war_support = lty_scale_factor }
+			multiply_variable = { lty_s2_winter_attrition_factor = lty_scale_factor }
+		}
+		lty_sync_slot_2_dm = yes
+
+		# Seat 3: clear every contribution before evaluating the occupant.
+		set_variable = { lty_s3_acclimatization_cold_climate_gain_factor = 0 }
+		set_variable = { lty_s3_acclimatization_hot_climate_gain_factor = 0 }
+		set_variable = { lty_s3_air_ace_generation_chance_factor = 0 }
+		set_variable = { lty_s3_air_cas_present_factor = 0 }
+		set_variable = { lty_s3_air_chief_cost_factor = 0 }
+		set_variable = { lty_s3_air_doctrine_cost_factor = 0 }
+		set_variable = { lty_s3_air_equipment_upgrade_xp_cost = 0 }
+		set_variable = { lty_s3_air_manpower_requirement_factor = 0 }
+		set_variable = { lty_s3_air_mission_efficiency = 0 }
+		set_variable = { lty_s3_air_night_penalty = 0 }
+		set_variable = { lty_s3_air_range_factor = 0 }
+		set_variable = { lty_s3_air_strategic_bomber_bombing_factor = 0 }
+		set_variable = { lty_s3_air_superiority_efficiency = 0 }
+		set_variable = { lty_s3_air_volunteer_cap = 0 }
+		set_variable = { lty_s3_air_weather_penalty = 0 }
+		set_variable = { lty_s3_airforce_intel_factor = 0 }
+		set_variable = { lty_s3_amphibious_invasion = 0 }
+		set_variable = { lty_s3_annex_cost_factor = 0 }
+		set_variable = { lty_s3_army_armor_attack_factor = 0 }
+		set_variable = { lty_s3_army_armor_defence_factor = 0 }
+		set_variable = { lty_s3_army_artillery_attack_factor = 0 }
+		set_variable = { lty_s3_army_attack_factor = 0 }
+		set_variable = { lty_s3_army_chief_cost_factor = 0 }
+		set_variable = { lty_s3_army_core_attack_factor = 0 }
+		set_variable = { lty_s3_army_core_defence_factor = 0 }
+		set_variable = { lty_s3_army_fuel_consumption_factor = 0 }
+		set_variable = { lty_s3_army_morale_factor = 0 }
+		set_variable = { lty_s3_army_org_factor = 0 }
+		set_variable = { lty_s3_army_speed_factor = 0 }
+		set_variable = { lty_s3_attrition = 0 }
+		set_variable = { lty_s3_boost_ideology_mission_factor = 0 }
+		set_variable = { lty_s3_breakthrough_factor = 0 }
+		set_variable = { lty_s3_casualty_trickleback = 0 }
+		set_variable = { lty_s3_cic_construction_boost_factor = 0 }
+		set_variable = { lty_s3_civilian_intel_factor = 0 }
+		set_variable = { lty_s3_command_abilities_cost_factor = 0 }
+		set_variable = { lty_s3_command_power_gain_mult = 0 }
+		set_variable = { lty_s3_compliance_gain = 0 }
+		set_variable = { lty_s3_compliance_growth_on_our_occupied_states = 0 }
+		set_variable = { lty_s3_conscription = 0 }
+		set_variable = { lty_s3_conscription_factor = 0 }
+		set_variable = { lty_s3_consumer_goods_factor = 0 }
+		set_variable = { lty_s3_conversion_cost_civ_to_mil_factor = 0 }
+		set_variable = { lty_s3_convoy_escort_efficiency = 0 }
+		set_variable = { lty_s3_convoy_raiding_efficiency_factor = 0 }
+		set_variable = { lty_s3_coordination_bonus = 0 }
+		set_variable = { lty_s3_critical_receive_chance = 0 }
+		set_variable = { lty_s3_decryption_factor = 0 }
+		set_variable = { lty_s3_decryption_power_factor = 0 }
+		set_variable = { lty_s3_defensive_war_stability_factor = 0 }
+		set_variable = { lty_s3_economy_cost_factor = 0 }
+		set_variable = { lty_s3_equipment_capture_factor = 0 }
+		set_variable = { lty_s3_equipment_conversion_speed = 0 }
+		set_variable = { lty_s3_experience_gain_air = 0 }
+		set_variable = { lty_s3_experience_gain_air_factor = 0 }
+		set_variable = { lty_s3_experience_gain_army = 0 }
+		set_variable = { lty_s3_experience_gain_army_factor = 0 }
+		set_variable = { lty_s3_experience_gain_factor = 0 }
+		set_variable = { lty_s3_experience_gain_navy = 0 }
+		set_variable = { lty_s3_experience_loss_factor = 0 }
+		set_variable = { lty_s3_faction_trade_opinion_factor = 0 }
+		set_variable = { lty_s3_fortification_damage = 0 }
+		set_variable = { lty_s3_fuel_gain_factor_from_states = 0 }
+		set_variable = { lty_s3_generate_wargoal_tension = 0 }
+		set_variable = { lty_s3_global_building_slots_factor = 0 }
+		set_variable = { lty_s3_guarantee_cost = 0 }
+		set_variable = { lty_s3_heat_attrition_factor = 0 }
+		set_variable = { lty_s3_high_command_cost_factor = 0 }
+		set_variable = { lty_s3_improve_relations_maintain_cost_factor = 0 }
+		set_variable = { lty_s3_industrial_capacity_dockyard = 0 }
+		set_variable = { lty_s3_industrial_capacity_factory = 0 }
+		set_variable = { lty_s3_industry_free_repair_factor = 0 }
+		set_variable = { lty_s3_industry_repair_factor = 0 }
+		set_variable = { lty_s3_initiative_factor = 0 }
+		set_variable = { lty_s3_intel_from_operatives_factor = 0 }
+		set_variable = { lty_s3_intel_network_gain_factor = 0 }
+		set_variable = { lty_s3_invasion_preparation = 0 }
+		set_variable = { lty_s3_join_faction_tension = 0 }
+		set_variable = { lty_s3_justify_war_goal_time = 0 }
+		set_variable = { lty_s3_land_doctrine_cost_factor = 0 }
+		set_variable = { lty_s3_land_equipment_upgrade_xp_cost = 0 }
+		set_variable = { lty_s3_land_reinforce_rate = 0 }
+		set_variable = { lty_s3_lend_lease_tension = 0 }
+		set_variable = { lty_s3_license_production_speed = 0 }
+		set_variable = { lty_s3_license_purchase_cost = 0 }
+		set_variable = { lty_s3_line_change_production_efficiency_factor = 0 }
+		set_variable = { lty_s3_local_resources_factor = 0 }
+		set_variable = { lty_s3_max_command_power = 0 }
+		set_variable = { lty_s3_max_dig_in_factor = 0 }
+		set_variable = { lty_s3_max_fuel_factor = 0 }
+		set_variable = { lty_s3_max_planning = 0 }
+		set_variable = { lty_s3_military_industrial_organization_funds_gain = 0 }
+		set_variable = { lty_s3_military_industrial_organization_research_bonus = 0 }
+		set_variable = { lty_s3_military_leader_cost_factor = 0 }
+		set_variable = { lty_s3_mobilization_laws_cost_factor = 0 }
+		set_variable = { lty_s3_mobilization_speed = 0 }
+		set_variable = { lty_s3_naval_critical_effect_factor = 0 }
+		set_variable = { lty_s3_naval_doctrine_cost_factor = 0 }
+		set_variable = { lty_s3_navy_capital_ship_attack_factor = 0 }
+		set_variable = { lty_s3_navy_chief_cost_factor = 0 }
+		set_variable = { lty_s3_navy_max_range_factor = 0 }
+		set_variable = { lty_s3_navy_weather_penalty = 0 }
+		set_variable = { lty_s3_no_supply_grace = 0 }
+		set_variable = { lty_s3_non_core_manpower = 0 }
+		set_variable = { lty_s3_nuclear_production_factor = 0 }
+		set_variable = { lty_s3_operation_cost = 0 }
+		set_variable = { lty_s3_operation_outcome = 0 }
+		set_variable = { lty_s3_opinion_gain_monthly_factor = 0 }
+		set_variable = { lty_s3_opinion_gain_monthly_same_ideology_factor = 0 }
+		set_variable = { lty_s3_org_loss_when_moving = 0 }
+		set_variable = { lty_s3_out_of_supply_factor = 0 }
+		set_variable = { lty_s3_planning_speed = 0 }
+		set_variable = { lty_s3_political_advisor_cost_factor = 0 }
+		set_variable = { lty_s3_political_power_factor = 0 }
+		set_variable = { lty_s3_political_power_gain = 0 }
+		set_variable = { lty_s3_positioning = 0 }
+		set_variable = { lty_s3_production_factory_efficiency_gain_factor = 0 }
+		set_variable = { lty_s3_production_factory_max_efficiency_factor = 0 }
+		set_variable = { lty_s3_production_factory_start_efficiency_factor = 0 }
+		set_variable = { lty_s3_production_lack_of_resource_penalty_factor = 0 }
+		set_variable = { lty_s3_production_speed_air_base_factor = 0 }
+		set_variable = { lty_s3_production_speed_anti_air_building_factor = 0 }
+		set_variable = { lty_s3_production_speed_arms_factory_factor = 0 }
+		set_variable = { lty_s3_production_speed_buildings_factor = 0 }
+		set_variable = { lty_s3_production_speed_bunker_factor = 0 }
+		set_variable = { lty_s3_production_speed_dockyard_factor = 0 }
+		set_variable = { lty_s3_production_speed_facility_factor = 0 }
+		set_variable = { lty_s3_production_speed_industrial_complex_factor = 0 }
+		set_variable = { lty_s3_production_speed_infrastructure_factor = 0 }
+		set_variable = { lty_s3_production_speed_radar_station_factor = 0 }
+		set_variable = { lty_s3_production_speed_rail_way_factor = 0 }
+		set_variable = { lty_s3_production_speed_rocket_site_factor = 0 }
+		set_variable = { lty_s3_production_speed_supply_node_factor = 0 }
+		set_variable = { lty_s3_production_speed_synthetic_refinery_factor = 0 }
+		set_variable = { lty_s3_propaganda_mission_factor = 0 }
+		set_variable = { lty_s3_puppet_cost_factor = 0 }
+		set_variable = { lty_s3_recon_factor = 0 }
+		set_variable = { lty_s3_refit_ic_cost = 0 }
+		set_variable = { lty_s3_refit_speed = 0 }
+		set_variable = { lty_s3_required_garrison_factor = 0 }
+		set_variable = { lty_s3_research_sharing_per_country_bonus_factor = 0 }
+		set_variable = { lty_s3_research_speed_factor = 0 }
+		set_variable = { lty_s3_resistance_damage_to_garrison = 0 }
+		set_variable = { lty_s3_resistance_growth = 0 }
+		set_variable = { lty_s3_resistance_growth_on_our_occupied_states = 0 }
+		set_variable = { lty_s3_resistance_target = 0 }
+		set_variable = { lty_s3_scientist_xp_gain_factor = 0 }
+		set_variable = { lty_s3_send_volunteer_divisions_required = 0 }
+		set_variable = { lty_s3_send_volunteer_size = 0 }
+		set_variable = { lty_s3_send_volunteers_tension = 0 }
+		set_variable = { lty_s3_special_forces_attack_factor = 0 }
+		set_variable = { lty_s3_special_forces_cap = 0 }
+		set_variable = { lty_s3_special_forces_defence_factor = 0 }
+		set_variable = { lty_s3_special_project_speed_factor = 0 }
+		set_variable = { lty_s3_specialization_air_speed_factor = 0 }
+		set_variable = { lty_s3_stability_factor = 0 }
+		set_variable = { lty_s3_subjects_autonomy_gain = 0 }
+		set_variable = { lty_s3_subversive_activites_upkeep = 0 }
+		set_variable = { lty_s3_supply_consumption_factor = 0 }
+		set_variable = { lty_s3_supply_factor = 0 }
+		set_variable = { lty_s3_supply_node_range = 0 }
+		set_variable = { lty_s3_surrender_limit = 0 }
+		set_variable = { lty_s3_theorist_cost_factor = 0 }
+		set_variable = { lty_s3_trade_laws_cost_factor = 0 }
+		set_variable = { lty_s3_trade_opinion_factor = 0 }
+		set_variable = { lty_s3_training_time_factor = 0 }
+		set_variable = { lty_s3_truck_attrition_factor = 0 }
+		set_variable = { lty_s3_war_support_factor = 0 }
+		set_variable = { lty_s3_weekly_casualties_war_support = 0 }
+		set_variable = { lty_s3_winter_attrition_factor = 0 }
+		set_variable = { lty_s3_crew_rate = 0 }
+		if = {
+			limit = { check_variable = { lty_slot_3_id > 0 } }
+			if = {
+				limit = { check_variable = { lty_slot_3_id = 1 } }
+				# v4
+				add_to_variable = { lty_s3_political_power_gain = 0.1 }
+				add_to_variable = { lty_s3_stability_factor = 0.05 }
+				if = {
+					limit = { has_country_flag = lty_done_v4_t1 }
+					add_to_variable = { lty_s3_political_power_factor = 0.1 }
+					add_to_variable = { lty_s3_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_trade_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_mobilization_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_economy_cost_factor = -0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t2a }
+					add_to_variable = { lty_s3_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_production_speed_buildings_factor = 0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t3a }
+					add_to_variable = { lty_s3_mobilization_speed = 0.2 }
+					add_to_variable = { lty_s3_war_support_factor = 0.1 }
+					add_to_variable = { lty_s3_political_power_gain = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t2b }
+					add_to_variable = { lty_s3_political_advisor_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_theorist_cost_factor = -0.25 }
+					add_to_variable = { lty_s3_high_command_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_army_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_navy_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_air_chief_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_political_power_gain = 0.15 }
+					add_to_variable = { lty_s3_command_power_gain_mult = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_v4_t3b }
+					add_to_variable = { lty_s3_max_command_power = 30 }
+					add_to_variable = { lty_s3_political_power_factor = 0.05 }
+					add_to_variable = { lty_s3_conscription_factor = 0.1 }
+					add_to_variable = { lty_s3_war_support_factor = 0.15 }
+					add_to_variable = { lty_s3_training_time_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_v4 }
+					add_to_variable = { lty_s3_political_power_gain = 0.05 }
+					add_to_variable = { lty_s3_political_power_factor = 0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.05 }
+					add_to_variable = { lty_s3_war_support_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 2 } }
+				# yuming
+				add_to_variable = { lty_s3_stability_factor = 0.05 }
+				add_to_variable = { lty_s3_required_garrison_factor = -0.1 }
+				add_to_variable = { lty_s3_resistance_target = -0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_ym_t1 }
+					add_to_variable = { lty_s3_resistance_growth = -0.15 }
+					add_to_variable = { lty_s3_resistance_damage_to_garrison = -0.15 }
+					add_to_variable = { lty_s3_required_garrison_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t2a }
+					add_to_variable = { lty_s3_compliance_gain = 0.02 }
+					add_to_variable = { lty_s3_non_core_manpower = 0.03 }
+					add_to_variable = { lty_s3_required_garrison_factor = -0.1 }
+					add_to_variable = { lty_s3_resistance_target = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t3a }
+					add_to_variable = { lty_s3_compliance_gain = 0.03 }
+					add_to_variable = { lty_s3_non_core_manpower = 0.05 }
+					add_to_variable = { lty_s3_local_resources_factor = 0.15 }
+					add_to_variable = { lty_s3_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s3_production_speed_buildings_factor = 0.05 }
+					add_to_variable = { lty_s3_annex_cost_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p1 has_country_flag = lty_owner_end_p1_yuming }
+					add_to_variable = { lty_s3_political_power_gain = 0.05 }
+					add_to_variable = { lty_s3_political_power_factor = 0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.05 }
+					add_to_variable = { lty_s3_war_support_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_yuming }
+					add_to_variable = { lty_s3_annex_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_puppet_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_lend_lease_tension = -0.3 }
+					add_to_variable = { lty_s3_send_volunteer_size = 1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t2b }
+					add_to_variable = { lty_s3_puppet_cost_factor = -0.25 }
+					add_to_variable = { lty_s3_subjects_autonomy_gain = -0.2 }
+					add_to_variable = { lty_s3_faction_trade_opinion_factor = 0.25 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ym_t3b }
+					add_to_variable = { lty_s3_subjects_autonomy_gain = -0.3 }
+					add_to_variable = { lty_s3_research_sharing_per_country_bonus_factor = 0.2 }
+					add_to_variable = { lty_s3_political_power_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 3 } }
+				# v4j
+				add_to_variable = { lty_s3_improve_relations_maintain_cost_factor = -0.4 }
+				add_to_variable = { lty_s3_opinion_gain_monthly_factor = 0.4 }
+				add_to_variable = { lty_s3_opinion_gain_monthly_same_ideology_factor = 0.4 }
+				add_to_variable = { lty_s3_trade_opinion_factor = 0.25 }
+				add_to_variable = { lty_s3_trade_laws_cost_factor = -0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_vj_t1 }
+					add_to_variable = { lty_s3_trade_opinion_factor = 0.25 }
+					add_to_variable = { lty_s3_guarantee_cost = -0.3 }
+					add_to_variable = { lty_s3_join_faction_tension = -0.25 }
+					add_to_variable = { lty_s3_faction_trade_opinion_factor = 0.3 }
+					add_to_variable = { lty_s3_send_volunteer_size = 1 }
+					add_to_variable = { lty_s3_air_volunteer_cap = 1 }
+					add_to_variable = { lty_s3_send_volunteers_tension = -0.25 }
+					add_to_variable = { lty_s3_send_volunteer_divisions_required = -0.4 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t2 }
+					add_to_variable = { lty_s3_license_purchase_cost = -0.35 }
+					add_to_variable = { lty_s3_license_production_speed = 0.2 }
+					add_to_variable = { lty_s3_research_sharing_per_country_bonus_factor = 0.2 }
+					add_to_variable = { lty_s3_trade_laws_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_send_volunteer_size = 1 }
+					add_to_variable = { lty_s3_send_volunteers_tension = -0.15 }
+					add_to_variable = { lty_s3_send_volunteer_divisions_required = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t3a }
+					add_to_variable = { lty_s3_send_volunteer_size = 2 }
+					add_to_variable = { lty_s3_air_volunteer_cap = 2 }
+					add_to_variable = { lty_s3_send_volunteers_tension = -0.1 }
+					add_to_variable = { lty_s3_send_volunteer_divisions_required = -0.1 }
+					add_to_variable = { lty_s3_experience_gain_army_factor = 0.2 }
+					add_to_variable = { lty_s3_experience_gain_air_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_vj_t3b }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_production_factory_efficiency_gain_factor = 0.1 }
+					add_to_variable = { lty_s3_license_purchase_cost = -0.15 }
+					add_to_variable = { lty_s3_production_factory_max_efficiency_factor = 0.08 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s3_cic_construction_boost_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s3_local_resources_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_p2 has_country_flag = lty_owner_end_p2_v4j }
+					add_to_variable = { lty_s3_annex_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_puppet_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_lend_lease_tension = -0.3 }
+					add_to_variable = { lty_s3_send_volunteer_size = 1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 4 } }
+				# shiguang
+				add_to_variable = { lty_s3_production_speed_buildings_factor = 0.05 }
+				add_to_variable = { lty_s3_production_factory_efficiency_gain_factor = 0.1 }
+				if = {
+					limit = { has_country_flag = lty_done_sg_t1a }
+					add_to_variable = { lty_s3_production_speed_industrial_complex_factor = 0.1 }
+					add_to_variable = { lty_s3_production_speed_synthetic_refinery_factor = 0.25 }
+					add_to_variable = { lty_s3_local_resources_factor = 0.15 }
+					add_to_variable = { lty_s3_production_speed_infrastructure_factor = 0.2 }
+					add_to_variable = { lty_s3_production_speed_rail_way_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t2a }
+					add_to_variable = { lty_s3_global_building_slots_factor = 0.15 }
+					add_to_variable = { lty_s3_fuel_gain_factor_from_states = 0.2 }
+					add_to_variable = { lty_s3_max_fuel_factor = 0.25 }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t3a }
+					add_to_variable = { lty_s3_production_speed_industrial_complex_factor = 0.05 }
+					add_to_variable = { lty_s3_conversion_cost_civ_to_mil_factor = -0.25 }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t1b }
+					add_to_variable = { lty_s3_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s3_industrial_capacity_factory = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t2b }
+					add_to_variable = { lty_s3_production_factory_max_efficiency_factor = 0.1 }
+					add_to_variable = { lty_s3_line_change_production_efficiency_factor = 0.15 }
+					add_to_variable = { lty_s3_production_factory_start_efficiency_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sg_t3b }
+					add_to_variable = { lty_s3_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s3_production_factory_max_efficiency_factor = 0.05 }
+					add_to_variable = { lty_s3_equipment_conversion_speed = 0.25 }
+					add_to_variable = { lty_s3_production_lack_of_resource_penalty_factor = -0.25 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s3_military_industrial_organization_funds_gain = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_shiguang }
+					add_to_variable = { lty_s3_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s3_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s3_production_speed_supply_node_factor = 0.15 }
+					add_to_variable = { lty_s3_attrition = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_shiguang }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.1 }
+					add_to_variable = { lty_s3_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s3_surrender_limit = 0.1 }
+					add_to_variable = { lty_s3_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 5 } }
+				# eshifu
+				add_to_variable = { lty_s3_consumer_goods_factor = 0.03 }
+				add_to_variable = { lty_s3_attrition = -0.1 }
+				add_to_variable = { lty_s3_conscription = 0.005 }
+				if = {
+					limit = { has_country_flag = lty_done_es_t1 }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.03 }
+					add_to_variable = { lty_s3_stability_factor = 0.05 }
+					add_to_variable = { lty_s3_conscription = 0.01 }
+					add_to_variable = { lty_s3_conscription_factor = 0.15 }
+					add_to_variable = { lty_s3_supply_consumption_factor = -0.05 }
+					add_to_variable = { lty_s3_no_supply_grace = 12 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_es_t2 }
+					add_to_variable = { lty_s3_production_speed_supply_node_factor = 0.5 }
+					add_to_variable = { lty_s3_army_morale_factor = 0.2 }
+					add_to_variable = { lty_s3_land_reinforce_rate = 0.03 }
+					add_to_variable = { lty_s3_org_loss_when_moving = -0.15 }
+					add_to_variable = { lty_s3_attrition = -0.05 }
+					add_to_variable = { lty_s3_truck_attrition_factor = -0.25 }
+					add_to_variable = { lty_s3_no_supply_grace = 12 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_es_t3 }
+					add_to_variable = { lty_s3_supply_factor = 0.15 }
+					add_to_variable = { lty_s3_supply_consumption_factor = -0.15 }
+					add_to_variable = { lty_s3_out_of_supply_factor = -0.25 }
+					add_to_variable = { lty_s3_army_fuel_consumption_factor = -0.15 }
+					add_to_variable = { lty_s3_supply_node_range = 0.15 }
+					add_to_variable = { lty_s3_production_speed_rail_way_factor = 0.3 }
+					add_to_variable = { lty_s3_army_org_factor = 0.1 }
+					add_to_variable = { lty_s3_attrition = -0.1 }
+					add_to_variable = { lty_s3_winter_attrition_factor = -0.25 }
+					add_to_variable = { lty_s3_heat_attrition_factor = -0.25 }
+					add_to_variable = { lty_s3_no_supply_grace = 24 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i1 has_country_flag = lty_owner_end_i1_eshifu }
+					add_to_variable = { lty_s3_industrial_capacity_factory = 0.05 }
+					add_to_variable = { lty_s3_production_speed_arms_factory_factor = 0.1 }
+					add_to_variable = { lty_s3_production_speed_supply_node_factor = 0.15 }
+					add_to_variable = { lty_s3_attrition = -0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_eshifu }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.1 }
+					add_to_variable = { lty_s3_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s3_surrender_limit = 0.1 }
+					add_to_variable = { lty_s3_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 6 } }
+				# sanyueyu
+				add_to_variable = { lty_s3_industry_repair_factor = 0.35 }
+				add_to_variable = { lty_s3_casualty_trickleback = 0.1 }
+				if = {
+					limit = { check_variable = { lty_war_state = 0 } }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_war_support_factor = -0.05 }
+				}
+				if = {
+					limit = { check_variable = { lty_war_state = 1 } }
+					add_to_variable = { lty_s3_war_support_factor = 0.1 }
+				}
+				if = {
+					limit = { check_variable = { lty_war_state = 2 } }
+					add_to_variable = { lty_s3_war_support_factor = -0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t1 }
+					add_to_variable = { lty_s3_industry_free_repair_factor = 0.2 }
+					add_to_variable = { lty_s3_experience_loss_factor = -0.1 }
+					add_to_variable = { lty_s3_weekly_casualties_war_support = 0.002 }
+					if = {
+						limit = { check_variable = { lty_war_state = 0 } }
+						add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t2 }
+					add_to_variable = { lty_s3_casualty_trickleback = 0.05 }
+					add_to_variable = { lty_s3_production_speed_bunker_factor = 0.2 }
+					add_to_variable = { lty_s3_production_speed_anti_air_building_factor = 0.2 }
+					add_to_variable = { lty_s3_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s3_army_core_defence_factor = 0.05 }
+					if = {
+						limit = { check_variable = { lty_war_state = 1 } }
+						add_to_variable = { lty_s3_stability_factor = 0.1 }
+					}
+					if = {
+						limit = { check_variable = { lty_war_state = 2 } }
+						add_to_variable = { lty_s3_stability_factor = -0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sy_t3 }
+					add_to_variable = { lty_s3_industry_free_repair_factor = 0.15 }
+					add_to_variable = { lty_s3_casualty_trickleback = 0.1 }
+					add_to_variable = { lty_s3_experience_loss_factor = -0.1 }
+					add_to_variable = { lty_s3_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s3_army_core_defence_factor = 0.05 }
+					add_to_variable = { lty_s3_max_dig_in_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_i2 has_country_flag = lty_owner_end_i2_sanyueyu }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.1 }
+					add_to_variable = { lty_s3_industry_repair_factor = 0.2 }
+					add_to_variable = { lty_s3_surrender_limit = 0.1 }
+					add_to_variable = { lty_s3_conscription_factor = 0.05 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 7 } }
+				# ai
+				add_to_variable = { lty_s3_research_speed_factor = 0.05 }
+				if = {
+					limit = { has_dlc = "Gotterdammerung" }
+					add_to_variable = { lty_s3_production_speed_facility_factor = 0.15 }
+				}
+				else = {
+					add_to_variable = { lty_s3_production_speed_radar_station_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t1 }
+					add_to_variable = { lty_s3_research_speed_factor = 0.05 }
+					add_to_variable = { lty_s3_decryption_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t2 }
+					add_to_variable = { lty_s3_production_factory_max_efficiency_factor = 0.03 }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s3_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s3_special_project_speed_factor = 0.1 }
+					}
+					else = {
+						add_to_variable = { lty_s3_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_ai_t3 }
+					add_to_variable = { lty_s3_research_speed_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "Arms Against Tyranny" }
+						add_to_variable = { lty_s3_military_industrial_organization_research_bonus = 0.1 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_ai }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s3_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s3_special_project_speed_factor = 0.15 }
+						add_to_variable = { lty_s3_scientist_xp_gain_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s3_nuclear_production_factor = 0.15 }
+						add_to_variable = { lty_s3_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 8 } }
+				# yehangxing
+				add_to_variable = { lty_s3_air_mission_efficiency = 0.05 }
+				add_to_variable = { lty_s3_production_speed_air_base_factor = 0.2 }
+				add_to_variable = { lty_s3_production_speed_radar_station_factor = 0.2 }
+				add_to_variable = { lty_s3_air_manpower_requirement_factor = 0.05 }
+				if = {
+					limit = { has_dlc = "La Resistance" }
+					add_to_variable = { lty_s3_decryption_power_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t1 }
+					add_to_variable = { lty_s3_experience_gain_air_factor = 0.15 }
+					add_to_variable = { lty_s3_air_equipment_upgrade_xp_cost = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s3_operation_outcome = 0.05 }
+					}
+					else = {
+						add_to_variable = { lty_s3_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t2a }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_decryption_power_factor = 0.2 }
+						add_to_variable = { lty_s3_civilian_intel_factor = 0.2 }
+						add_to_variable = { lty_s3_airforce_intel_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s3_recon_factor = 0.25 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t3a }
+					add_to_variable = { lty_s3_air_night_penalty = -0.2 }
+					add_to_variable = { lty_s3_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s3_air_superiority_efficiency = 0.15 }
+					add_to_variable = { lty_s3_air_manpower_requirement_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_operation_outcome = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t2b }
+					add_to_variable = { lty_s3_production_speed_rocket_site_factor = 0.25 }
+					add_to_variable = { lty_s3_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s3_air_superiority_efficiency = 0.1 }
+					add_to_variable = { lty_s3_air_manpower_requirement_factor = 0.05 }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s3_specialization_air_speed_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s3_research_speed_factor = 0.05 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_yh_t3b }
+					add_to_variable = { lty_s3_air_mission_efficiency = 0.05 }
+					add_to_variable = { lty_s3_air_superiority_efficiency = 0.05 }
+					add_to_variable = { lty_s3_air_strategic_bomber_bombing_factor = 0.15 }
+					add_to_variable = { lty_s3_air_range_factor = 0.15 }
+					add_to_variable = { lty_s3_air_ace_generation_chance_factor = 0.25 }
+					add_to_variable = { lty_s3_air_manpower_requirement_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s1 has_country_flag = lty_owner_end_s1_yehangxing }
+					if = {
+						limit = { has_dlc = "Gotterdammerung" }
+						add_to_variable = { lty_s3_production_speed_facility_factor = 0.15 }
+						add_to_variable = { lty_s3_special_project_speed_factor = 0.15 }
+						add_to_variable = { lty_s3_scientist_xp_gain_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s3_nuclear_production_factor = 0.15 }
+						add_to_variable = { lty_s3_production_speed_radar_station_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_yehangxing }
+					add_to_variable = { lty_s3_compliance_growth_on_our_occupied_states = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_operation_outcome = 0.15 }
+						add_to_variable = { lty_s3_operation_cost = -0.2 }
+						add_to_variable = { lty_s3_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s3_propaganda_mission_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s3_recon_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 9 } }
+				# rock
+				add_to_variable = { lty_s3_war_support_factor = -0.05 }
+				add_to_variable = { lty_s3_justify_war_goal_time = 0.1 }
+				add_to_variable = { lty_s3_stability_factor = -0.05 }
+				add_to_variable = { lty_s3_political_power_factor = 0.05 }
+				add_to_variable = { lty_s3_resistance_growth_on_our_occupied_states = 0.15 }
+				if = {
+					limit = { has_dlc = "La Resistance" }
+					add_to_variable = { lty_s3_intel_network_gain_factor = 0.15 }
+				}
+				else = {
+					add_to_variable = { lty_s3_recon_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t1 }
+					add_to_variable = { lty_s3_research_speed_factor = 0.02 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s3_propaganda_mission_factor = 0.2 }
+						add_to_variable = { lty_s3_intel_from_operatives_factor = 0.2 }
+					}
+					else = {
+						add_to_variable = { lty_s3_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t2 }
+					add_to_variable = { lty_s3_subversive_activites_upkeep = -0.3 }
+					add_to_variable = { lty_s3_resistance_growth_on_our_occupied_states = 0.2 }
+					add_to_variable = { lty_s3_research_speed_factor = 0.04 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_boost_ideology_mission_factor = 0.3 }
+					}
+					else = {
+						add_to_variable = { lty_s3_recon_factor = 0.15 }
+					}
+				}
+				if = {
+					limit = { has_country_flag = lty_done_rk_t3 }
+					add_to_variable = { lty_s3_political_power_factor = 0.1 }
+					add_to_variable = { lty_s3_consumer_goods_factor = -0.05 }
+					add_to_variable = { lty_s3_defensive_war_stability_factor = 0.25 }
+					add_to_variable = { lty_s3_army_core_defence_factor = 0.1 }
+					add_to_variable = { lty_s3_war_support_factor = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_s2 has_country_flag = lty_owner_end_s2_rock }
+					add_to_variable = { lty_s3_compliance_growth_on_our_occupied_states = -0.2 }
+					if = {
+						limit = { has_dlc = "La Resistance" }
+						add_to_variable = { lty_s3_operation_outcome = 0.15 }
+						add_to_variable = { lty_s3_operation_cost = -0.2 }
+						add_to_variable = { lty_s3_intel_network_gain_factor = 0.15 }
+						add_to_variable = { lty_s3_propaganda_mission_factor = 0.15 }
+					}
+					else = {
+						add_to_variable = { lty_s3_recon_factor = 0.15 }
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 10 } }
+				# quanyu
+				add_to_variable = { lty_s3_high_command_cost_factor = -0.1 }
+				add_to_variable = { lty_s3_experience_gain_army = 0.2 }
+				add_to_variable = { lty_s3_experience_gain_navy = 0.2 }
+				add_to_variable = { lty_s3_experience_gain_air = 0.2 }
+				add_to_variable = { lty_s3_command_power_gain_mult = 0.15 }
+				if = {
+					limit = { has_country_flag = lty_done_qy_t1 }
+					add_to_variable = { lty_s3_experience_gain_army_factor = 0.15 }
+					add_to_variable = { lty_s3_land_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_naval_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_air_doctrine_cost_factor = -0.15 }
+					add_to_variable = { lty_s3_military_leader_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_army_chief_cost_factor = -0.1 }
+					add_to_variable = { lty_s3_navy_chief_cost_factor = -0.1 }
+					add_to_variable = { lty_s3_air_chief_cost_factor = -0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_qy_t2 }
+					add_to_variable = { lty_s3_justify_war_goal_time = -0.25 }
+					add_to_variable = { lty_s3_generate_wargoal_tension = -0.25 }
+					add_to_variable = { lty_s3_command_abilities_cost_factor = -0.2 }
+					add_to_variable = { lty_s3_army_org_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_qy_t3 }
+					add_to_variable = { lty_s3_army_armor_attack_factor = 0.1 }
+					add_to_variable = { lty_s3_army_armor_defence_factor = 0.05 }
+					add_to_variable = { lty_s3_army_speed_factor = 0.1 }
+					add_to_variable = { lty_s3_army_fuel_consumption_factor = -0.1 }
+					add_to_variable = { lty_s3_org_loss_when_moving = -0.15 }
+					add_to_variable = { lty_s3_land_equipment_upgrade_xp_cost = -0.3 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_quanyu }
+					add_to_variable = { lty_s3_initiative_factor = 0.1 }
+					add_to_variable = { lty_s3_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s3_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s3_planning_speed = 0.1 }
+					add_to_variable = { lty_s3_max_planning = 0.1 }
+					add_to_variable = { lty_s3_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_quanyu }
+					add_to_variable = { lty_s3_army_org_factor = 0.05 }
+					add_to_variable = { lty_s3_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s3_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s3_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s3_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s3_training_time_factor = -0.1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 11 } }
+				# potianguang
+				add_to_variable = { lty_s3_army_attack_factor = 0.05 }
+				add_to_variable = { lty_s3_army_core_attack_factor = 0.05 }
+				add_to_variable = { lty_s3_army_core_defence_factor = 0.05 }
+				if = {
+					limit = { has_country_flag = lty_done_pt_t1 }
+					add_to_variable = { lty_s3_breakthrough_factor = 0.05 }
+					add_to_variable = { lty_s3_planning_speed = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_pt_t2 }
+					add_to_variable = { lty_s3_army_artillery_attack_factor = 0.15 }
+					add_to_variable = { lty_s3_equipment_capture_factor = 0.1 }
+					add_to_variable = { lty_s3_special_forces_cap = 0.15 }
+					add_to_variable = { lty_s3_special_forces_attack_factor = 0.1 }
+					add_to_variable = { lty_s3_special_forces_defence_factor = 0.1 }
+					add_to_variable = { lty_s3_acclimatization_cold_climate_gain_factor = 0.2 }
+					add_to_variable = { lty_s3_acclimatization_hot_climate_gain_factor = 0.2 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_pt_t3 }
+					add_to_variable = { lty_s3_army_attack_factor = 0.05 }
+					add_to_variable = { lty_s3_breakthrough_factor = 0.1 }
+					add_to_variable = { lty_s3_fortification_damage = 0.2 }
+					add_to_variable = { lty_s3_army_core_attack_factor = 0.05 }
+					add_to_variable = { lty_s3_army_core_defence_factor = 0.05 }
+					add_to_variable = { lty_s3_land_reinforce_rate = 0.015 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_potianguang }
+					add_to_variable = { lty_s3_initiative_factor = 0.1 }
+					add_to_variable = { lty_s3_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s3_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s3_planning_speed = 0.1 }
+					add_to_variable = { lty_s3_max_planning = 0.1 }
+					add_to_variable = { lty_s3_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_potianguang }
+					add_to_variable = { lty_s3_army_org_factor = 0.05 }
+					add_to_variable = { lty_s3_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s3_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s3_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s3_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s3_training_time_factor = -0.1 }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { lty_slot_3_id = 12 } }
+				# sailor
+				add_to_variable = { lty_s3_crew_rate = 0.1 }
+				add_to_variable = { lty_s3_production_speed_dockyard_factor = 0.15 }
+				add_to_variable = { lty_s3_conscription_factor = 0.05 }
+				add_to_variable = { lty_s3_research_speed_factor = 0.02 }
+				if = {
+					limit = { has_country_flag = lty_done_sl_t1 }
+					add_to_variable = { lty_s3_crew_rate = 0.05 }
+					add_to_variable = { lty_s3_production_speed_dockyard_factor = 0.05 }
+					add_to_variable = { lty_s3_training_time_factor = -0.1 }
+					add_to_variable = { lty_s3_conscription_factor = 0.05 }
+					add_to_variable = { lty_s3_stability_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t2 }
+					add_to_variable = { lty_s3_naval_critical_effect_factor = -0.25 }
+					add_to_variable = { lty_s3_navy_max_range_factor = 0.15 }
+					add_to_variable = { lty_s3_convoy_escort_efficiency = 0.15 }
+					add_to_variable = { lty_s3_crew_rate = 0.1 }
+					add_to_variable = { lty_s3_critical_receive_chance = -0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t3a }
+					add_to_variable = { lty_s3_industrial_capacity_dockyard = 0.15 }
+					add_to_variable = { lty_s3_refit_speed = 0.25 }
+					add_to_variable = { lty_s3_refit_ic_cost = -0.25 }
+					add_to_variable = { lty_s3_positioning = 0.15 }
+					add_to_variable = { lty_s3_navy_capital_ship_attack_factor = 0.1 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_sl_t3b }
+					add_to_variable = { lty_s3_convoy_raiding_efficiency_factor = 0.2 }
+					add_to_variable = { lty_s3_invasion_preparation = -0.2 }
+					add_to_variable = { lty_s3_amphibious_invasion = 0.2 }
+					add_to_variable = { lty_s3_stability_factor = 0.05 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m1 has_country_flag = lty_owner_end_m1_sailor }
+					add_to_variable = { lty_s3_initiative_factor = 0.1 }
+					add_to_variable = { lty_s3_coordination_bonus = 0.1 }
+					add_to_variable = { lty_s3_air_cas_present_factor = 0.1 }
+					add_to_variable = { lty_s3_planning_speed = 0.1 }
+					add_to_variable = { lty_s3_max_planning = 0.1 }
+					add_to_variable = { lty_s3_command_power_gain_mult = 0.15 }
+				}
+				if = {
+					limit = { has_country_flag = lty_done_end_m2 has_country_flag = lty_owner_end_m2_sailor }
+					add_to_variable = { lty_s3_army_org_factor = 0.05 }
+					add_to_variable = { lty_s3_experience_gain_factor = 0.2 }
+					add_to_variable = { lty_s3_army_speed_factor = 0.05 }
+					add_to_variable = { lty_s3_air_weather_penalty = -0.15 }
+					add_to_variable = { lty_s3_navy_weather_penalty = -0.15 }
+					add_to_variable = { lty_s3_training_time_factor = -0.1 }
+				}
+				multiply_variable = { lty_s3_crew_rate = lty_navy_share }
+				add_to_variable = { lty_s3_conscription_factor = lty_s3_crew_rate }
+			}
+			multiply_variable = { lty_s3_acclimatization_cold_climate_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_acclimatization_hot_climate_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_ace_generation_chance_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_cas_present_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_equipment_upgrade_xp_cost = lty_scale_factor }
+			multiply_variable = { lty_s3_air_manpower_requirement_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_mission_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s3_air_night_penalty = lty_scale_factor }
+			multiply_variable = { lty_s3_air_range_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_strategic_bomber_bombing_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_air_superiority_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s3_air_weather_penalty = lty_scale_factor }
+			multiply_variable = { lty_s3_airforce_intel_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_amphibious_invasion = lty_scale_factor }
+			multiply_variable = { lty_s3_annex_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_armor_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_armor_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_artillery_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_core_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_core_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_fuel_consumption_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_morale_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_org_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_army_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_attrition = lty_scale_factor }
+			multiply_variable = { lty_s3_boost_ideology_mission_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_breakthrough_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_casualty_trickleback = lty_scale_factor }
+			multiply_variable = { lty_s3_cic_construction_boost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_civilian_intel_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_command_abilities_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_command_power_gain_mult = lty_scale_factor }
+			multiply_variable = { lty_s3_compliance_gain = lty_scale_factor }
+			multiply_variable = { lty_s3_compliance_growth_on_our_occupied_states = lty_scale_factor }
+			multiply_variable = { lty_s3_conscription = lty_scale_factor }
+			multiply_variable = { lty_s3_conscription_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_consumer_goods_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_conversion_cost_civ_to_mil_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_convoy_escort_efficiency = lty_scale_factor }
+			multiply_variable = { lty_s3_convoy_raiding_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_coordination_bonus = lty_scale_factor }
+			multiply_variable = { lty_s3_critical_receive_chance = lty_scale_factor }
+			multiply_variable = { lty_s3_decryption_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_decryption_power_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_defensive_war_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_economy_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_equipment_capture_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_equipment_conversion_speed = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_gain_air = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_gain_air_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_gain_army = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_gain_army_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_gain_navy = lty_scale_factor }
+			multiply_variable = { lty_s3_experience_loss_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_faction_trade_opinion_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_fortification_damage = lty_scale_factor }
+			multiply_variable = { lty_s3_fuel_gain_factor_from_states = lty_scale_factor }
+			multiply_variable = { lty_s3_generate_wargoal_tension = lty_scale_factor }
+			multiply_variable = { lty_s3_global_building_slots_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_guarantee_cost = lty_scale_factor }
+			multiply_variable = { lty_s3_heat_attrition_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_high_command_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_improve_relations_maintain_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_industrial_capacity_dockyard = lty_scale_factor }
+			multiply_variable = { lty_s3_industrial_capacity_factory = lty_scale_factor }
+			multiply_variable = { lty_s3_industry_free_repair_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_industry_repair_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_initiative_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_intel_from_operatives_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_intel_network_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_invasion_preparation = lty_scale_factor }
+			multiply_variable = { lty_s3_join_faction_tension = lty_scale_factor }
+			multiply_variable = { lty_s3_justify_war_goal_time = lty_scale_factor }
+			multiply_variable = { lty_s3_land_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_land_equipment_upgrade_xp_cost = lty_scale_factor }
+			multiply_variable = { lty_s3_land_reinforce_rate = lty_scale_factor }
+			multiply_variable = { lty_s3_lend_lease_tension = lty_scale_factor }
+			multiply_variable = { lty_s3_license_production_speed = lty_scale_factor }
+			multiply_variable = { lty_s3_license_purchase_cost = lty_scale_factor }
+			multiply_variable = { lty_s3_line_change_production_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_local_resources_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_max_dig_in_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_max_fuel_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_max_planning = lty_scale_factor }
+			multiply_variable = { lty_s3_military_industrial_organization_funds_gain = lty_scale_factor }
+			multiply_variable = { lty_s3_military_industrial_organization_research_bonus = lty_scale_factor }
+			multiply_variable = { lty_s3_military_leader_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_mobilization_laws_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_mobilization_speed = lty_scale_factor }
+			multiply_variable = { lty_s3_naval_critical_effect_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_naval_doctrine_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_navy_capital_ship_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_navy_chief_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_navy_max_range_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_navy_weather_penalty = lty_scale_factor }
+			multiply_variable = { lty_s3_non_core_manpower = lty_scale_factor }
+			multiply_variable = { lty_s3_nuclear_production_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_operation_cost = lty_scale_factor }
+			multiply_variable = { lty_s3_operation_outcome = lty_scale_factor }
+			multiply_variable = { lty_s3_opinion_gain_monthly_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_opinion_gain_monthly_same_ideology_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_org_loss_when_moving = lty_scale_factor }
+			multiply_variable = { lty_s3_out_of_supply_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_planning_speed = lty_scale_factor }
+			multiply_variable = { lty_s3_political_advisor_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_political_power_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_political_power_gain = lty_scale_factor }
+			multiply_variable = { lty_s3_positioning = lty_scale_factor }
+			multiply_variable = { lty_s3_production_factory_efficiency_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_factory_max_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_factory_start_efficiency_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_lack_of_resource_penalty_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_air_base_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_anti_air_building_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_arms_factory_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_buildings_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_bunker_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_dockyard_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_facility_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_industrial_complex_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_infrastructure_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_radar_station_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_rail_way_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_rocket_site_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_supply_node_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_production_speed_synthetic_refinery_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_propaganda_mission_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_puppet_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_recon_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_refit_ic_cost = lty_scale_factor }
+			multiply_variable = { lty_s3_refit_speed = lty_scale_factor }
+			multiply_variable = { lty_s3_required_garrison_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_research_sharing_per_country_bonus_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_research_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_resistance_damage_to_garrison = lty_scale_factor }
+			multiply_variable = { lty_s3_resistance_growth = lty_scale_factor }
+			multiply_variable = { lty_s3_resistance_growth_on_our_occupied_states = lty_scale_factor }
+			multiply_variable = { lty_s3_resistance_target = lty_scale_factor }
+			multiply_variable = { lty_s3_scientist_xp_gain_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_send_volunteer_divisions_required = lty_scale_factor }
+			multiply_variable = { lty_s3_send_volunteers_tension = lty_scale_factor }
+			multiply_variable = { lty_s3_special_forces_attack_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_special_forces_cap = lty_scale_factor }
+			multiply_variable = { lty_s3_special_forces_defence_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_special_project_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_specialization_air_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_subjects_autonomy_gain = lty_scale_factor }
+			multiply_variable = { lty_s3_subversive_activites_upkeep = lty_scale_factor }
+			multiply_variable = { lty_s3_supply_consumption_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_supply_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_supply_node_range = lty_scale_factor }
+			multiply_variable = { lty_s3_surrender_limit = lty_scale_factor }
+			multiply_variable = { lty_s3_theorist_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_trade_laws_cost_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_trade_opinion_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_training_time_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_truck_attrition_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_war_support_factor = lty_scale_factor }
+			multiply_variable = { lty_s3_weekly_casualties_war_support = lty_scale_factor }
+			multiply_variable = { lty_s3_winter_attrition_factor = lty_scale_factor }
+		}
+		lty_sync_slot_3_dm = yes
+
+		set_variable = { lty_f_conscription_factor = 0 }
+		set_variable = { lty_f_industrial_capacity_dockyard = 0 }
+		set_variable = { lty_f_industrial_capacity_factory = 0 }
+		set_variable = { lty_f_political_power_gain = 0 }
+		set_variable = { lty_f_production_speed_buildings_factor = 0 }
+		set_variable = { lty_f_research_speed_factor = 0 }
+		set_variable = { lty_f_stability_factor = 0 }
+		set_variable = { lty_f_war_support_factor = 0 }
+		if = {
+			limit = { OR = { has_country_flag = lty_done_finale_a has_country_flag = lty_done_finale_b } }
+			if = {
+				limit = { has_country_flag = lty_done_finale_a }
+				add_to_variable = { lty_f_political_power_gain = 0.15 }
+				add_to_variable = { lty_f_stability_factor = 0.05 }
+				add_to_variable = { lty_f_war_support_factor = 0.05 }
+			}
+			else = {
+				add_to_variable = { lty_f_production_speed_buildings_factor = 0.05 }
+				add_to_variable = { lty_f_research_speed_factor = 0.05 }
+				add_to_variable = { lty_f_industrial_capacity_factory = 0.05 }
+				add_to_variable = { lty_f_industrial_capacity_dockyard = 0.05 }
+				add_to_variable = { lty_f_conscription_factor = 0.05 }
+			}
+			multiply_variable = { lty_f_conscription_factor = lty_scale_factor }
+			multiply_variable = { lty_f_industrial_capacity_dockyard = lty_scale_factor }
+			multiply_variable = { lty_f_industrial_capacity_factory = lty_scale_factor }
+			multiply_variable = { lty_f_political_power_gain = lty_scale_factor }
+			multiply_variable = { lty_f_production_speed_buildings_factor = lty_scale_factor }
+			multiply_variable = { lty_f_research_speed_factor = lty_scale_factor }
+			multiply_variable = { lty_f_stability_factor = lty_scale_factor }
+			multiply_variable = { lty_f_war_support_factor = lty_scale_factor }
+			if = {
+				limit = { NOT = { has_dynamic_modifier = lty_dm_finale } }
+				add_dynamic_modifier = { modifier = lty_dm_finale }
+			}
+		}
+		else_if = {
+			limit = { has_dynamic_modifier = lty_dm_finale }
+			remove_dynamic_modifier = { modifier = lty_dm_finale }
+		}
+		if = {
+			limit = { has_idea = lty_research_support_1_hard }
+			remove_ideas = lty_research_support_1_hard
+		}
+		if = {
+			limit = { has_idea = lty_research_support_1_normal }
+			remove_ideas = lty_research_support_1_normal
+		}
+		if = {
+			limit = { has_idea = lty_research_support_1_relaxed }
+			remove_ideas = lty_research_support_1_relaxed
+		}
+		if = {
+			limit = { has_idea = lty_research_support_3_hard }
+			remove_ideas = lty_research_support_3_hard
+		}
+		if = {
+			limit = { has_idea = lty_research_support_3_normal }
+			remove_ideas = lty_research_support_3_normal
+		}
+		if = {
+			limit = { has_idea = lty_research_support_3_relaxed }
+			remove_ideas = lty_research_support_3_relaxed
+		}
+		if = {
+			limit = { lty_active_sailor = yes has_country_flag = lty_done_sl_t3b check_variable = { lty_scale_factor = 0.75 } }
+			if = {
+				limit = { NOT = { has_idea = lty_submarines_hard } }
+				add_ideas = lty_submarines_hard
+			}
+		}
+		else_if = {
+			limit = { has_idea = lty_submarines_hard }
+			remove_ideas = lty_submarines_hard
+		}
+		if = {
+			limit = { lty_active_sailor = yes has_country_flag = lty_done_sl_t3b check_variable = { lty_scale_factor = 1 } }
+			if = {
+				limit = { NOT = { has_idea = lty_submarines_normal } }
+				add_ideas = lty_submarines_normal
+			}
+		}
+		else_if = {
+			limit = { has_idea = lty_submarines_normal }
+			remove_ideas = lty_submarines_normal
+		}
+		if = {
+			limit = { lty_active_sailor = yes has_country_flag = lty_done_sl_t3b check_variable = { lty_scale_factor = 1.5 } }
+			if = {
+				limit = { NOT = { has_idea = lty_submarines_relaxed } }
+				add_ideas = lty_submarines_relaxed
+			}
+		}
+		else_if = {
+			limit = { has_idea = lty_submarines_relaxed }
+			remove_ideas = lty_submarines_relaxed
+		}
+		lty_sync_yuming_subjects = yes
+		force_update_dynamic_modifier = yes
+	}
+}

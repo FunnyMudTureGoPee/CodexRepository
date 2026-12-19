@@ -1,0 +1,89 @@
+lty_yuming_treaty_sponsor = {
+	is_ai = no
+	has_country_flag = lty_initialized
+	OR = { has_country_flag = lty_done_ym_t2b has_country_flag = lty_done_ym_t3b }
+}
+
+lty_has_yuming_t2b_idea = {
+	OR = {
+		has_idea = lty_subject_yuming_t2b_hard
+		has_idea = lty_subject_yuming_t2b_normal
+		has_idea = lty_subject_yuming_t2b_relaxed
+	}
+}
+
+lty_has_yuming_t3b_idea = {
+	OR = {
+		has_idea = lty_subject_yuming_t3b_hard
+		has_idea = lty_subject_yuming_t3b_normal
+		has_idea = lty_subject_yuming_t3b_relaxed
+	}
+}
+
+lty_yuming_treaty_recipient = {
+	OR = {
+		lty_has_yuming_t2b_idea = yes
+		lty_has_yuming_t3b_idea = yes
+	}
+}
+
+lty_yuming_treaty_relationship = {
+	is_subject = yes
+	OVERLORD = { lty_yuming_treaty_sponsor = yes }
+}
+
+lty_subject_yuming_t2b_hard_valid = {
+	is_subject = yes
+	OVERLORD = {
+		lty_yuming_treaty_sponsor = yes
+		has_country_flag = lty_done_ym_t2b
+	}
+	has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+}
+
+lty_subject_yuming_t2b_normal_valid = {
+	is_subject = yes
+	OVERLORD = {
+		lty_yuming_treaty_sponsor = yes
+		has_country_flag = lty_done_ym_t2b
+	}
+	NOT = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE } }
+	NOT = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED } }
+}
+
+lty_subject_yuming_t2b_relaxed_valid = {
+	is_subject = yes
+	OVERLORD = {
+		lty_yuming_treaty_sponsor = yes
+		has_country_flag = lty_done_ym_t2b
+	}
+	has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+}
+
+lty_subject_yuming_t3b_hard_valid = {
+	is_subject = yes
+	OVERLORD = {
+		lty_yuming_treaty_sponsor = yes
+		has_country_flag = lty_done_ym_t3b
+	}
+	has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+}
+
+lty_subject_yuming_t3b_normal_valid = {
+	is_subject = yes
+	OVERLORD = {
+		lty_yuming_treaty_sponsor = yes
+		has_country_flag = lty_done_ym_t3b
+	}
+	NOT = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE } }
+	NOT = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED } }
+}
+
+lty_subject_yuming_t3b_relaxed_valid = {
+	is_subject = yes
+	OVERLORD = {
+		lty_yuming_treaty_sponsor = yes
+		has_country_flag = lty_done_ym_t3b
+	}
+	has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+}

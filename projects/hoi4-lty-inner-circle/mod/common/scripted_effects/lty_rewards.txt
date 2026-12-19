@@ -1,0 +1,2764 @@
+lty_sync_permanent_awards = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t1
+			has_dlc = "La Resistance"
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_operative_idea }
+			}
+			add_ideas = lty_award_yh_t1_operative_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_operative_idea
+			}
+			remove_ideas = lty_award_yh_t1_operative_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t1
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_hardcore_idea }
+			}
+			add_ideas = lty_award_yh_t1_hardcore_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_hardcore_idea
+			}
+			remove_ideas = lty_award_yh_t1_hardcore_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t1
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_relaxed_idea }
+			}
+			add_ideas = lty_award_yh_t1_relaxed_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_relaxed_idea
+			}
+			remove_ideas = lty_award_yh_t1_relaxed_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t1
+			NOT = { has_dlc = "La Resistance" }
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_standard_idea }
+			}
+			add_ideas = lty_award_yh_t1_standard_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_standard_idea
+			}
+			remove_ideas = lty_award_yh_t1_standard_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t2a
+			has_dlc = "La Resistance"
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t2a_operative_idea }
+			}
+			add_ideas = lty_award_yh_t2a_operative_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t2a_operative_idea
+			}
+			remove_ideas = lty_award_yh_t2a_operative_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t2a
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t2a_hardcore_idea }
+			}
+			add_ideas = lty_award_yh_t2a_hardcore_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t2a_hardcore_idea
+			}
+			remove_ideas = lty_award_yh_t2a_hardcore_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t2a
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t2a_relaxed_idea }
+			}
+			add_ideas = lty_award_yh_t2a_relaxed_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t2a_relaxed_idea
+			}
+			remove_ideas = lty_award_yh_t2a_relaxed_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_yh_t2a
+			NOT = { has_dlc = "La Resistance" }
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t2a_standard_idea }
+			}
+			add_ideas = lty_award_yh_t2a_standard_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t2a_standard_idea
+			}
+			remove_ideas = lty_award_yh_t2a_standard_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_rk_t1
+			has_dlc = "La Resistance"
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t1_operative_idea }
+			}
+			add_ideas = lty_award_rk_t1_operative_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t1_operative_idea
+			}
+			remove_ideas = lty_award_rk_t1_operative_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_rk_t1
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t1_hardcore_idea }
+			}
+			add_ideas = lty_award_rk_t1_hardcore_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t1_hardcore_idea
+			}
+			remove_ideas = lty_award_rk_t1_hardcore_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_rk_t1
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t1_relaxed_idea }
+			}
+			add_ideas = lty_award_rk_t1_relaxed_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t1_relaxed_idea
+			}
+			remove_ideas = lty_award_rk_t1_relaxed_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_legacy134_rk_t1
+			NOT = { has_dlc = "La Resistance" }
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t1_standard_idea }
+			}
+			add_ideas = lty_award_rk_t1_standard_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t1_standard_idea
+			}
+			remove_ideas = lty_award_rk_t1_standard_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t1
+			NOT = { has_country_flag = lty_legacy134_yh_t1 }
+			has_dlc = "La Resistance"
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_134_operative_idea }
+			}
+			add_ideas = lty_award_yh_t1_134_operative_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_134_operative_idea
+			}
+			remove_ideas = lty_award_yh_t1_134_operative_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t1
+			NOT = { has_country_flag = lty_legacy134_yh_t1 }
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_134_hardcore_idea }
+			}
+			add_ideas = lty_award_yh_t1_134_hardcore_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_134_hardcore_idea
+			}
+			remove_ideas = lty_award_yh_t1_134_hardcore_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t1
+			NOT = { has_country_flag = lty_legacy134_yh_t1 }
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_134_relaxed_idea }
+			}
+			add_ideas = lty_award_yh_t1_134_relaxed_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_134_relaxed_idea
+			}
+			remove_ideas = lty_award_yh_t1_134_relaxed_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t1
+			NOT = { has_country_flag = lty_legacy134_yh_t1 }
+			NOT = { has_dlc = "La Resistance" }
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_yh_t1_134_standard_idea }
+			}
+			add_ideas = lty_award_yh_t1_134_standard_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_yh_t1_134_standard_idea
+			}
+			remove_ideas = lty_award_yh_t1_134_standard_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t2
+			NOT = { has_country_flag = lty_legacy134_rk_t1 }
+			has_dlc = "La Resistance"
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t2_operative_idea }
+			}
+			add_ideas = lty_award_rk_t2_operative_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t2_operative_idea
+			}
+			remove_ideas = lty_award_rk_t2_operative_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t2
+			NOT = { has_country_flag = lty_legacy134_rk_t1 }
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t2_hardcore_idea }
+			}
+			add_ideas = lty_award_rk_t2_hardcore_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t2_hardcore_idea
+			}
+			remove_ideas = lty_award_rk_t2_hardcore_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t2
+			NOT = { has_country_flag = lty_legacy134_rk_t1 }
+			NOT = { has_dlc = "La Resistance" }
+			has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t2_relaxed_idea }
+			}
+			add_ideas = lty_award_rk_t2_relaxed_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t2_relaxed_idea
+			}
+			remove_ideas = lty_award_rk_t2_relaxed_idea
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t2
+			NOT = { has_country_flag = lty_legacy134_rk_t1 }
+			NOT = { has_dlc = "La Resistance" }
+			NOT = {
+				OR = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_idea = lty_award_rk_t2_standard_idea }
+			}
+			add_ideas = lty_award_rk_t2_standard_idea
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_idea = lty_award_rk_t2_standard_idea
+			}
+			remove_ideas = lty_award_rk_t2_standard_idea
+		}
+	}
+}
+
+lty_grant_civilian = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = {
+			type = industrial_complex
+			level = 1
+		}
+	}
+}
+
+lty_grant_military = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = {
+			type = arms_factory
+			level = 1
+		}
+	}
+}
+
+lty_grant_dockyard = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				is_coastal = yes
+				free_building_slots = {
+					building = dockyard
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				is_coastal = yes
+				free_building_slots = {
+					building = dockyard
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				any_owned_state = {
+					is_fully_controlled_by = PREV
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_fully_controlled_by = PREV
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		else = {
+			add_offsite_building = {
+				type = dockyard
+				level = 1
+			}
+		}
+	}
+}
+
+lty_grant_refinery = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = synthetic_refinery
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = {
+			type = synthetic_refinery
+			level = 1
+		}
+	}
+}
+
+lty_expand_slots = {
+	random_owned_state = {
+		limit = {
+			is_fully_controlled_by = PREV
+			is_core_of = PREV
+		}
+		add_extra_state_shared_building_slots = 2
+		set_state_flag = lty_first_expansion_state
+	}
+	if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				NOT = { has_state_flag = lty_first_expansion_state }
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				NOT = { has_state_flag = lty_first_expansion_state }
+			}
+			add_extra_state_shared_building_slots = 2
+		}
+	}
+	else = {
+		every_owned_state = {
+			limit = {
+				has_state_flag = lty_first_expansion_state
+			}
+			add_extra_state_shared_building_slots = 2
+		}
+	}
+	every_owned_state = {
+		limit = {
+			has_state_flag = lty_first_expansion_state
+		}
+		clr_state_flag = lty_first_expansion_state
+	}
+}
+
+lty_flush_pending_slots = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_pending_slots
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = lty_pending_slots_sg_t3a
+			}
+			clr_country_flag = lty_pending_slots_sg_t3a
+			lty_expand_slots = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = lty_pending_slots_end_i2
+			}
+			clr_country_flag = lty_pending_slots_end_i2
+			lty_expand_slots = yes
+		}
+		clr_country_flag = lty_pending_slots
+	}
+}
+
+lty_reward_v4_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_v4_t1
+			NOT = { has_country_flag = lty_paid_v4_t1 }
+		}
+		set_country_flag = lty_paid_v4_t1
+		add_political_power = 30
+	}
+}
+
+lty_reward_v4_t2a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_v4_t2a
+			NOT = { has_country_flag = lty_paid_v4_t2a }
+		}
+		set_country_flag = lty_paid_v4_t2a
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_stability = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_stability = 0.045
+		}
+		else = {
+			add_stability = 0.03
+		}
+	}
+}
+
+lty_reward_v4_t3a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_v4_t3a
+			NOT = { has_country_flag = lty_paid_v4_t3a }
+		}
+		set_country_flag = lty_paid_v4_t3a
+		lty_grant_civilian = yes
+		set_country_flag = lty_public_relief_unlocked
+	}
+}
+
+lty_reward_v4_t2b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_v4_t2b
+			NOT = { has_country_flag = lty_paid_v4_t2b }
+		}
+		set_country_flag = lty_paid_v4_t2b
+		add_political_power = 50
+		add_command_power = 20
+	}
+}
+
+lty_reward_v4_t3b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_v4_t3b
+			NOT = { has_country_flag = lty_paid_v4_t3b }
+		}
+		set_country_flag = lty_paid_v4_t3b
+		add_political_power = 50
+	}
+}
+
+lty_reward_ym_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ym_t1
+			NOT = { has_country_flag = lty_paid_ym_t1 }
+		}
+		set_country_flag = lty_paid_ym_t1
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_stability = 0.0225
+			add_war_support = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_stability = 0.045
+			add_war_support = 0.045
+		}
+		else = {
+			add_stability = 0.03
+			add_war_support = 0.03
+		}
+	}
+}
+
+lty_reward_ym_t2a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ym_t2a
+			NOT = { has_country_flag = lty_paid_ym_t2a }
+		}
+		set_country_flag = lty_paid_ym_t2a
+		add_political_power = 40
+	}
+}
+
+lty_reward_ym_t3a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ym_t3a
+			NOT = { has_country_flag = lty_paid_ym_t3a }
+		}
+		set_country_flag = lty_paid_ym_t3a
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_stability = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_stability = 0.045
+		}
+		else = {
+			add_stability = 0.03
+		}
+		add_political_power = 30
+	}
+}
+
+lty_reward_ym_t2b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ym_t2b
+			NOT = { has_country_flag = lty_paid_ym_t2b }
+		}
+		set_country_flag = lty_paid_ym_t2b
+		add_political_power = 40
+		every_subject_country = {
+			add_autonomy_score = { value = -75 localization = lty_ym_t2b }
+		}
+	}
+}
+
+lty_reward_ym_t3b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ym_t3b
+			NOT = { has_country_flag = lty_paid_ym_t3b }
+		}
+		set_country_flag = lty_paid_ym_t3b
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_stability = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_stability = 0.045
+		}
+		else = {
+			add_stability = 0.03
+		}
+		army_experience = 15
+		every_subject_country = {
+			add_autonomy_score = { value = -100 localization = lty_ym_t3b }
+		}
+	}
+}
+
+lty_reward_vj_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_vj_t1
+			NOT = { has_country_flag = lty_paid_vj_t1 }
+		}
+		set_country_flag = lty_paid_vj_t1
+		add_political_power = 40
+	}
+}
+
+lty_reward_vj_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_vj_t2
+			NOT = { has_country_flag = lty_paid_vj_t2 }
+		}
+		set_country_flag = lty_paid_vj_t2
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_experts
+				bonus = 0.5625
+				uses = 1
+				category = industry
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = support_tech
+				category = armor
+				category = air_equipment
+				category = naval_equipment
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_experts
+				bonus = 1.125
+				uses = 1
+				category = industry
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = support_tech
+				category = armor
+				category = air_equipment
+				category = naval_equipment
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_experts
+				bonus = 0.75
+				uses = 1
+				category = industry
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = support_tech
+				category = armor
+				category = air_equipment
+				category = naval_equipment
+			}
+		}
+		lty_grant_civilian = yes
+	}
+}
+
+lty_reward_end_p1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_p1
+			NOT = { has_country_flag = lty_paid_end_p1 }
+		}
+		set_country_flag = lty_paid_end_p1
+		add_political_power = 60
+	}
+}
+
+lty_reward_end_p2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_p2
+			NOT = { has_country_flag = lty_paid_end_p2 }
+		}
+		set_country_flag = lty_paid_end_p2
+		add_political_power = 60
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_exchange
+				bonus = 0.5625
+				uses = 1
+				category = industry
+				category = electronics
+				category = infantry_tech
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = armor
+				category = support_tech
+				category = naval_equipment
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+				category = rocketry
+				category = nuclear
+				category = jet_technology
+				category = radar_tech
+				category = train_tech
+				category = ship_modules_tech
+				category = plane_modules_tech
+				category = synth_resources
+				category = cat_special_forces_generic
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_exchange
+				bonus = 1.125
+				uses = 1
+				category = industry
+				category = electronics
+				category = infantry_tech
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = armor
+				category = support_tech
+				category = naval_equipment
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+				category = rocketry
+				category = nuclear
+				category = jet_technology
+				category = radar_tech
+				category = train_tech
+				category = ship_modules_tech
+				category = plane_modules_tech
+				category = synth_resources
+				category = cat_special_forces_generic
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_exchange
+				bonus = 0.75
+				uses = 1
+				category = industry
+				category = electronics
+				category = infantry_tech
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = armor
+				category = support_tech
+				category = naval_equipment
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+				category = rocketry
+				category = nuclear
+				category = jet_technology
+				category = radar_tech
+				category = train_tech
+				category = ship_modules_tech
+				category = plane_modules_tech
+				category = synth_resources
+				category = cat_special_forces_generic
+			}
+		}
+	}
+}
+
+lty_reward_sg_t1a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sg_t1a
+			NOT = { has_country_flag = lty_paid_sg_t1a }
+		}
+		set_country_flag = lty_paid_sg_t1a
+		lty_grant_civilian = yes
+	}
+}
+
+lty_reward_sg_t2a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sg_t2a
+			NOT = { has_country_flag = lty_paid_sg_t2a }
+		}
+		set_country_flag = lty_paid_sg_t2a
+		lty_grant_refinery = yes
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_chemical
+				bonus = 0.5625
+				uses = 1
+				category = industry
+				category = synth_resources
+				category = cat_synth_rubber
+				category = cat_synth_oil
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_chemical
+				bonus = 1.125
+				uses = 1
+				category = industry
+				category = synth_resources
+				category = cat_synth_rubber
+				category = cat_synth_oil
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_chemical
+				bonus = 0.75
+				uses = 1
+				category = industry
+				category = synth_resources
+				category = cat_synth_rubber
+				category = cat_synth_oil
+			}
+		}
+	}
+}
+
+lty_reward_sg_t3a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sg_t3a
+			NOT = { has_country_flag = lty_paid_sg_t3a }
+		}
+		set_country_flag = lty_paid_sg_t3a
+		lty_grant_civilian = yes
+		set_country_flag = lty_pending_slots_sg_t3a
+		set_country_flag = lty_pending_slots
+		lty_flush_pending_slots = yes
+	}
+}
+
+lty_reward_sg_t1b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sg_t1b
+			NOT = { has_country_flag = lty_paid_sg_t1b }
+		}
+		set_country_flag = lty_paid_sg_t1b
+		lty_grant_military = yes
+	}
+}
+
+lty_reward_sg_t2b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sg_t2b
+			NOT = { has_country_flag = lty_paid_sg_t2b }
+		}
+		set_country_flag = lty_paid_sg_t2b
+		lty_grant_military = yes
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_production
+				bonus = 0.5625
+				uses = 1
+				category = cat_production
+				category = industry
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_production
+				bonus = 1.125
+				uses = 1
+				category = cat_production
+				category = industry
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_production
+				bonus = 0.75
+				uses = 1
+				category = cat_production
+				category = industry
+			}
+		}
+	}
+}
+
+lty_reward_sg_t3b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sg_t3b
+			NOT = { has_country_flag = lty_paid_sg_t3b }
+		}
+		set_country_flag = lty_paid_sg_t3b
+		lty_grant_military = yes
+	}
+}
+
+lty_grant_infrastructure = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size > 0
+				}
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size > 0
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			any_owned_state = {
+				is_fully_controlled_by = PREV
+				free_building_slots = {
+					building = infrastructure
+					size > 0
+				}
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+				free_building_slots = {
+					building = infrastructure
+					size > 0
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+
+lty_reward_es_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_es_t1
+			NOT = { has_country_flag = lty_paid_es_t1 }
+		}
+		set_country_flag = lty_paid_es_t1
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_stability = 0.0375
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_stability = 0.075
+		}
+		else = {
+			add_stability = 0.05
+		}
+		lty_grant_infrastructure = yes
+		lty_grant_infrastructure = yes
+	}
+}
+
+lty_reward_es_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_es_t2
+			NOT = { has_country_flag = lty_paid_es_t2 }
+		}
+		set_country_flag = lty_paid_es_t2
+		lty_grant_infrastructure = yes
+		lty_grant_infrastructure = yes
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_logistics
+				bonus = 0.75
+				uses = 1
+				category = logistics_tech
+				category = support_tech
+				category = train_tech
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_logistics
+				bonus = 1.5
+				uses = 1
+				category = logistics_tech
+				category = support_tech
+				category = train_tech
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_logistics
+				bonus = 1.0
+				uses = 1
+				category = logistics_tech
+				category = support_tech
+				category = train_tech
+			}
+		}
+	}
+}
+
+lty_reward_es_t3 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_es_t3
+			NOT = { has_country_flag = lty_paid_es_t3 }
+		}
+		set_country_flag = lty_paid_es_t3
+		lty_grant_civilian = yes
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_supply_mobility
+				bonus = 0.75
+				uses = 1
+				category = industry
+				category = motorized_equipment
+				category = logistics_tech
+				category = train_tech
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_supply_mobility
+				bonus = 1.5
+				uses = 1
+				category = industry
+				category = motorized_equipment
+				category = logistics_tech
+				category = train_tech
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_supply_mobility
+				bonus = 1.0
+				uses = 1
+				category = industry
+				category = motorized_equipment
+				category = logistics_tech
+				category = train_tech
+			}
+		}
+	}
+}
+
+lty_reward_sy_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sy_t1
+			NOT = { has_country_flag = lty_paid_sy_t1 }
+		}
+		set_country_flag = lty_paid_sy_t1
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_stability = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_stability = 0.045
+		}
+		else = {
+			add_stability = 0.03
+		}
+	}
+}
+
+lty_reward_sy_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sy_t2
+			NOT = { has_country_flag = lty_paid_sy_t2 }
+		}
+		set_country_flag = lty_paid_sy_t2
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_hospital
+				bonus = 0.5625
+				uses = 1
+				category = hospital_tech
+				category = engineers_tech
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_hospital
+				bonus = 1.125
+				uses = 1
+				category = hospital_tech
+				category = engineers_tech
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_hospital
+				bonus = 0.75
+				uses = 1
+				category = hospital_tech
+				category = engineers_tech
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment_1
+			amount = 300
+			producer = THIS
+		}
+	}
+}
+
+lty_reward_sy_t3 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sy_t3
+			NOT = { has_country_flag = lty_paid_sy_t3 }
+		}
+		set_country_flag = lty_paid_sy_t3
+		lty_grant_civilian = yes
+	}
+}
+
+lty_reward_end_i1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_i1
+			NOT = { has_country_flag = lty_paid_end_i1 }
+		}
+		set_country_flag = lty_paid_end_i1
+		lty_grant_military = yes
+		add_tech_bonus = {
+			name = lty_research_mobilisation
+			ahead_reduction = 1
+			uses = 1
+			category = industry
+		}
+	}
+}
+
+lty_reward_end_i2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_i2
+			NOT = { has_country_flag = lty_paid_end_i2 }
+		}
+		set_country_flag = lty_paid_end_i2
+		lty_grant_civilian = yes
+		set_country_flag = lty_pending_slots_end_i2
+		set_country_flag = lty_pending_slots
+		lty_flush_pending_slots = yes
+	}
+}
+
+lty_reward_ai_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ai_t1
+			NOT = { has_country_flag = lty_paid_ai_t1 }
+		}
+		set_country_flag = lty_paid_ai_t1
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_computing
+				bonus = 0.5625
+				uses = 1
+				category = electronics
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_computing
+				bonus = 1.125
+				uses = 1
+				category = electronics
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_computing
+				bonus = 0.75
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+}
+
+lty_reward_ai_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ai_t2
+			NOT = { has_country_flag = lty_paid_ai_t2 }
+		}
+		set_country_flag = lty_paid_ai_t2
+		if = {
+			limit = {
+				has_dlc = "Gotterdammerung"
+			}
+			if = {
+				limit = {
+					any_owned_state = {
+						is_fully_controlled_by = PREV
+						is_core_of = PREV
+						can_construct_building = air_facility
+					}
+				}
+				random_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						is_core_of = PREV
+						can_construct_building = air_facility
+					}
+					construct_building_in_random_province = {
+						air_facility = 1
+					}
+				}
+			}
+			else = {
+				set_country_flag = lty_report_fallback_air_facility
+				if = {
+					limit = {
+						has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					}
+					add_tech_bonus = {
+						name = lty_research_laboratories
+						bonus = 0.5625
+						uses = 2
+						category = electronics
+						category = industry
+					}
+				}
+				else_if = {
+					limit = {
+						has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+					}
+					add_tech_bonus = {
+						name = lty_research_laboratories
+						bonus = 1.125
+						uses = 2
+						category = electronics
+						category = industry
+					}
+				}
+				else = {
+					add_tech_bonus = {
+						name = lty_research_laboratories
+						bonus = 0.75
+						uses = 2
+						category = electronics
+						category = industry
+					}
+				}
+			}
+		}
+		else = {
+			set_country_flag = lty_report_fallback_air_facility
+			if = {
+				limit = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+				}
+				add_tech_bonus = {
+					name = lty_research_laboratories
+					bonus = 0.5625
+					uses = 2
+					category = electronics
+					category = industry
+				}
+			}
+			else_if = {
+				limit = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+				add_tech_bonus = {
+					name = lty_research_laboratories
+					bonus = 1.125
+					uses = 2
+					category = electronics
+					category = industry
+				}
+			}
+			else = {
+				add_tech_bonus = {
+					name = lty_research_laboratories
+					bonus = 0.75
+					uses = 2
+					category = electronics
+					category = industry
+				}
+			}
+		}
+	}
+}
+
+lty_reward_ai_t3 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_ai_t3
+			NOT = { has_country_flag = lty_paid_ai_t3 }
+		}
+		set_country_flag = lty_paid_ai_t3
+		add_tech_bonus = {
+			name = lty_research_physics
+			ahead_reduction = 1.5
+			uses = 1
+			category = electronics
+			category = nuclear
+		}
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_applied
+				bonus = 0.375
+				uses = 1
+				category = industry
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_applied
+				bonus = 0.75
+				uses = 1
+				category = industry
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_applied
+				bonus = 0.5
+				uses = 1
+				category = industry
+			}
+		}
+	}
+}
+
+lty_reward_yh_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t1
+			NOT = { has_country_flag = lty_paid_yh_t1 }
+		}
+		set_country_flag = lty_paid_yh_t1
+		if = {
+			limit = {
+				has_dlc = "La Resistance"
+			}
+			if = {
+				limit = {
+					has_intelligence_agency = no
+				}
+				create_intelligence_agency = yes
+			}
+			if = {
+				limit = {
+					NOT = { has_done_agency_upgrade = upgrade_airforce_department }
+				}
+				upgrade_intelligence_agency = upgrade_airforce_department
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_fully_controlled_by = PREV
+						is_core_of = PREV
+						radar_station < 6
+					}
+				}
+				random_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						is_core_of = PREV
+						radar_station < 6
+					}
+					add_building_construction = {
+						type = radar_station
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			else = {
+				set_country_flag = lty_report_fallback_radar
+				if = {
+					limit = {
+						has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					}
+					add_tech_bonus = {
+						name = lty_research_radar
+						bonus = 0.5625
+						uses = 1
+						category = radar_tech
+						category = electronics
+					}
+				}
+				else_if = {
+					limit = {
+						has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+					}
+					add_tech_bonus = {
+						name = lty_research_radar
+						bonus = 1.125
+						uses = 1
+						category = radar_tech
+						category = electronics
+					}
+				}
+				else = {
+					add_tech_bonus = {
+						name = lty_research_radar
+						bonus = 0.75
+						uses = 1
+						category = radar_tech
+						category = electronics
+					}
+				}
+			}
+		}
+		lty_sync_permanent_awards = yes
+	}
+}
+
+lty_reward_yh_t2a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t2a
+			NOT = { has_country_flag = lty_paid_yh_t2a }
+		}
+		set_country_flag = lty_paid_yh_t2a
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_network
+				bonus = 0.5625
+				uses = 1
+				category = electronics
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_network
+				bonus = 1.125
+				uses = 1
+				category = electronics
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_network
+				bonus = 0.75
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+}
+
+lty_reward_yh_t3a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t3a
+			NOT = { has_country_flag = lty_paid_yh_t3a }
+		}
+		set_country_flag = lty_paid_yh_t3a
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_radar_air
+				bonus = 0.5625
+				uses = 1
+				category = radar_tech
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_radar_air
+				bonus = 1.125
+				uses = 1
+				category = radar_tech
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_radar_air
+				bonus = 0.75
+				uses = 1
+				category = radar_tech
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+	}
+}
+
+lty_reward_yh_t2b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t2b
+			NOT = { has_country_flag = lty_paid_yh_t2b }
+		}
+		set_country_flag = lty_paid_yh_t2b
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_rocket
+				bonus = 0.5625
+				uses = 1
+				category = air_equipment
+				category = rocketry
+				category = jet_technology
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_rocket
+				bonus = 1.125
+				uses = 1
+				category = air_equipment
+				category = rocketry
+				category = jet_technology
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_rocket
+				bonus = 0.75
+				uses = 1
+				category = air_equipment
+				category = rocketry
+				category = jet_technology
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+	}
+}
+
+lty_reward_yh_t3b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_yh_t3b
+			NOT = { has_country_flag = lty_paid_yh_t3b }
+		}
+		set_country_flag = lty_paid_yh_t3b
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_strategic
+				bonus = 0.5625
+				uses = 1
+				category = cat_strategic_bomber
+				category = heavy_air
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_strategic
+				bonus = 1.125
+				uses = 1
+				category = cat_strategic_bomber
+				category = heavy_air
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_strategic
+				bonus = 0.75
+				uses = 1
+				category = cat_strategic_bomber
+				category = heavy_air
+			}
+		}
+	}
+}
+
+lty_reward_rk_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t1
+			NOT = { has_country_flag = lty_paid_rk_t1 }
+		}
+		set_country_flag = lty_paid_rk_t1
+		if = {
+			limit = {
+				has_dlc = "La Resistance"
+			}
+			if = {
+				limit = {
+					has_intelligence_agency = no
+				}
+				create_intelligence_agency = yes
+			}
+			if = {
+				limit = {
+					NOT = { has_done_agency_upgrade = upgrade_psycho_warfare }
+				}
+				upgrade_intelligence_agency = upgrade_psycho_warfare
+			}
+		}
+		else = {
+			add_political_power = 40
+		}
+	}
+}
+
+lty_reward_rk_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t2
+			NOT = { has_country_flag = lty_paid_rk_t2 }
+		}
+		set_country_flag = lty_paid_rk_t2
+		add_political_power = 40
+		lty_sync_permanent_awards = yes
+	}
+}
+
+lty_reward_rk_t3 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_rk_t3
+			NOT = { has_country_flag = lty_paid_rk_t3 }
+		}
+		set_country_flag = lty_paid_rk_t3
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_scholars
+				bonus = 0.5625
+				uses = 1
+				category = industry
+				category = electronics
+				category = infantry_tech
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = armor
+				category = support_tech
+				category = naval_equipment
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+				category = rocketry
+				category = nuclear
+				category = jet_technology
+				category = radar_tech
+				category = train_tech
+				category = ship_modules_tech
+				category = plane_modules_tech
+				category = synth_resources
+				category = cat_special_forces_generic
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_scholars
+				bonus = 1.125
+				uses = 1
+				category = industry
+				category = electronics
+				category = infantry_tech
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = armor
+				category = support_tech
+				category = naval_equipment
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+				category = rocketry
+				category = nuclear
+				category = jet_technology
+				category = radar_tech
+				category = train_tech
+				category = ship_modules_tech
+				category = plane_modules_tech
+				category = synth_resources
+				category = cat_special_forces_generic
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_scholars
+				bonus = 0.75
+				uses = 1
+				category = industry
+				category = electronics
+				category = infantry_tech
+				category = infantry_weapons
+				category = artillery
+				category = motorized_equipment
+				category = armor
+				category = support_tech
+				category = naval_equipment
+				category = air_equipment
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+				category = rocketry
+				category = nuclear
+				category = jet_technology
+				category = radar_tech
+				category = train_tech
+				category = ship_modules_tech
+				category = plane_modules_tech
+				category = synth_resources
+				category = cat_special_forces_generic
+			}
+		}
+	}
+}
+
+lty_reward_end_s1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_s1
+			NOT = { has_country_flag = lty_paid_end_s1 }
+		}
+		set_country_flag = lty_paid_end_s1
+		if = {
+			limit = {
+				has_dlc = "Gotterdammerung"
+			}
+			if = {
+				limit = {
+					any_owned_state = {
+						is_fully_controlled_by = PREV
+						is_core_of = PREV
+						can_construct_building = nuclear_facility
+					}
+				}
+				random_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						is_core_of = PREV
+						can_construct_building = nuclear_facility
+					}
+					construct_building_in_random_province = {
+						nuclear_facility = 1
+					}
+				}
+			}
+			else = {
+				set_country_flag = lty_report_fallback_nuclear_facility
+				if = {
+					limit = {
+						has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+					}
+					add_tech_bonus = {
+						name = lty_research_frontier
+						bonus = 0.5625
+						uses = 1
+						category = electronics
+						category = industry
+					}
+				}
+				else_if = {
+					limit = {
+						has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+					}
+					add_tech_bonus = {
+						name = lty_research_frontier
+						bonus = 1.125
+						uses = 1
+						category = electronics
+						category = industry
+					}
+				}
+				else = {
+					add_tech_bonus = {
+						name = lty_research_frontier
+						bonus = 0.75
+						uses = 1
+						category = electronics
+						category = industry
+					}
+				}
+			}
+		}
+		else = {
+			set_country_flag = lty_report_fallback_nuclear_facility
+			if = {
+				limit = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+				}
+				add_tech_bonus = {
+					name = lty_research_frontier
+					bonus = 0.5625
+					uses = 1
+					category = electronics
+					category = industry
+				}
+			}
+			else_if = {
+				limit = {
+					has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+				}
+				add_tech_bonus = {
+					name = lty_research_frontier
+					bonus = 1.125
+					uses = 1
+					category = electronics
+					category = industry
+				}
+			}
+			else = {
+				add_tech_bonus = {
+					name = lty_research_frontier
+					bonus = 0.75
+					uses = 1
+					category = electronics
+					category = industry
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_aerospace
+				bonus = 0.5625
+				uses = 1
+				category = nuclear
+				category = rocketry
+				category = jet_technology
+				category = air_equipment
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_aerospace
+				bonus = 1.125
+				uses = 1
+				category = nuclear
+				category = rocketry
+				category = jet_technology
+				category = air_equipment
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_aerospace
+				bonus = 0.75
+				uses = 1
+				category = nuclear
+				category = rocketry
+				category = jet_technology
+				category = air_equipment
+			}
+		}
+	}
+}
+
+lty_reward_end_s2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_s2
+			NOT = { has_country_flag = lty_paid_end_s2 }
+		}
+		set_country_flag = lty_paid_end_s2
+		add_political_power = 60
+		set_country_flag = lty_cultural_offensive_unlocked
+	}
+}
+
+lty_reward_qy_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_qy_t1
+			NOT = { has_country_flag = lty_paid_qy_t1 }
+		}
+		set_country_flag = lty_paid_qy_t1
+		army_experience = 15
+		navy_experience = 15
+		air_experience = 15
+		add_command_power = 20
+	}
+}
+
+lty_reward_qy_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_qy_t2
+			NOT = { has_country_flag = lty_paid_qy_t2 }
+		}
+		set_country_flag = lty_paid_qy_t2
+		add_command_power = 25
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_war_support = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_war_support = 0.045
+		}
+		else = {
+			add_war_support = 0.03
+		}
+	}
+}
+
+lty_reward_qy_t3 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_qy_t3
+			NOT = { has_country_flag = lty_paid_qy_t3 }
+		}
+		set_country_flag = lty_paid_qy_t3
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_mechanised
+				bonus = 0.5625
+				uses = 1
+				category = armor
+				category = cat_mechanized_equipment
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_mechanised
+				bonus = 1.125
+				uses = 1
+				category = armor
+				category = cat_mechanized_equipment
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_mechanised
+				bonus = 0.75
+				uses = 1
+				category = armor
+				category = cat_mechanized_equipment
+			}
+		}
+	}
+}
+
+lty_reward_pt_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_pt_t1
+			NOT = { has_country_flag = lty_paid_pt_t1 }
+		}
+		set_country_flag = lty_paid_pt_t1
+		army_experience = 30
+	}
+}
+
+lty_reward_pt_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_pt_t2
+			NOT = { has_country_flag = lty_paid_pt_t2 }
+		}
+		set_country_flag = lty_paid_pt_t2
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_special
+				bonus = 0.5625
+				uses = 1
+				category = artillery
+				category = cat_special_forces_generic
+				category = marine_tech
+				category = para_tech
+				category = mountaineers_tech
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_special
+				bonus = 1.125
+				uses = 1
+				category = artillery
+				category = cat_special_forces_generic
+				category = marine_tech
+				category = para_tech
+				category = mountaineers_tech
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_special
+				bonus = 0.75
+				uses = 1
+				category = artillery
+				category = cat_special_forces_generic
+				category = marine_tech
+				category = para_tech
+				category = mountaineers_tech
+			}
+		}
+	}
+}
+
+lty_reward_pt_t3 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_pt_t3
+			NOT = { has_country_flag = lty_paid_pt_t3 }
+		}
+		set_country_flag = lty_paid_pt_t3
+		army_experience = 35
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_war_support = 0.0225
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_war_support = 0.045
+		}
+		else = {
+			add_war_support = 0.03
+		}
+	}
+}
+
+lty_reward_sl_t1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sl_t1
+			NOT = { has_country_flag = lty_paid_sl_t1 }
+		}
+		set_country_flag = lty_paid_sl_t1
+		lty_grant_dockyard = yes
+		navy_experience = 30
+	}
+}
+
+lty_reward_sl_t2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sl_t2
+			NOT = { has_country_flag = lty_paid_sl_t2 }
+		}
+		set_country_flag = lty_paid_sl_t2
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 30
+			producer = THIS
+		}
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_naval
+				bonus = 0.5625
+				uses = 1
+				category = naval_equipment
+				category = ship_modules_tech
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_naval
+				bonus = 1.125
+				uses = 1
+				category = naval_equipment
+				category = ship_modules_tech
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_naval
+				bonus = 0.75
+				uses = 1
+				category = naval_equipment
+				category = ship_modules_tech
+			}
+		}
+	}
+}
+
+lty_reward_sl_t3a = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sl_t3a
+			NOT = { has_country_flag = lty_paid_sl_t3a }
+		}
+		set_country_flag = lty_paid_sl_t3a
+		lty_grant_dockyard = yes
+	}
+}
+
+lty_reward_sl_t3b = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_sl_t3b
+			NOT = { has_country_flag = lty_paid_sl_t3b }
+		}
+		set_country_flag = lty_paid_sl_t3b
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_landing
+				bonus = 0.5625
+				uses = 1
+				category = ss_tech
+				category = marine_tech
+				category = tp_tech
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_landing
+				bonus = 1.125
+				uses = 1
+				category = ss_tech
+				category = marine_tech
+				category = tp_tech
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_landing
+				bonus = 0.75
+				uses = 1
+				category = ss_tech
+				category = marine_tech
+				category = tp_tech
+			}
+		}
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_tech_bonus = {
+				name = lty_research_shipyards
+				bonus = 0.5625
+				uses = 1
+				category = electronics
+				category = industry
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_tech_bonus = {
+				name = lty_research_shipyards
+				bonus = 1.125
+				uses = 1
+				category = electronics
+				category = industry
+			}
+		}
+		else = {
+			add_tech_bonus = {
+				name = lty_research_shipyards
+				bonus = 0.75
+				uses = 1
+				category = electronics
+				category = industry
+			}
+		}
+	}
+}
+
+lty_reward_end_m1 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_m1
+			NOT = { has_country_flag = lty_paid_end_m1 }
+		}
+		set_country_flag = lty_paid_end_m1
+		add_command_power = 30
+		army_experience = 20
+		navy_experience = 20
+		air_experience = 20
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_doctrine_cost_reduction = {
+				name = lty_research_doctrine
+				cost_reduction = 0.375
+				uses = 1
+				category = land_doctrine
+				category = naval_doctrine
+				category = air_doctrine
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_doctrine_cost_reduction = {
+				name = lty_research_doctrine
+				cost_reduction = 0.75
+				uses = 1
+				category = land_doctrine
+				category = naval_doctrine
+				category = air_doctrine
+			}
+		}
+		else = {
+			add_doctrine_cost_reduction = {
+				name = lty_research_doctrine
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = naval_doctrine
+				category = air_doctrine
+			}
+		}
+	}
+}
+
+lty_reward_end_m2 = {
+	if = {
+		limit = {
+			is_ai = no
+			has_country_flag = lty_done_end_m2
+			NOT = { has_country_flag = lty_paid_end_m2 }
+		}
+		set_country_flag = lty_paid_end_m2
+		army_experience = 30
+		navy_experience = 30
+		air_experience = 30
+		if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE }
+			}
+			add_war_support = 0.0375
+		}
+		else_if = {
+			limit = {
+				has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED }
+			}
+			add_war_support = 0.075
+		}
+		else = {
+			add_war_support = 0.05
+		}
+	}
+}

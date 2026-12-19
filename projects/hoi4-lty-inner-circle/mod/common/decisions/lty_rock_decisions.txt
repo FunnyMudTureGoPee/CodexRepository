@@ -1,0 +1,131 @@
+lty_rock_subversion = {
+	# 摇滚二阶解锁（未启用 La Resistance 时的替代决议）：跨境资助同阵线反对派
+	lty_rock_boost_faction = {
+		icon = lty_rk_t2
+		priority = 20
+
+		target_root_trigger = {
+			is_ai = no
+			NOT = { has_dlc = "La Resistance" }
+			has_country_flag = lty_done_rk_t2
+		}
+
+		target_trigger = {
+			FROM = {
+				lty_rock_valid_subversion_target = yes
+				lty_rock_reachable_target = yes
+			}
+		}
+
+		visible = {
+			is_ai = no
+			NOT = { has_dlc = "La Resistance" }
+			has_country_flag = lty_done_rk_t2
+			FROM = {
+				lty_rock_valid_subversion_target = yes
+				lty_rock_reachable_target = yes
+			}
+		}
+
+		available = {
+			is_ai = no
+			FROM = {
+				lty_rock_valid_subversion_target = yes
+			}
+		}
+
+		cancel_trigger = {
+			OR = {
+				is_ai = yes
+				FROM = { NOT = { lty_rock_valid_subversion_target = yes } }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+		cost = 40
+		days_remove = 30
+		days_re_enable = 90
+		fire_only_once = no
+
+		remove_effect = {
+			FROM = {
+				lty_rock_apply_support_faction = yes
+			}
+		}
+	}
+
+	# 摇滚三阶解锁（未启用 La Resistance 时的替代决议）：煽动颜色革命
+	lty_rock_color_revolution = {
+		icon = lty_rk_t3
+		priority = 30
+
+		target_root_trigger = {
+			is_ai = no
+			NOT = { has_dlc = "La Resistance" }
+			has_country_flag = lty_done_rk_t3
+		}
+
+		target_trigger = {
+			FROM = {
+				lty_rock_valid_subversion_target = yes
+				num_of_controlled_states > 1
+				OR = {
+					has_country_flag = lty_rock_infiltrated
+					lty_rock_target_ideology_at_least_20 = yes
+				}
+			}
+		}
+
+		visible = {
+			is_ai = no
+			NOT = { has_dlc = "La Resistance" }
+			has_country_flag = lty_done_rk_t3
+			FROM = {
+				lty_rock_valid_subversion_target = yes
+				num_of_controlled_states > 1
+				OR = {
+					has_country_flag = lty_rock_infiltrated
+					lty_rock_target_ideology_at_least_20 = yes
+				}
+			}
+		}
+
+		available = {
+			is_ai = no
+			FROM = {
+				lty_rock_valid_subversion_target = yes
+				num_of_controlled_states > 1
+				custom_trigger_tooltip = {
+					tooltip = lty_rock_target_support_30_tt
+					lty_rock_target_ideology_at_least_30 = yes
+				}
+				OR = {
+					has_stability < 0.70
+					custom_trigger_tooltip = {
+						tooltip = lty_rock_target_support_45_tt
+						lty_rock_target_ideology_at_least_45 = yes
+					}
+				}
+			}
+		}
+
+		cancel_trigger = {
+			OR = {
+				is_ai = yes
+				FROM = { NOT = { lty_rock_valid_subversion_target = yes } }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+		cost = 100
+		days_remove = 35
+		days_re_enable = 365
+		fire_only_once = no
+
+		remove_effect = {
+			FROM = {
+				lty_rock_launch_color_revolution = yes
+			}
+		}
+	}
+}

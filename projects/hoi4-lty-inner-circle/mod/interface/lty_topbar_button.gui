@@ -1,0 +1,57 @@
+guiTypes = {
+	containerWindowType = {
+		name = "lty_topbar_window"
+		position = { x = -29 y = 78 }
+		size = { width = 58 height = 39 }
+		orientation = center_up
+		buttonType = {
+			name = "lty_open"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_lty_ui_open"
+			pdx_tooltip = "lty_gui_ltyentrytip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_finale_available"
+			position = { x = 41 y = 0 }
+			spriteType = "GFX_lty_ui_choice_marker"
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "lty_decision_portal_window"
+		position = { x = 0 y = 0 }
+		size = { width = 490 height = 46 }
+		buttonType = {
+			name = "lty_portal_emblem"
+			position = { x = 87 y = 3 }
+			quadTextureSprite = "GFX_lty_ui_open"
+			pdx_tooltip = "lty_gui_ltyentrytip"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "lty_portal_open"
+			position = { x = 153 y = 7 }
+			quadTextureSprite = "GFX_lty_ui_tab_on"
+			pdx_tooltip = "lty_gui_ltyentrytip"
+			clicksound = click_default
+		}
+		instantTextBoxType = {
+			name = "lty_portal_open_label"
+			position = { x = 153 y = 13 }
+			font = "hoi_18mbs"
+			text = "lty_portal_open_btn"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_portal_finale_marker"
+			position = { x = 409 y = 14 }
+			spriteType = "GFX_lty_ui_choice_marker"
+			alwaystransparent = yes
+		}
+	}
+}

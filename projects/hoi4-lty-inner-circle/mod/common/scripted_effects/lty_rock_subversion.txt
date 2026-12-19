@@ -1,0 +1,279 @@
+lty_rock_clear_drift_ideas = {
+	if = {
+		limit = { has_idea = lty_rock_drift_communism }
+		remove_ideas = lty_rock_drift_communism
+	}
+	if = {
+		limit = { has_idea = lty_rock_drift_democratic }
+		remove_ideas = lty_rock_drift_democratic
+	}
+	if = {
+		limit = { has_idea = lty_rock_drift_fascism }
+		remove_ideas = lty_rock_drift_fascism
+	}
+	if = {
+		limit = { has_idea = lty_rock_drift_neutrality }
+		remove_ideas = lty_rock_drift_neutrality
+	}
+}
+
+lty_rock_clear_pushed_flags = {
+	clr_country_flag = lty_rock_pushed_communism
+	clr_country_flag = lty_rock_pushed_democratic
+	clr_country_flag = lty_rock_pushed_fascism
+	clr_country_flag = lty_rock_pushed_neutrality
+}
+
+# Run inside target country scope (THIS = target, ROOT = player sponsor).
+lty_rock_apply_support_faction = {
+	hidden_effect = {
+		lty_rock_clear_drift_ideas = yes
+		lty_rock_clear_pushed_flags = yes
+		set_country_flag = lty_rock_infiltrated
+		set_variable = { lty_rock_infiltrator = ROOT }
+	}
+	add_stability = -0.03
+	add_opinion_modifier = {
+		target = ROOT
+		modifier = lty_rock_subversion_hostility
+	}
+	if = {
+		limit = { ROOT = { has_government = communism } }
+		hidden_effect = { set_country_flag = lty_rock_pushed_communism }
+		add_popularity = { ideology = communism popularity = 0.05 }
+		add_timed_idea = { idea = lty_rock_drift_communism days = 90 }
+	}
+	else_if = {
+		limit = { ROOT = { has_government = democratic } }
+		hidden_effect = { set_country_flag = lty_rock_pushed_democratic }
+		add_popularity = { ideology = democratic popularity = 0.05 }
+		add_timed_idea = { idea = lty_rock_drift_democratic days = 90 }
+	}
+	else_if = {
+		limit = { ROOT = { has_government = fascism } }
+		hidden_effect = { set_country_flag = lty_rock_pushed_fascism }
+		add_popularity = { ideology = fascism popularity = 0.05 }
+		add_timed_idea = { idea = lty_rock_drift_fascism days = 90 }
+	}
+	else = {
+		hidden_effect = { set_country_flag = lty_rock_pushed_neutrality }
+		add_popularity = { ideology = neutrality popularity = 0.05 }
+		add_timed_idea = { idea = lty_rock_drift_neutrality days = 90 }
+	}
+	custom_effect_tooltip = lty_rock_peaceful_flip_tt
+}
+
+# Bonus pulse for LaR operation critical success (keeps ideology gain strictly at 5%).
+lty_rock_apply_support_extra = {
+	add_stability = -0.03
+	ROOT = {
+		add_political_power = 25
+	}
+}
+
+# Run inside target country scope (THIS = target, ROOT = player sponsor).
+lty_rock_launch_color_revolution = {
+	hidden_effect = {
+		clr_country_flag = lty_rock_infiltrated
+		lty_rock_clear_pushed_flags = yes
+		clear_variable = lty_rock_infiltrator
+		set_country_flag = lty_rock_cw_loyalist
+		set_variable = { lty_rock_cw_sponsor = ROOT }
+	}
+	if = {
+		limit = { ROOT = { has_government = communism } }
+		start_civil_war = {
+			ideology = communism
+			size = 0.5
+			keep_political_leader = no
+		}
+		hidden_effect = {
+			random_other_country = {
+				limit = {
+					original_tag = PREV
+					has_government = communism
+					has_civil_war = yes
+					has_war_with = PREV
+				}
+				set_country_flag = lty_rock_color_rev_rebel
+				set_variable = { lty_rock_sponsor = ROOT }
+				add_timed_idea = { idea = lty_rock_color_rev_fervor days = 180 }
+				add_political_power = 100
+				add_stability = 0.10
+				add_war_support = 0.15
+				add_opinion_modifier = { target = ROOT modifier = lty_rock_revolution_patron }
+			}
+		}
+	}
+	else_if = {
+		limit = { ROOT = { has_government = democratic } }
+		start_civil_war = {
+			ideology = democratic
+			size = 0.5
+			keep_political_leader = no
+		}
+		hidden_effect = {
+			random_other_country = {
+				limit = {
+					original_tag = PREV
+					has_government = democratic
+					has_civil_war = yes
+					has_war_with = PREV
+				}
+				set_country_flag = lty_rock_color_rev_rebel
+				set_variable = { lty_rock_sponsor = ROOT }
+				add_timed_idea = { idea = lty_rock_color_rev_fervor days = 180 }
+				add_political_power = 100
+				add_stability = 0.10
+				add_war_support = 0.15
+				add_opinion_modifier = { target = ROOT modifier = lty_rock_revolution_patron }
+			}
+		}
+	}
+	else_if = {
+		limit = { ROOT = { has_government = fascism } }
+		start_civil_war = {
+			ideology = fascism
+			size = 0.5
+			keep_political_leader = no
+		}
+		hidden_effect = {
+			random_other_country = {
+				limit = {
+					original_tag = PREV
+					has_government = fascism
+					has_civil_war = yes
+					has_war_with = PREV
+				}
+				set_country_flag = lty_rock_color_rev_rebel
+				set_variable = { lty_rock_sponsor = ROOT }
+				add_timed_idea = { idea = lty_rock_color_rev_fervor days = 180 }
+				add_political_power = 100
+				add_stability = 0.10
+				add_war_support = 0.15
+				add_opinion_modifier = { target = ROOT modifier = lty_rock_revolution_patron }
+			}
+		}
+	}
+	else = {
+		start_civil_war = {
+			ideology = neutrality
+			size = 0.5
+			keep_political_leader = no
+		}
+		hidden_effect = {
+			random_other_country = {
+				limit = {
+					original_tag = PREV
+					has_government = neutrality
+					has_civil_war = yes
+					has_war_with = PREV
+				}
+				set_country_flag = lty_rock_color_rev_rebel
+				set_variable = { lty_rock_sponsor = ROOT }
+				add_timed_idea = { idea = lty_rock_color_rev_fervor days = 180 }
+				add_political_power = 100
+				add_stability = 0.10
+				add_war_support = 0.15
+				add_opinion_modifier = { target = ROOT modifier = lty_rock_revolution_patron }
+			}
+		}
+	}
+	custom_effect_tooltip = lty_rock_color_revolution_puppet_tt
+}
+
+# Run inside the victorious rebel country scope (THIS = rebel winner).
+lty_rock_finalize_color_revolution = {
+	if = {
+		limit = {
+			has_country_flag = lty_rock_color_rev_rebel
+			has_variable = lty_rock_sponsor
+			exists = yes
+			has_civil_war = no
+		}
+		clr_country_flag = lty_rock_color_rev_rebel
+		if = {
+			limit = { has_idea = lty_rock_color_rev_fervor }
+			remove_ideas = lty_rock_color_rev_fervor
+		}
+		if = {
+			limit = {
+				var:lty_rock_sponsor = {
+					exists = yes
+					is_ai = no
+					NOT = { has_war_with = PREV }
+				}
+			}
+			if = {
+				limit = {
+					is_subject = yes
+					NOT = { is_subject_of = var:lty_rock_sponsor }
+				}
+				OVERLORD = {
+					end_puppet = PREV
+				}
+			}
+			if = {
+				limit = {
+					is_in_faction = yes
+					NOT = { is_in_faction_with = var:lty_rock_sponsor }
+				}
+				leave_faction = yes
+			}
+			if = {
+				limit = { NOT = { is_subject_of = var:lty_rock_sponsor } }
+				var:lty_rock_sponsor = {
+					puppet = PREV
+				}
+			}
+			add_opinion_modifier = {
+				target = var:lty_rock_sponsor
+				modifier = lty_rock_revolution_patron
+			}
+			var:lty_rock_sponsor = {
+				country_event = { id = lty_rock_event.1 }
+			}
+		}
+		clear_variable = lty_rock_sponsor
+	}
+}
+
+# Run inside an infiltrated country that flipped peacefully to our ruling ideology without civil war.
+lty_rock_finalize_peaceful_flip = {
+	if = {
+		limit = { lty_rock_peaceful_flip_ready = yes }
+		clr_country_flag = lty_rock_infiltrated
+		lty_rock_clear_pushed_flags = yes
+		lty_rock_clear_drift_ideas = yes
+		if = {
+			limit = {
+				is_subject = yes
+				NOT = { is_subject_of = var:lty_rock_infiltrator }
+			}
+			OVERLORD = {
+				end_puppet = PREV
+			}
+		}
+		if = {
+			limit = {
+				is_in_faction = yes
+				NOT = { is_in_faction_with = var:lty_rock_infiltrator }
+			}
+			leave_faction = yes
+		}
+		if = {
+			limit = { NOT = { is_subject_of = var:lty_rock_infiltrator } }
+			var:lty_rock_infiltrator = {
+				puppet = PREV
+			}
+		}
+		add_opinion_modifier = {
+			target = var:lty_rock_infiltrator
+			modifier = lty_rock_revolution_patron
+		}
+		var:lty_rock_infiltrator = {
+			country_event = { id = lty_rock_event.2 }
+		}
+		clear_variable = lty_rock_infiltrator
+	}
+}

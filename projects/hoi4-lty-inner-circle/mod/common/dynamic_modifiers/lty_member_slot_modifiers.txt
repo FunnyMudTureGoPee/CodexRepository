@@ -1,0 +1,989 @@
+# Per-member seat dynamic modifiers so each Inner Circle seat shows its occupant's initial appointment medal icon.
+# Reuses the exact lty_s{1,2,3}_<field> variables calculated by lty_recalculate_all_modifiers.
+
+lty_dm_s1_v4 = {
+	icon = GFX_idea_lty_member_v4
+	enable = { is_ai = no }
+	air_chief_cost_factor = lty_s1_air_chief_cost_factor
+	army_chief_cost_factor = lty_s1_army_chief_cost_factor
+	command_power_gain_mult = lty_s1_command_power_gain_mult
+	conscription_factor = lty_s1_conscription_factor
+	consumer_goods_factor = lty_s1_consumer_goods_factor
+	economy_cost_factor = lty_s1_economy_cost_factor
+	high_command_cost_factor = lty_s1_high_command_cost_factor
+	max_command_power = lty_s1_max_command_power
+	mobilization_laws_cost_factor = lty_s1_mobilization_laws_cost_factor
+	mobilization_speed = lty_s1_mobilization_speed
+	navy_chief_cost_factor = lty_s1_navy_chief_cost_factor
+	political_advisor_cost_factor = lty_s1_political_advisor_cost_factor
+	political_power_factor = lty_s1_political_power_factor
+	political_power_gain = lty_s1_political_power_gain
+	production_speed_buildings_factor = lty_s1_production_speed_buildings_factor
+	stability_factor = lty_s1_stability_factor
+	theorist_cost_factor = lty_s1_theorist_cost_factor
+	trade_laws_cost_factor = lty_s1_trade_laws_cost_factor
+	training_time_factor = lty_s1_training_time_factor
+	war_support_factor = lty_s1_war_support_factor
+}
+
+lty_dm_s1_yuming = {
+	icon = GFX_idea_lty_member_yuming
+	enable = { is_ai = no }
+	annex_cost_factor = lty_s1_annex_cost_factor
+	compliance_gain = lty_s1_compliance_gain
+	faction_trade_opinion_factor = lty_s1_faction_trade_opinion_factor
+	industrial_capacity_factory = lty_s1_industrial_capacity_factory
+	lend_lease_tension = lty_s1_lend_lease_tension
+	local_resources_factor = lty_s1_local_resources_factor
+	non_core_manpower = lty_s1_non_core_manpower
+	political_power_factor = lty_s1_political_power_factor
+	political_power_gain = lty_s1_political_power_gain
+	production_speed_buildings_factor = lty_s1_production_speed_buildings_factor
+	puppet_cost_factor = lty_s1_puppet_cost_factor
+	required_garrison_factor = lty_s1_required_garrison_factor
+	research_sharing_per_country_bonus_factor = lty_s1_research_sharing_per_country_bonus_factor
+	resistance_damage_to_garrison = lty_s1_resistance_damage_to_garrison
+	resistance_growth = lty_s1_resistance_growth
+	resistance_target = lty_s1_resistance_target
+	send_volunteer_size = lty_s1_send_volunteer_size
+	stability_factor = lty_s1_stability_factor
+	subjects_autonomy_gain = lty_s1_subjects_autonomy_gain
+	war_support_factor = lty_s1_war_support_factor
+}
+
+lty_dm_s1_v4j = {
+	icon = GFX_idea_lty_member_v4j
+	enable = { is_ai = no }
+	air_volunteer_cap = lty_s1_air_volunteer_cap
+	annex_cost_factor = lty_s1_annex_cost_factor
+	cic_construction_boost_factor = lty_s1_cic_construction_boost_factor
+	consumer_goods_factor = lty_s1_consumer_goods_factor
+	experience_gain_air_factor = lty_s1_experience_gain_air_factor
+	experience_gain_army_factor = lty_s1_experience_gain_army_factor
+	faction_trade_opinion_factor = lty_s1_faction_trade_opinion_factor
+	guarantee_cost = lty_s1_guarantee_cost
+	improve_relations_maintain_cost_factor = lty_s1_improve_relations_maintain_cost_factor
+	join_faction_tension = lty_s1_join_faction_tension
+	lend_lease_tension = lty_s1_lend_lease_tension
+	license_production_speed = lty_s1_license_production_speed
+	license_purchase_cost = lty_s1_license_purchase_cost
+	local_resources_factor = lty_s1_local_resources_factor
+	opinion_gain_monthly_factor = lty_s1_opinion_gain_monthly_factor
+	opinion_gain_monthly_same_ideology_factor = lty_s1_opinion_gain_monthly_same_ideology_factor
+	production_factory_efficiency_gain_factor = lty_s1_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = lty_s1_production_factory_max_efficiency_factor
+	puppet_cost_factor = lty_s1_puppet_cost_factor
+	research_sharing_per_country_bonus_factor = lty_s1_research_sharing_per_country_bonus_factor
+	send_volunteer_divisions_required = lty_s1_send_volunteer_divisions_required
+	send_volunteer_size = lty_s1_send_volunteer_size
+	send_volunteers_tension = lty_s1_send_volunteers_tension
+	trade_laws_cost_factor = lty_s1_trade_laws_cost_factor
+	trade_opinion_factor = lty_s1_trade_opinion_factor
+}
+
+lty_dm_s1_shiguang = {
+	icon = GFX_idea_lty_member_shiguang
+	enable = { is_ai = no }
+	attrition = lty_s1_attrition
+	conscription_factor = lty_s1_conscription_factor
+	consumer_goods_factor = lty_s1_consumer_goods_factor
+	conversion_cost_civ_to_mil_factor = lty_s1_conversion_cost_civ_to_mil_factor
+	equipment_conversion_speed = lty_s1_equipment_conversion_speed
+	fuel_gain_factor_from_states = lty_s1_fuel_gain_factor_from_states
+	global_building_slots_factor = lty_s1_global_building_slots_factor
+	industrial_capacity_factory = lty_s1_industrial_capacity_factory
+	industry_repair_factor = lty_s1_industry_repair_factor
+	line_change_production_efficiency_factor = lty_s1_line_change_production_efficiency_factor
+	local_resources_factor = lty_s1_local_resources_factor
+	max_fuel_factor = lty_s1_max_fuel_factor
+	military_industrial_organization_funds_gain = lty_s1_military_industrial_organization_funds_gain
+	production_factory_efficiency_gain_factor = lty_s1_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = lty_s1_production_factory_max_efficiency_factor
+	production_factory_start_efficiency_factor = lty_s1_production_factory_start_efficiency_factor
+	production_lack_of_resource_penalty_factor = lty_s1_production_lack_of_resource_penalty_factor
+	production_speed_arms_factory_factor = lty_s1_production_speed_arms_factory_factor
+	production_speed_buildings_factor = lty_s1_production_speed_buildings_factor
+	production_speed_industrial_complex_factor = lty_s1_production_speed_industrial_complex_factor
+	production_speed_infrastructure_factor = lty_s1_production_speed_infrastructure_factor
+	production_speed_rail_way_factor = lty_s1_production_speed_rail_way_factor
+	production_speed_supply_node_factor = lty_s1_production_speed_supply_node_factor
+	production_speed_synthetic_refinery_factor = lty_s1_production_speed_synthetic_refinery_factor
+	stability_factor = lty_s1_stability_factor
+	surrender_limit = lty_s1_surrender_limit
+}
+
+lty_dm_s1_eshifu = {
+	icon = GFX_idea_lty_member_eshifu
+	enable = { is_ai = no }
+	army_fuel_consumption_factor = lty_s1_army_fuel_consumption_factor
+	army_morale_factor = lty_s1_army_morale_factor
+	army_org_factor = lty_s1_army_org_factor
+	attrition = lty_s1_attrition
+	conscription = lty_s1_conscription
+	conscription_factor = lty_s1_conscription_factor
+	consumer_goods_factor = lty_s1_consumer_goods_factor
+	heat_attrition_factor = lty_s1_heat_attrition_factor
+	industrial_capacity_factory = lty_s1_industrial_capacity_factory
+	industry_repair_factor = lty_s1_industry_repair_factor
+	land_reinforce_rate = lty_s1_land_reinforce_rate
+	no_supply_grace = lty_s1_no_supply_grace
+	org_loss_when_moving = lty_s1_org_loss_when_moving
+	out_of_supply_factor = lty_s1_out_of_supply_factor
+	production_speed_arms_factory_factor = lty_s1_production_speed_arms_factory_factor
+	production_speed_rail_way_factor = lty_s1_production_speed_rail_way_factor
+	production_speed_supply_node_factor = lty_s1_production_speed_supply_node_factor
+	stability_factor = lty_s1_stability_factor
+	supply_consumption_factor = lty_s1_supply_consumption_factor
+	supply_factor = lty_s1_supply_factor
+	supply_node_range = lty_s1_supply_node_range
+	surrender_limit = lty_s1_surrender_limit
+	truck_attrition_factor = lty_s1_truck_attrition_factor
+	winter_attrition_factor = lty_s1_winter_attrition_factor
+}
+
+lty_dm_s1_sanyueyu = {
+	icon = GFX_idea_lty_member_sanyueyu
+	enable = { is_ai = no }
+	army_core_attack_factor = lty_s1_army_core_attack_factor
+	army_core_defence_factor = lty_s1_army_core_defence_factor
+	casualty_trickleback = lty_s1_casualty_trickleback
+	conscription_factor = lty_s1_conscription_factor
+	consumer_goods_factor = lty_s1_consumer_goods_factor
+	experience_loss_factor = lty_s1_experience_loss_factor
+	industry_free_repair_factor = lty_s1_industry_free_repair_factor
+	industry_repair_factor = lty_s1_industry_repair_factor
+	max_dig_in_factor = lty_s1_max_dig_in_factor
+	production_speed_anti_air_building_factor = lty_s1_production_speed_anti_air_building_factor
+	production_speed_bunker_factor = lty_s1_production_speed_bunker_factor
+	stability_factor = lty_s1_stability_factor
+	surrender_limit = lty_s1_surrender_limit
+	war_support_factor = lty_s1_war_support_factor
+	weekly_casualties_war_support = lty_s1_weekly_casualties_war_support
+}
+
+lty_dm_s1_ai = {
+	icon = GFX_idea_lty_member_ai
+	enable = { is_ai = no }
+	decryption_factor = lty_s1_decryption_factor
+	military_industrial_organization_research_bonus = lty_s1_military_industrial_organization_research_bonus
+	nuclear_production_factor = lty_s1_nuclear_production_factor
+	production_factory_max_efficiency_factor = lty_s1_production_factory_max_efficiency_factor
+	production_speed_facility_factor = lty_s1_production_speed_facility_factor
+	production_speed_radar_station_factor = lty_s1_production_speed_radar_station_factor
+	research_speed_factor = lty_s1_research_speed_factor
+	scientist_xp_gain_factor = lty_s1_scientist_xp_gain_factor
+	special_project_speed_factor = lty_s1_special_project_speed_factor
+}
+
+lty_dm_s1_yehangxing = {
+	icon = GFX_idea_lty_member_yehangxing
+	enable = { is_ai = no }
+	air_ace_generation_chance_factor = lty_s1_air_ace_generation_chance_factor
+	air_equipment_upgrade_xp_cost = lty_s1_air_equipment_upgrade_xp_cost
+	air_manpower_requirement_factor = lty_s1_air_manpower_requirement_factor
+	air_mission_efficiency = lty_s1_air_mission_efficiency
+	air_night_penalty = lty_s1_air_night_penalty
+	air_range_factor = lty_s1_air_range_factor
+	air_strategic_bomber_bombing_factor = lty_s1_air_strategic_bomber_bombing_factor
+	air_superiority_efficiency = lty_s1_air_superiority_efficiency
+	airforce_intel_factor = lty_s1_airforce_intel_factor
+	civilian_intel_factor = lty_s1_civilian_intel_factor
+	compliance_growth_on_our_occupied_states = lty_s1_compliance_growth_on_our_occupied_states
+	decryption_power_factor = lty_s1_decryption_power_factor
+	experience_gain_air_factor = lty_s1_experience_gain_air_factor
+	intel_network_gain_factor = lty_s1_intel_network_gain_factor
+	nuclear_production_factor = lty_s1_nuclear_production_factor
+	operation_cost = lty_s1_operation_cost
+	operation_outcome = lty_s1_operation_outcome
+	production_speed_air_base_factor = lty_s1_production_speed_air_base_factor
+	production_speed_facility_factor = lty_s1_production_speed_facility_factor
+	production_speed_radar_station_factor = lty_s1_production_speed_radar_station_factor
+	production_speed_rocket_site_factor = lty_s1_production_speed_rocket_site_factor
+	propaganda_mission_factor = lty_s1_propaganda_mission_factor
+	recon_factor = lty_s1_recon_factor
+	research_speed_factor = lty_s1_research_speed_factor
+	scientist_xp_gain_factor = lty_s1_scientist_xp_gain_factor
+	special_project_speed_factor = lty_s1_special_project_speed_factor
+	specialization_air_speed_factor = lty_s1_specialization_air_speed_factor
+}
+
+lty_dm_s1_rock = {
+	icon = GFX_idea_lty_member_rock
+	enable = { is_ai = no }
+	army_core_defence_factor = lty_s1_army_core_defence_factor
+	boost_ideology_mission_factor = lty_s1_boost_ideology_mission_factor
+	compliance_growth_on_our_occupied_states = lty_s1_compliance_growth_on_our_occupied_states
+	consumer_goods_factor = lty_s1_consumer_goods_factor
+	defensive_war_stability_factor = lty_s1_defensive_war_stability_factor
+	intel_from_operatives_factor = lty_s1_intel_from_operatives_factor
+	intel_network_gain_factor = lty_s1_intel_network_gain_factor
+	justify_war_goal_time = lty_s1_justify_war_goal_time
+	operation_cost = lty_s1_operation_cost
+	operation_outcome = lty_s1_operation_outcome
+	political_power_factor = lty_s1_political_power_factor
+	propaganda_mission_factor = lty_s1_propaganda_mission_factor
+	recon_factor = lty_s1_recon_factor
+	research_speed_factor = lty_s1_research_speed_factor
+	resistance_growth_on_our_occupied_states = lty_s1_resistance_growth_on_our_occupied_states
+	stability_factor = lty_s1_stability_factor
+	subversive_activites_upkeep = lty_s1_subversive_activites_upkeep
+	war_support_factor = lty_s1_war_support_factor
+}
+
+lty_dm_s1_quanyu = {
+	icon = GFX_idea_lty_member_quanyu
+	enable = { is_ai = no }
+	air_cas_present_factor = lty_s1_air_cas_present_factor
+	air_chief_cost_factor = lty_s1_air_chief_cost_factor
+	air_doctrine_cost_factor = lty_s1_air_doctrine_cost_factor
+	air_weather_penalty = lty_s1_air_weather_penalty
+	army_armor_attack_factor = lty_s1_army_armor_attack_factor
+	army_armor_defence_factor = lty_s1_army_armor_defence_factor
+	army_chief_cost_factor = lty_s1_army_chief_cost_factor
+	army_fuel_consumption_factor = lty_s1_army_fuel_consumption_factor
+	army_org_factor = lty_s1_army_org_factor
+	army_speed_factor = lty_s1_army_speed_factor
+	command_abilities_cost_factor = lty_s1_command_abilities_cost_factor
+	command_power_gain_mult = lty_s1_command_power_gain_mult
+	coordination_bonus = lty_s1_coordination_bonus
+	experience_gain_air = lty_s1_experience_gain_air
+	experience_gain_army = lty_s1_experience_gain_army
+	experience_gain_army_factor = lty_s1_experience_gain_army_factor
+	experience_gain_factor = lty_s1_experience_gain_factor
+	experience_gain_navy = lty_s1_experience_gain_navy
+	generate_wargoal_tension = lty_s1_generate_wargoal_tension
+	high_command_cost_factor = lty_s1_high_command_cost_factor
+	initiative_factor = lty_s1_initiative_factor
+	justify_war_goal_time = lty_s1_justify_war_goal_time
+	land_doctrine_cost_factor = lty_s1_land_doctrine_cost_factor
+	land_equipment_upgrade_xp_cost = lty_s1_land_equipment_upgrade_xp_cost
+	max_planning = lty_s1_max_planning
+	military_leader_cost_factor = lty_s1_military_leader_cost_factor
+	naval_doctrine_cost_factor = lty_s1_naval_doctrine_cost_factor
+	navy_chief_cost_factor = lty_s1_navy_chief_cost_factor
+	navy_weather_penalty = lty_s1_navy_weather_penalty
+	org_loss_when_moving = lty_s1_org_loss_when_moving
+	planning_speed = lty_s1_planning_speed
+	training_time_factor = lty_s1_training_time_factor
+}
+
+lty_dm_s1_potianguang = {
+	icon = GFX_idea_lty_member_potianguang
+	enable = { is_ai = no }
+	acclimatization_cold_climate_gain_factor = lty_s1_acclimatization_cold_climate_gain_factor
+	acclimatization_hot_climate_gain_factor = lty_s1_acclimatization_hot_climate_gain_factor
+	air_cas_present_factor = lty_s1_air_cas_present_factor
+	air_weather_penalty = lty_s1_air_weather_penalty
+	army_artillery_attack_factor = lty_s1_army_artillery_attack_factor
+	army_attack_factor = lty_s1_army_attack_factor
+	army_core_attack_factor = lty_s1_army_core_attack_factor
+	army_core_defence_factor = lty_s1_army_core_defence_factor
+	army_org_factor = lty_s1_army_org_factor
+	army_speed_factor = lty_s1_army_speed_factor
+	breakthrough_factor = lty_s1_breakthrough_factor
+	command_power_gain_mult = lty_s1_command_power_gain_mult
+	coordination_bonus = lty_s1_coordination_bonus
+	equipment_capture_factor = lty_s1_equipment_capture_factor
+	experience_gain_factor = lty_s1_experience_gain_factor
+	fortification_damage = lty_s1_fortification_damage
+	initiative_factor = lty_s1_initiative_factor
+	land_reinforce_rate = lty_s1_land_reinforce_rate
+	max_planning = lty_s1_max_planning
+	navy_weather_penalty = lty_s1_navy_weather_penalty
+	planning_speed = lty_s1_planning_speed
+	special_forces_attack_factor = lty_s1_special_forces_attack_factor
+	special_forces_cap = lty_s1_special_forces_cap
+	special_forces_defence_factor = lty_s1_special_forces_defence_factor
+	training_time_factor = lty_s1_training_time_factor
+}
+
+lty_dm_s1_sailor = {
+	icon = GFX_idea_lty_member_sailor
+	enable = { is_ai = no }
+	air_cas_present_factor = lty_s1_air_cas_present_factor
+	air_weather_penalty = lty_s1_air_weather_penalty
+	amphibious_invasion = lty_s1_amphibious_invasion
+	army_org_factor = lty_s1_army_org_factor
+	army_speed_factor = lty_s1_army_speed_factor
+	command_power_gain_mult = lty_s1_command_power_gain_mult
+	conscription_factor = lty_s1_conscription_factor
+	convoy_escort_efficiency = lty_s1_convoy_escort_efficiency
+	convoy_raiding_efficiency_factor = lty_s1_convoy_raiding_efficiency_factor
+	coordination_bonus = lty_s1_coordination_bonus
+	critical_receive_chance = lty_s1_critical_receive_chance
+	experience_gain_factor = lty_s1_experience_gain_factor
+	industrial_capacity_dockyard = lty_s1_industrial_capacity_dockyard
+	initiative_factor = lty_s1_initiative_factor
+	invasion_preparation = lty_s1_invasion_preparation
+	max_planning = lty_s1_max_planning
+	naval_critical_effect_factor = lty_s1_naval_critical_effect_factor
+	navy_capital_ship_attack_factor = lty_s1_navy_capital_ship_attack_factor
+	navy_max_range_factor = lty_s1_navy_max_range_factor
+	navy_weather_penalty = lty_s1_navy_weather_penalty
+	planning_speed = lty_s1_planning_speed
+	positioning = lty_s1_positioning
+	production_speed_dockyard_factor = lty_s1_production_speed_dockyard_factor
+	refit_ic_cost = lty_s1_refit_ic_cost
+	refit_speed = lty_s1_refit_speed
+	research_speed_factor = lty_s1_research_speed_factor
+	stability_factor = lty_s1_stability_factor
+	training_time_factor = lty_s1_training_time_factor
+}
+
+lty_dm_s2_v4 = {
+	icon = GFX_idea_lty_member_v4
+	enable = { is_ai = no }
+	air_chief_cost_factor = lty_s2_air_chief_cost_factor
+	army_chief_cost_factor = lty_s2_army_chief_cost_factor
+	command_power_gain_mult = lty_s2_command_power_gain_mult
+	conscription_factor = lty_s2_conscription_factor
+	consumer_goods_factor = lty_s2_consumer_goods_factor
+	economy_cost_factor = lty_s2_economy_cost_factor
+	high_command_cost_factor = lty_s2_high_command_cost_factor
+	max_command_power = lty_s2_max_command_power
+	mobilization_laws_cost_factor = lty_s2_mobilization_laws_cost_factor
+	mobilization_speed = lty_s2_mobilization_speed
+	navy_chief_cost_factor = lty_s2_navy_chief_cost_factor
+	political_advisor_cost_factor = lty_s2_political_advisor_cost_factor
+	political_power_factor = lty_s2_political_power_factor
+	political_power_gain = lty_s2_political_power_gain
+	production_speed_buildings_factor = lty_s2_production_speed_buildings_factor
+	stability_factor = lty_s2_stability_factor
+	theorist_cost_factor = lty_s2_theorist_cost_factor
+	trade_laws_cost_factor = lty_s2_trade_laws_cost_factor
+	training_time_factor = lty_s2_training_time_factor
+	war_support_factor = lty_s2_war_support_factor
+}
+
+lty_dm_s2_yuming = {
+	icon = GFX_idea_lty_member_yuming
+	enable = { is_ai = no }
+	annex_cost_factor = lty_s2_annex_cost_factor
+	compliance_gain = lty_s2_compliance_gain
+	faction_trade_opinion_factor = lty_s2_faction_trade_opinion_factor
+	industrial_capacity_factory = lty_s2_industrial_capacity_factory
+	lend_lease_tension = lty_s2_lend_lease_tension
+	local_resources_factor = lty_s2_local_resources_factor
+	non_core_manpower = lty_s2_non_core_manpower
+	political_power_factor = lty_s2_political_power_factor
+	political_power_gain = lty_s2_political_power_gain
+	production_speed_buildings_factor = lty_s2_production_speed_buildings_factor
+	puppet_cost_factor = lty_s2_puppet_cost_factor
+	required_garrison_factor = lty_s2_required_garrison_factor
+	research_sharing_per_country_bonus_factor = lty_s2_research_sharing_per_country_bonus_factor
+	resistance_damage_to_garrison = lty_s2_resistance_damage_to_garrison
+	resistance_growth = lty_s2_resistance_growth
+	resistance_target = lty_s2_resistance_target
+	send_volunteer_size = lty_s2_send_volunteer_size
+	stability_factor = lty_s2_stability_factor
+	subjects_autonomy_gain = lty_s2_subjects_autonomy_gain
+	war_support_factor = lty_s2_war_support_factor
+}
+
+lty_dm_s2_v4j = {
+	icon = GFX_idea_lty_member_v4j
+	enable = { is_ai = no }
+	air_volunteer_cap = lty_s2_air_volunteer_cap
+	annex_cost_factor = lty_s2_annex_cost_factor
+	cic_construction_boost_factor = lty_s2_cic_construction_boost_factor
+	consumer_goods_factor = lty_s2_consumer_goods_factor
+	experience_gain_air_factor = lty_s2_experience_gain_air_factor
+	experience_gain_army_factor = lty_s2_experience_gain_army_factor
+	faction_trade_opinion_factor = lty_s2_faction_trade_opinion_factor
+	guarantee_cost = lty_s2_guarantee_cost
+	improve_relations_maintain_cost_factor = lty_s2_improve_relations_maintain_cost_factor
+	join_faction_tension = lty_s2_join_faction_tension
+	lend_lease_tension = lty_s2_lend_lease_tension
+	license_production_speed = lty_s2_license_production_speed
+	license_purchase_cost = lty_s2_license_purchase_cost
+	local_resources_factor = lty_s2_local_resources_factor
+	opinion_gain_monthly_factor = lty_s2_opinion_gain_monthly_factor
+	opinion_gain_monthly_same_ideology_factor = lty_s2_opinion_gain_monthly_same_ideology_factor
+	production_factory_efficiency_gain_factor = lty_s2_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = lty_s2_production_factory_max_efficiency_factor
+	puppet_cost_factor = lty_s2_puppet_cost_factor
+	research_sharing_per_country_bonus_factor = lty_s2_research_sharing_per_country_bonus_factor
+	send_volunteer_divisions_required = lty_s2_send_volunteer_divisions_required
+	send_volunteer_size = lty_s2_send_volunteer_size
+	send_volunteers_tension = lty_s2_send_volunteers_tension
+	trade_laws_cost_factor = lty_s2_trade_laws_cost_factor
+	trade_opinion_factor = lty_s2_trade_opinion_factor
+}
+
+lty_dm_s2_shiguang = {
+	icon = GFX_idea_lty_member_shiguang
+	enable = { is_ai = no }
+	attrition = lty_s2_attrition
+	conscription_factor = lty_s2_conscription_factor
+	consumer_goods_factor = lty_s2_consumer_goods_factor
+	conversion_cost_civ_to_mil_factor = lty_s2_conversion_cost_civ_to_mil_factor
+	equipment_conversion_speed = lty_s2_equipment_conversion_speed
+	fuel_gain_factor_from_states = lty_s2_fuel_gain_factor_from_states
+	global_building_slots_factor = lty_s2_global_building_slots_factor
+	industrial_capacity_factory = lty_s2_industrial_capacity_factory
+	industry_repair_factor = lty_s2_industry_repair_factor
+	line_change_production_efficiency_factor = lty_s2_line_change_production_efficiency_factor
+	local_resources_factor = lty_s2_local_resources_factor
+	max_fuel_factor = lty_s2_max_fuel_factor
+	military_industrial_organization_funds_gain = lty_s2_military_industrial_organization_funds_gain
+	production_factory_efficiency_gain_factor = lty_s2_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = lty_s2_production_factory_max_efficiency_factor
+	production_factory_start_efficiency_factor = lty_s2_production_factory_start_efficiency_factor
+	production_lack_of_resource_penalty_factor = lty_s2_production_lack_of_resource_penalty_factor
+	production_speed_arms_factory_factor = lty_s2_production_speed_arms_factory_factor
+	production_speed_buildings_factor = lty_s2_production_speed_buildings_factor
+	production_speed_industrial_complex_factor = lty_s2_production_speed_industrial_complex_factor
+	production_speed_infrastructure_factor = lty_s2_production_speed_infrastructure_factor
+	production_speed_rail_way_factor = lty_s2_production_speed_rail_way_factor
+	production_speed_supply_node_factor = lty_s2_production_speed_supply_node_factor
+	production_speed_synthetic_refinery_factor = lty_s2_production_speed_synthetic_refinery_factor
+	stability_factor = lty_s2_stability_factor
+	surrender_limit = lty_s2_surrender_limit
+}
+
+lty_dm_s2_eshifu = {
+	icon = GFX_idea_lty_member_eshifu
+	enable = { is_ai = no }
+	army_fuel_consumption_factor = lty_s2_army_fuel_consumption_factor
+	army_morale_factor = lty_s2_army_morale_factor
+	army_org_factor = lty_s2_army_org_factor
+	attrition = lty_s2_attrition
+	conscription = lty_s2_conscription
+	conscription_factor = lty_s2_conscription_factor
+	consumer_goods_factor = lty_s2_consumer_goods_factor
+	heat_attrition_factor = lty_s2_heat_attrition_factor
+	industrial_capacity_factory = lty_s2_industrial_capacity_factory
+	industry_repair_factor = lty_s2_industry_repair_factor
+	land_reinforce_rate = lty_s2_land_reinforce_rate
+	no_supply_grace = lty_s2_no_supply_grace
+	org_loss_when_moving = lty_s2_org_loss_when_moving
+	out_of_supply_factor = lty_s2_out_of_supply_factor
+	production_speed_arms_factory_factor = lty_s2_production_speed_arms_factory_factor
+	production_speed_rail_way_factor = lty_s2_production_speed_rail_way_factor
+	production_speed_supply_node_factor = lty_s2_production_speed_supply_node_factor
+	stability_factor = lty_s2_stability_factor
+	supply_consumption_factor = lty_s2_supply_consumption_factor
+	supply_factor = lty_s2_supply_factor
+	supply_node_range = lty_s2_supply_node_range
+	surrender_limit = lty_s2_surrender_limit
+	truck_attrition_factor = lty_s2_truck_attrition_factor
+	winter_attrition_factor = lty_s2_winter_attrition_factor
+}
+
+lty_dm_s2_sanyueyu = {
+	icon = GFX_idea_lty_member_sanyueyu
+	enable = { is_ai = no }
+	army_core_attack_factor = lty_s2_army_core_attack_factor
+	army_core_defence_factor = lty_s2_army_core_defence_factor
+	casualty_trickleback = lty_s2_casualty_trickleback
+	conscription_factor = lty_s2_conscription_factor
+	consumer_goods_factor = lty_s2_consumer_goods_factor
+	experience_loss_factor = lty_s2_experience_loss_factor
+	industry_free_repair_factor = lty_s2_industry_free_repair_factor
+	industry_repair_factor = lty_s2_industry_repair_factor
+	max_dig_in_factor = lty_s2_max_dig_in_factor
+	production_speed_anti_air_building_factor = lty_s2_production_speed_anti_air_building_factor
+	production_speed_bunker_factor = lty_s2_production_speed_bunker_factor
+	stability_factor = lty_s2_stability_factor
+	surrender_limit = lty_s2_surrender_limit
+	war_support_factor = lty_s2_war_support_factor
+	weekly_casualties_war_support = lty_s2_weekly_casualties_war_support
+}
+
+lty_dm_s2_ai = {
+	icon = GFX_idea_lty_member_ai
+	enable = { is_ai = no }
+	decryption_factor = lty_s2_decryption_factor
+	military_industrial_organization_research_bonus = lty_s2_military_industrial_organization_research_bonus
+	nuclear_production_factor = lty_s2_nuclear_production_factor
+	production_factory_max_efficiency_factor = lty_s2_production_factory_max_efficiency_factor
+	production_speed_facility_factor = lty_s2_production_speed_facility_factor
+	production_speed_radar_station_factor = lty_s2_production_speed_radar_station_factor
+	research_speed_factor = lty_s2_research_speed_factor
+	scientist_xp_gain_factor = lty_s2_scientist_xp_gain_factor
+	special_project_speed_factor = lty_s2_special_project_speed_factor
+}
+
+lty_dm_s2_yehangxing = {
+	icon = GFX_idea_lty_member_yehangxing
+	enable = { is_ai = no }
+	air_ace_generation_chance_factor = lty_s2_air_ace_generation_chance_factor
+	air_equipment_upgrade_xp_cost = lty_s2_air_equipment_upgrade_xp_cost
+	air_manpower_requirement_factor = lty_s2_air_manpower_requirement_factor
+	air_mission_efficiency = lty_s2_air_mission_efficiency
+	air_night_penalty = lty_s2_air_night_penalty
+	air_range_factor = lty_s2_air_range_factor
+	air_strategic_bomber_bombing_factor = lty_s2_air_strategic_bomber_bombing_factor
+	air_superiority_efficiency = lty_s2_air_superiority_efficiency
+	airforce_intel_factor = lty_s2_airforce_intel_factor
+	civilian_intel_factor = lty_s2_civilian_intel_factor
+	compliance_growth_on_our_occupied_states = lty_s2_compliance_growth_on_our_occupied_states
+	decryption_power_factor = lty_s2_decryption_power_factor
+	experience_gain_air_factor = lty_s2_experience_gain_air_factor
+	intel_network_gain_factor = lty_s2_intel_network_gain_factor
+	nuclear_production_factor = lty_s2_nuclear_production_factor
+	operation_cost = lty_s2_operation_cost
+	operation_outcome = lty_s2_operation_outcome
+	production_speed_air_base_factor = lty_s2_production_speed_air_base_factor
+	production_speed_facility_factor = lty_s2_production_speed_facility_factor
+	production_speed_radar_station_factor = lty_s2_production_speed_radar_station_factor
+	production_speed_rocket_site_factor = lty_s2_production_speed_rocket_site_factor
+	propaganda_mission_factor = lty_s2_propaganda_mission_factor
+	recon_factor = lty_s2_recon_factor
+	research_speed_factor = lty_s2_research_speed_factor
+	scientist_xp_gain_factor = lty_s2_scientist_xp_gain_factor
+	special_project_speed_factor = lty_s2_special_project_speed_factor
+	specialization_air_speed_factor = lty_s2_specialization_air_speed_factor
+}
+
+lty_dm_s2_rock = {
+	icon = GFX_idea_lty_member_rock
+	enable = { is_ai = no }
+	army_core_defence_factor = lty_s2_army_core_defence_factor
+	boost_ideology_mission_factor = lty_s2_boost_ideology_mission_factor
+	compliance_growth_on_our_occupied_states = lty_s2_compliance_growth_on_our_occupied_states
+	consumer_goods_factor = lty_s2_consumer_goods_factor
+	defensive_war_stability_factor = lty_s2_defensive_war_stability_factor
+	intel_from_operatives_factor = lty_s2_intel_from_operatives_factor
+	intel_network_gain_factor = lty_s2_intel_network_gain_factor
+	justify_war_goal_time = lty_s2_justify_war_goal_time
+	operation_cost = lty_s2_operation_cost
+	operation_outcome = lty_s2_operation_outcome
+	political_power_factor = lty_s2_political_power_factor
+	propaganda_mission_factor = lty_s2_propaganda_mission_factor
+	recon_factor = lty_s2_recon_factor
+	research_speed_factor = lty_s2_research_speed_factor
+	resistance_growth_on_our_occupied_states = lty_s2_resistance_growth_on_our_occupied_states
+	stability_factor = lty_s2_stability_factor
+	subversive_activites_upkeep = lty_s2_subversive_activites_upkeep
+	war_support_factor = lty_s2_war_support_factor
+}
+
+lty_dm_s2_quanyu = {
+	icon = GFX_idea_lty_member_quanyu
+	enable = { is_ai = no }
+	air_cas_present_factor = lty_s2_air_cas_present_factor
+	air_chief_cost_factor = lty_s2_air_chief_cost_factor
+	air_doctrine_cost_factor = lty_s2_air_doctrine_cost_factor
+	air_weather_penalty = lty_s2_air_weather_penalty
+	army_armor_attack_factor = lty_s2_army_armor_attack_factor
+	army_armor_defence_factor = lty_s2_army_armor_defence_factor
+	army_chief_cost_factor = lty_s2_army_chief_cost_factor
+	army_fuel_consumption_factor = lty_s2_army_fuel_consumption_factor
+	army_org_factor = lty_s2_army_org_factor
+	army_speed_factor = lty_s2_army_speed_factor
+	command_abilities_cost_factor = lty_s2_command_abilities_cost_factor
+	command_power_gain_mult = lty_s2_command_power_gain_mult
+	coordination_bonus = lty_s2_coordination_bonus
+	experience_gain_air = lty_s2_experience_gain_air
+	experience_gain_army = lty_s2_experience_gain_army
+	experience_gain_army_factor = lty_s2_experience_gain_army_factor
+	experience_gain_factor = lty_s2_experience_gain_factor
+	experience_gain_navy = lty_s2_experience_gain_navy
+	generate_wargoal_tension = lty_s2_generate_wargoal_tension
+	high_command_cost_factor = lty_s2_high_command_cost_factor
+	initiative_factor = lty_s2_initiative_factor
+	justify_war_goal_time = lty_s2_justify_war_goal_time
+	land_doctrine_cost_factor = lty_s2_land_doctrine_cost_factor
+	land_equipment_upgrade_xp_cost = lty_s2_land_equipment_upgrade_xp_cost
+	max_planning = lty_s2_max_planning
+	military_leader_cost_factor = lty_s2_military_leader_cost_factor
+	naval_doctrine_cost_factor = lty_s2_naval_doctrine_cost_factor
+	navy_chief_cost_factor = lty_s2_navy_chief_cost_factor
+	navy_weather_penalty = lty_s2_navy_weather_penalty
+	org_loss_when_moving = lty_s2_org_loss_when_moving
+	planning_speed = lty_s2_planning_speed
+	training_time_factor = lty_s2_training_time_factor
+}
+
+lty_dm_s2_potianguang = {
+	icon = GFX_idea_lty_member_potianguang
+	enable = { is_ai = no }
+	acclimatization_cold_climate_gain_factor = lty_s2_acclimatization_cold_climate_gain_factor
+	acclimatization_hot_climate_gain_factor = lty_s2_acclimatization_hot_climate_gain_factor
+	air_cas_present_factor = lty_s2_air_cas_present_factor
+	air_weather_penalty = lty_s2_air_weather_penalty
+	army_artillery_attack_factor = lty_s2_army_artillery_attack_factor
+	army_attack_factor = lty_s2_army_attack_factor
+	army_core_attack_factor = lty_s2_army_core_attack_factor
+	army_core_defence_factor = lty_s2_army_core_defence_factor
+	army_org_factor = lty_s2_army_org_factor
+	army_speed_factor = lty_s2_army_speed_factor
+	breakthrough_factor = lty_s2_breakthrough_factor
+	command_power_gain_mult = lty_s2_command_power_gain_mult
+	coordination_bonus = lty_s2_coordination_bonus
+	equipment_capture_factor = lty_s2_equipment_capture_factor
+	experience_gain_factor = lty_s2_experience_gain_factor
+	fortification_damage = lty_s2_fortification_damage
+	initiative_factor = lty_s2_initiative_factor
+	land_reinforce_rate = lty_s2_land_reinforce_rate
+	max_planning = lty_s2_max_planning
+	navy_weather_penalty = lty_s2_navy_weather_penalty
+	planning_speed = lty_s2_planning_speed
+	special_forces_attack_factor = lty_s2_special_forces_attack_factor
+	special_forces_cap = lty_s2_special_forces_cap
+	special_forces_defence_factor = lty_s2_special_forces_defence_factor
+	training_time_factor = lty_s2_training_time_factor
+}
+
+lty_dm_s2_sailor = {
+	icon = GFX_idea_lty_member_sailor
+	enable = { is_ai = no }
+	air_cas_present_factor = lty_s2_air_cas_present_factor
+	air_weather_penalty = lty_s2_air_weather_penalty
+	amphibious_invasion = lty_s2_amphibious_invasion
+	army_org_factor = lty_s2_army_org_factor
+	army_speed_factor = lty_s2_army_speed_factor
+	command_power_gain_mult = lty_s2_command_power_gain_mult
+	conscription_factor = lty_s2_conscription_factor
+	convoy_escort_efficiency = lty_s2_convoy_escort_efficiency
+	convoy_raiding_efficiency_factor = lty_s2_convoy_raiding_efficiency_factor
+	coordination_bonus = lty_s2_coordination_bonus
+	critical_receive_chance = lty_s2_critical_receive_chance
+	experience_gain_factor = lty_s2_experience_gain_factor
+	industrial_capacity_dockyard = lty_s2_industrial_capacity_dockyard
+	initiative_factor = lty_s2_initiative_factor
+	invasion_preparation = lty_s2_invasion_preparation
+	max_planning = lty_s2_max_planning
+	naval_critical_effect_factor = lty_s2_naval_critical_effect_factor
+	navy_capital_ship_attack_factor = lty_s2_navy_capital_ship_attack_factor
+	navy_max_range_factor = lty_s2_navy_max_range_factor
+	navy_weather_penalty = lty_s2_navy_weather_penalty
+	planning_speed = lty_s2_planning_speed
+	positioning = lty_s2_positioning
+	production_speed_dockyard_factor = lty_s2_production_speed_dockyard_factor
+	refit_ic_cost = lty_s2_refit_ic_cost
+	refit_speed = lty_s2_refit_speed
+	research_speed_factor = lty_s2_research_speed_factor
+	stability_factor = lty_s2_stability_factor
+	training_time_factor = lty_s2_training_time_factor
+}
+
+lty_dm_s3_v4 = {
+	icon = GFX_idea_lty_member_v4
+	enable = { is_ai = no }
+	air_chief_cost_factor = lty_s3_air_chief_cost_factor
+	army_chief_cost_factor = lty_s3_army_chief_cost_factor
+	command_power_gain_mult = lty_s3_command_power_gain_mult
+	conscription_factor = lty_s3_conscription_factor
+	consumer_goods_factor = lty_s3_consumer_goods_factor
+	economy_cost_factor = lty_s3_economy_cost_factor
+	high_command_cost_factor = lty_s3_high_command_cost_factor
+	max_command_power = lty_s3_max_command_power
+	mobilization_laws_cost_factor = lty_s3_mobilization_laws_cost_factor
+	mobilization_speed = lty_s3_mobilization_speed
+	navy_chief_cost_factor = lty_s3_navy_chief_cost_factor
+	political_advisor_cost_factor = lty_s3_political_advisor_cost_factor
+	political_power_factor = lty_s3_political_power_factor
+	political_power_gain = lty_s3_political_power_gain
+	production_speed_buildings_factor = lty_s3_production_speed_buildings_factor
+	stability_factor = lty_s3_stability_factor
+	theorist_cost_factor = lty_s3_theorist_cost_factor
+	trade_laws_cost_factor = lty_s3_trade_laws_cost_factor
+	training_time_factor = lty_s3_training_time_factor
+	war_support_factor = lty_s3_war_support_factor
+}
+
+lty_dm_s3_yuming = {
+	icon = GFX_idea_lty_member_yuming
+	enable = { is_ai = no }
+	annex_cost_factor = lty_s3_annex_cost_factor
+	compliance_gain = lty_s3_compliance_gain
+	faction_trade_opinion_factor = lty_s3_faction_trade_opinion_factor
+	industrial_capacity_factory = lty_s3_industrial_capacity_factory
+	lend_lease_tension = lty_s3_lend_lease_tension
+	local_resources_factor = lty_s3_local_resources_factor
+	non_core_manpower = lty_s3_non_core_manpower
+	political_power_factor = lty_s3_political_power_factor
+	political_power_gain = lty_s3_political_power_gain
+	production_speed_buildings_factor = lty_s3_production_speed_buildings_factor
+	puppet_cost_factor = lty_s3_puppet_cost_factor
+	required_garrison_factor = lty_s3_required_garrison_factor
+	research_sharing_per_country_bonus_factor = lty_s3_research_sharing_per_country_bonus_factor
+	resistance_damage_to_garrison = lty_s3_resistance_damage_to_garrison
+	resistance_growth = lty_s3_resistance_growth
+	resistance_target = lty_s3_resistance_target
+	send_volunteer_size = lty_s3_send_volunteer_size
+	stability_factor = lty_s3_stability_factor
+	subjects_autonomy_gain = lty_s3_subjects_autonomy_gain
+	war_support_factor = lty_s3_war_support_factor
+}
+
+lty_dm_s3_v4j = {
+	icon = GFX_idea_lty_member_v4j
+	enable = { is_ai = no }
+	air_volunteer_cap = lty_s3_air_volunteer_cap
+	annex_cost_factor = lty_s3_annex_cost_factor
+	cic_construction_boost_factor = lty_s3_cic_construction_boost_factor
+	consumer_goods_factor = lty_s3_consumer_goods_factor
+	experience_gain_air_factor = lty_s3_experience_gain_air_factor
+	experience_gain_army_factor = lty_s3_experience_gain_army_factor
+	faction_trade_opinion_factor = lty_s3_faction_trade_opinion_factor
+	guarantee_cost = lty_s3_guarantee_cost
+	improve_relations_maintain_cost_factor = lty_s3_improve_relations_maintain_cost_factor
+	join_faction_tension = lty_s3_join_faction_tension
+	lend_lease_tension = lty_s3_lend_lease_tension
+	license_production_speed = lty_s3_license_production_speed
+	license_purchase_cost = lty_s3_license_purchase_cost
+	local_resources_factor = lty_s3_local_resources_factor
+	opinion_gain_monthly_factor = lty_s3_opinion_gain_monthly_factor
+	opinion_gain_monthly_same_ideology_factor = lty_s3_opinion_gain_monthly_same_ideology_factor
+	production_factory_efficiency_gain_factor = lty_s3_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = lty_s3_production_factory_max_efficiency_factor
+	puppet_cost_factor = lty_s3_puppet_cost_factor
+	research_sharing_per_country_bonus_factor = lty_s3_research_sharing_per_country_bonus_factor
+	send_volunteer_divisions_required = lty_s3_send_volunteer_divisions_required
+	send_volunteer_size = lty_s3_send_volunteer_size
+	send_volunteers_tension = lty_s3_send_volunteers_tension
+	trade_laws_cost_factor = lty_s3_trade_laws_cost_factor
+	trade_opinion_factor = lty_s3_trade_opinion_factor
+}
+
+lty_dm_s3_shiguang = {
+	icon = GFX_idea_lty_member_shiguang
+	enable = { is_ai = no }
+	attrition = lty_s3_attrition
+	conscription_factor = lty_s3_conscription_factor
+	consumer_goods_factor = lty_s3_consumer_goods_factor
+	conversion_cost_civ_to_mil_factor = lty_s3_conversion_cost_civ_to_mil_factor
+	equipment_conversion_speed = lty_s3_equipment_conversion_speed
+	fuel_gain_factor_from_states = lty_s3_fuel_gain_factor_from_states
+	global_building_slots_factor = lty_s3_global_building_slots_factor
+	industrial_capacity_factory = lty_s3_industrial_capacity_factory
+	industry_repair_factor = lty_s3_industry_repair_factor
+	line_change_production_efficiency_factor = lty_s3_line_change_production_efficiency_factor
+	local_resources_factor = lty_s3_local_resources_factor
+	max_fuel_factor = lty_s3_max_fuel_factor
+	military_industrial_organization_funds_gain = lty_s3_military_industrial_organization_funds_gain
+	production_factory_efficiency_gain_factor = lty_s3_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = lty_s3_production_factory_max_efficiency_factor
+	production_factory_start_efficiency_factor = lty_s3_production_factory_start_efficiency_factor
+	production_lack_of_resource_penalty_factor = lty_s3_production_lack_of_resource_penalty_factor
+	production_speed_arms_factory_factor = lty_s3_production_speed_arms_factory_factor
+	production_speed_buildings_factor = lty_s3_production_speed_buildings_factor
+	production_speed_industrial_complex_factor = lty_s3_production_speed_industrial_complex_factor
+	production_speed_infrastructure_factor = lty_s3_production_speed_infrastructure_factor
+	production_speed_rail_way_factor = lty_s3_production_speed_rail_way_factor
+	production_speed_supply_node_factor = lty_s3_production_speed_supply_node_factor
+	production_speed_synthetic_refinery_factor = lty_s3_production_speed_synthetic_refinery_factor
+	stability_factor = lty_s3_stability_factor
+	surrender_limit = lty_s3_surrender_limit
+}
+
+lty_dm_s3_eshifu = {
+	icon = GFX_idea_lty_member_eshifu
+	enable = { is_ai = no }
+	army_fuel_consumption_factor = lty_s3_army_fuel_consumption_factor
+	army_morale_factor = lty_s3_army_morale_factor
+	army_org_factor = lty_s3_army_org_factor
+	attrition = lty_s3_attrition
+	conscription = lty_s3_conscription
+	conscription_factor = lty_s3_conscription_factor
+	consumer_goods_factor = lty_s3_consumer_goods_factor
+	heat_attrition_factor = lty_s3_heat_attrition_factor
+	industrial_capacity_factory = lty_s3_industrial_capacity_factory
+	industry_repair_factor = lty_s3_industry_repair_factor
+	land_reinforce_rate = lty_s3_land_reinforce_rate
+	no_supply_grace = lty_s3_no_supply_grace
+	org_loss_when_moving = lty_s3_org_loss_when_moving
+	out_of_supply_factor = lty_s3_out_of_supply_factor
+	production_speed_arms_factory_factor = lty_s3_production_speed_arms_factory_factor
+	production_speed_rail_way_factor = lty_s3_production_speed_rail_way_factor
+	production_speed_supply_node_factor = lty_s3_production_speed_supply_node_factor
+	stability_factor = lty_s3_stability_factor
+	supply_consumption_factor = lty_s3_supply_consumption_factor
+	supply_factor = lty_s3_supply_factor
+	supply_node_range = lty_s3_supply_node_range
+	surrender_limit = lty_s3_surrender_limit
+	truck_attrition_factor = lty_s3_truck_attrition_factor
+	winter_attrition_factor = lty_s3_winter_attrition_factor
+}
+
+lty_dm_s3_sanyueyu = {
+	icon = GFX_idea_lty_member_sanyueyu
+	enable = { is_ai = no }
+	army_core_attack_factor = lty_s3_army_core_attack_factor
+	army_core_defence_factor = lty_s3_army_core_defence_factor
+	casualty_trickleback = lty_s3_casualty_trickleback
+	conscription_factor = lty_s3_conscription_factor
+	consumer_goods_factor = lty_s3_consumer_goods_factor
+	experience_loss_factor = lty_s3_experience_loss_factor
+	industry_free_repair_factor = lty_s3_industry_free_repair_factor
+	industry_repair_factor = lty_s3_industry_repair_factor
+	max_dig_in_factor = lty_s3_max_dig_in_factor
+	production_speed_anti_air_building_factor = lty_s3_production_speed_anti_air_building_factor
+	production_speed_bunker_factor = lty_s3_production_speed_bunker_factor
+	stability_factor = lty_s3_stability_factor
+	surrender_limit = lty_s3_surrender_limit
+	war_support_factor = lty_s3_war_support_factor
+	weekly_casualties_war_support = lty_s3_weekly_casualties_war_support
+}
+
+lty_dm_s3_ai = {
+	icon = GFX_idea_lty_member_ai
+	enable = { is_ai = no }
+	decryption_factor = lty_s3_decryption_factor
+	military_industrial_organization_research_bonus = lty_s3_military_industrial_organization_research_bonus
+	nuclear_production_factor = lty_s3_nuclear_production_factor
+	production_factory_max_efficiency_factor = lty_s3_production_factory_max_efficiency_factor
+	production_speed_facility_factor = lty_s3_production_speed_facility_factor
+	production_speed_radar_station_factor = lty_s3_production_speed_radar_station_factor
+	research_speed_factor = lty_s3_research_speed_factor
+	scientist_xp_gain_factor = lty_s3_scientist_xp_gain_factor
+	special_project_speed_factor = lty_s3_special_project_speed_factor
+}
+
+lty_dm_s3_yehangxing = {
+	icon = GFX_idea_lty_member_yehangxing
+	enable = { is_ai = no }
+	air_ace_generation_chance_factor = lty_s3_air_ace_generation_chance_factor
+	air_equipment_upgrade_xp_cost = lty_s3_air_equipment_upgrade_xp_cost
+	air_manpower_requirement_factor = lty_s3_air_manpower_requirement_factor
+	air_mission_efficiency = lty_s3_air_mission_efficiency
+	air_night_penalty = lty_s3_air_night_penalty
+	air_range_factor = lty_s3_air_range_factor
+	air_strategic_bomber_bombing_factor = lty_s3_air_strategic_bomber_bombing_factor
+	air_superiority_efficiency = lty_s3_air_superiority_efficiency
+	airforce_intel_factor = lty_s3_airforce_intel_factor
+	civilian_intel_factor = lty_s3_civilian_intel_factor
+	compliance_growth_on_our_occupied_states = lty_s3_compliance_growth_on_our_occupied_states
+	decryption_power_factor = lty_s3_decryption_power_factor
+	experience_gain_air_factor = lty_s3_experience_gain_air_factor
+	intel_network_gain_factor = lty_s3_intel_network_gain_factor
+	nuclear_production_factor = lty_s3_nuclear_production_factor
+	operation_cost = lty_s3_operation_cost
+	operation_outcome = lty_s3_operation_outcome
+	production_speed_air_base_factor = lty_s3_production_speed_air_base_factor
+	production_speed_facility_factor = lty_s3_production_speed_facility_factor
+	production_speed_radar_station_factor = lty_s3_production_speed_radar_station_factor
+	production_speed_rocket_site_factor = lty_s3_production_speed_rocket_site_factor
+	propaganda_mission_factor = lty_s3_propaganda_mission_factor
+	recon_factor = lty_s3_recon_factor
+	research_speed_factor = lty_s3_research_speed_factor
+	scientist_xp_gain_factor = lty_s3_scientist_xp_gain_factor
+	special_project_speed_factor = lty_s3_special_project_speed_factor
+	specialization_air_speed_factor = lty_s3_specialization_air_speed_factor
+}
+
+lty_dm_s3_rock = {
+	icon = GFX_idea_lty_member_rock
+	enable = { is_ai = no }
+	army_core_defence_factor = lty_s3_army_core_defence_factor
+	boost_ideology_mission_factor = lty_s3_boost_ideology_mission_factor
+	compliance_growth_on_our_occupied_states = lty_s3_compliance_growth_on_our_occupied_states
+	consumer_goods_factor = lty_s3_consumer_goods_factor
+	defensive_war_stability_factor = lty_s3_defensive_war_stability_factor
+	intel_from_operatives_factor = lty_s3_intel_from_operatives_factor
+	intel_network_gain_factor = lty_s3_intel_network_gain_factor
+	justify_war_goal_time = lty_s3_justify_war_goal_time
+	operation_cost = lty_s3_operation_cost
+	operation_outcome = lty_s3_operation_outcome
+	political_power_factor = lty_s3_political_power_factor
+	propaganda_mission_factor = lty_s3_propaganda_mission_factor
+	recon_factor = lty_s3_recon_factor
+	research_speed_factor = lty_s3_research_speed_factor
+	resistance_growth_on_our_occupied_states = lty_s3_resistance_growth_on_our_occupied_states
+	stability_factor = lty_s3_stability_factor
+	subversive_activites_upkeep = lty_s3_subversive_activites_upkeep
+	war_support_factor = lty_s3_war_support_factor
+}
+
+lty_dm_s3_quanyu = {
+	icon = GFX_idea_lty_member_quanyu
+	enable = { is_ai = no }
+	air_cas_present_factor = lty_s3_air_cas_present_factor
+	air_chief_cost_factor = lty_s3_air_chief_cost_factor
+	air_doctrine_cost_factor = lty_s3_air_doctrine_cost_factor
+	air_weather_penalty = lty_s3_air_weather_penalty
+	army_armor_attack_factor = lty_s3_army_armor_attack_factor
+	army_armor_defence_factor = lty_s3_army_armor_defence_factor
+	army_chief_cost_factor = lty_s3_army_chief_cost_factor
+	army_fuel_consumption_factor = lty_s3_army_fuel_consumption_factor
+	army_org_factor = lty_s3_army_org_factor
+	army_speed_factor = lty_s3_army_speed_factor
+	command_abilities_cost_factor = lty_s3_command_abilities_cost_factor
+	command_power_gain_mult = lty_s3_command_power_gain_mult
+	coordination_bonus = lty_s3_coordination_bonus
+	experience_gain_air = lty_s3_experience_gain_air
+	experience_gain_army = lty_s3_experience_gain_army
+	experience_gain_army_factor = lty_s3_experience_gain_army_factor
+	experience_gain_factor = lty_s3_experience_gain_factor
+	experience_gain_navy = lty_s3_experience_gain_navy
+	generate_wargoal_tension = lty_s3_generate_wargoal_tension
+	high_command_cost_factor = lty_s3_high_command_cost_factor
+	initiative_factor = lty_s3_initiative_factor
+	justify_war_goal_time = lty_s3_justify_war_goal_time
+	land_doctrine_cost_factor = lty_s3_land_doctrine_cost_factor
+	land_equipment_upgrade_xp_cost = lty_s3_land_equipment_upgrade_xp_cost
+	max_planning = lty_s3_max_planning
+	military_leader_cost_factor = lty_s3_military_leader_cost_factor
+	naval_doctrine_cost_factor = lty_s3_naval_doctrine_cost_factor
+	navy_chief_cost_factor = lty_s3_navy_chief_cost_factor
+	navy_weather_penalty = lty_s3_navy_weather_penalty
+	org_loss_when_moving = lty_s3_org_loss_when_moving
+	planning_speed = lty_s3_planning_speed
+	training_time_factor = lty_s3_training_time_factor
+}
+
+lty_dm_s3_potianguang = {
+	icon = GFX_idea_lty_member_potianguang
+	enable = { is_ai = no }
+	acclimatization_cold_climate_gain_factor = lty_s3_acclimatization_cold_climate_gain_factor
+	acclimatization_hot_climate_gain_factor = lty_s3_acclimatization_hot_climate_gain_factor
+	air_cas_present_factor = lty_s3_air_cas_present_factor
+	air_weather_penalty = lty_s3_air_weather_penalty
+	army_artillery_attack_factor = lty_s3_army_artillery_attack_factor
+	army_attack_factor = lty_s3_army_attack_factor
+	army_core_attack_factor = lty_s3_army_core_attack_factor
+	army_core_defence_factor = lty_s3_army_core_defence_factor
+	army_org_factor = lty_s3_army_org_factor
+	army_speed_factor = lty_s3_army_speed_factor
+	breakthrough_factor = lty_s3_breakthrough_factor
+	command_power_gain_mult = lty_s3_command_power_gain_mult
+	coordination_bonus = lty_s3_coordination_bonus
+	equipment_capture_factor = lty_s3_equipment_capture_factor
+	experience_gain_factor = lty_s3_experience_gain_factor
+	fortification_damage = lty_s3_fortification_damage
+	initiative_factor = lty_s3_initiative_factor
+	land_reinforce_rate = lty_s3_land_reinforce_rate
+	max_planning = lty_s3_max_planning
+	navy_weather_penalty = lty_s3_navy_weather_penalty
+	planning_speed = lty_s3_planning_speed
+	special_forces_attack_factor = lty_s3_special_forces_attack_factor
+	special_forces_cap = lty_s3_special_forces_cap
+	special_forces_defence_factor = lty_s3_special_forces_defence_factor
+	training_time_factor = lty_s3_training_time_factor
+}
+
+lty_dm_s3_sailor = {
+	icon = GFX_idea_lty_member_sailor
+	enable = { is_ai = no }
+	air_cas_present_factor = lty_s3_air_cas_present_factor
+	air_weather_penalty = lty_s3_air_weather_penalty
+	amphibious_invasion = lty_s3_amphibious_invasion
+	army_org_factor = lty_s3_army_org_factor
+	army_speed_factor = lty_s3_army_speed_factor
+	command_power_gain_mult = lty_s3_command_power_gain_mult
+	conscription_factor = lty_s3_conscription_factor
+	convoy_escort_efficiency = lty_s3_convoy_escort_efficiency
+	convoy_raiding_efficiency_factor = lty_s3_convoy_raiding_efficiency_factor
+	coordination_bonus = lty_s3_coordination_bonus
+	critical_receive_chance = lty_s3_critical_receive_chance
+	experience_gain_factor = lty_s3_experience_gain_factor
+	industrial_capacity_dockyard = lty_s3_industrial_capacity_dockyard
+	initiative_factor = lty_s3_initiative_factor
+	invasion_preparation = lty_s3_invasion_preparation
+	max_planning = lty_s3_max_planning
+	naval_critical_effect_factor = lty_s3_naval_critical_effect_factor
+	navy_capital_ship_attack_factor = lty_s3_navy_capital_ship_attack_factor
+	navy_max_range_factor = lty_s3_navy_max_range_factor
+	navy_weather_penalty = lty_s3_navy_weather_penalty
+	planning_speed = lty_s3_planning_speed
+	positioning = lty_s3_positioning
+	production_speed_dockyard_factor = lty_s3_production_speed_dockyard_factor
+	refit_ic_cost = lty_s3_refit_ic_cost
+	refit_speed = lty_s3_refit_speed
+	research_speed_factor = lty_s3_research_speed_factor
+	stability_factor = lty_s3_stability_factor
+	training_time_factor = lty_s3_training_time_factor
+}

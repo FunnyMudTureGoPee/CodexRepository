@@ -1,0 +1,171 @@
+# La Resistance intelligence operations unlocked by Luo Tianyi · Rock.
+
+lty_op_rock_support_faction = {
+	icon = GFX_operations_lty_rk_t2
+	map_icon = GFX_operations_lty_rk_t2_map
+	name = lty_op_rock_support_faction
+	desc = lty_op_rock_support_faction_desc
+	priority = 12
+
+	days = 45
+	network_strength = 30
+	operatives = 1
+
+	allowed = {
+		has_dlc = "La Resistance"
+	}
+
+	visible = {
+		is_ai = no
+		has_country_flag = lty_done_rk_t2
+		network_strength = {
+			target = FROM
+			value > 15
+		}
+		FROM = {
+			lty_rock_valid_subversion_target = yes
+		}
+	}
+
+	available = {
+		is_ai = no
+		FROM = {
+			lty_rock_valid_subversion_target = yes
+		}
+	}
+
+	equipment = {
+	}
+
+	risk_chance = 0.1
+	outcome_extra_chance = 0.25
+	experience = 1.5
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+
+	outcome_execute = {
+		FROM = {
+			lty_rock_apply_support_faction = yes
+		}
+	}
+
+	outcome_extra_execute = {
+		FROM = {
+			lty_rock_apply_support_faction = yes
+			lty_rock_apply_support_extra = yes
+		}
+	}
+
+	outcome_potential = {
+		FROM = {
+			lty_rock_apply_support_faction = yes
+		}
+	}
+
+	phases = {
+		infiltration_border = { base = 35 }
+		infiltration_diplomatic = { base = 35 }
+		infiltration_submarine = { base = 30 }
+	}
+	phases = {
+		resistance_contacts_radio_circuits = { base = 50 }
+		resistance_contacts_briefings = { base = 50 }
+	}
+	phases = {
+		exfiltration_border = { base = 50 }
+		exfiltration_go_to_ground = { base = 50 }
+	}
+}
+
+lty_op_rock_color_revolution = {
+	icon = GFX_operations_lty_rk_t3
+	map_icon = GFX_operations_lty_rk_t3_map
+	name = lty_op_rock_color_revolution
+	desc = lty_op_rock_color_revolution_desc
+	priority = 13
+
+	days = 75
+	network_strength = 50
+	operatives = 2
+
+	allowed = {
+		has_dlc = "La Resistance"
+	}
+
+	visible = {
+		is_ai = no
+		has_country_flag = lty_done_rk_t3
+		network_strength = {
+			target = FROM
+			value > 25
+		}
+		FROM = {
+			lty_rock_valid_subversion_target = yes
+			num_of_controlled_states > 1
+		}
+	}
+
+	available = {
+		is_ai = no
+		FROM = {
+			lty_rock_valid_subversion_target = yes
+			num_of_controlled_states > 1
+			custom_trigger_tooltip = {
+				tooltip = lty_rock_target_support_30_tt
+				lty_rock_target_ideology_at_least_30 = yes
+			}
+			OR = {
+				has_stability < 0.70
+				custom_trigger_tooltip = {
+					tooltip = lty_rock_target_support_45_tt
+					lty_rock_target_ideology_at_least_45 = yes
+				}
+			}
+		}
+	}
+
+	equipment = {
+		infantry_equipment = 1500
+	}
+
+	risk_chance = 0.2
+	outcome_extra_chance = 0.2
+	experience = 2.5
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_coup_cost operation_cost }
+
+	outcome_execute = {
+		FROM = {
+			lty_rock_launch_color_revolution = yes
+		}
+	}
+
+	outcome_extra_execute = {
+		FROM = {
+			lty_rock_launch_color_revolution = yes
+		}
+		ROOT = {
+			add_political_power = 35
+		}
+	}
+
+	outcome_potential = {
+		FROM = {
+			custom_effect_tooltip = lty_rock_color_revolution_puppet_tt
+		}
+	}
+
+	phases = {
+		infiltration_border = { base = 35 }
+		infiltration_diplomatic = { base = 35 }
+		infiltration_submarine = { base = 30 }
+	}
+	phases = {
+		lar_fra_coup_pre_position_units = { base = 100 }
+	}
+	phases = {
+		lar_fra_launch_coup = { base = 100 }
+	}
+}

@@ -1,0 +1,26 @@
+add_namespace = lty_welcome
+
+country_event = {
+	id = lty_welcome.1
+	title = lty_welcome.1.t
+	desc = lty_welcome.1.d
+	picture = GFX_report_event_lty_complete_events_lty_finale_b
+	is_triggered_only = yes
+
+	trigger = {
+		is_ai = no
+	}
+
+	option = {
+		name = lty_welcome.1.a
+		custom_effect_tooltip = lty_welcome_open_tt
+		hidden_effect = {
+			lty_init = yes
+			set_country_flag = lty_open
+		}
+	}
+
+	option = {
+		name = lty_welcome.1.b
+	}
+}

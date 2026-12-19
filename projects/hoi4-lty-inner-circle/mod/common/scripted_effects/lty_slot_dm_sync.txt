@@ -1,0 +1,419 @@
+# Syncs each seat's active dynamic modifier to the current occupant's character-specific modifier.
+# Also cleans up legacy lty_dm_slot_{1,2,3} modifiers from older saves.
+
+lty_sync_slot_1_dm = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_slot_1 } }
+		remove_dynamic_modifier = { modifier = lty_dm_slot_1 }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 1 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_v4 } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_v4 }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_v4 } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_v4 }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 2 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_yuming } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_yuming }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_yuming } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_yuming }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 3 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_v4j } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_v4j }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_v4j } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_v4j }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 4 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_shiguang } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_shiguang }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_shiguang } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_shiguang }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 5 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_eshifu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_eshifu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_eshifu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_eshifu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 6 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_sanyueyu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_sanyueyu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_sanyueyu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_sanyueyu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 7 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_ai } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_ai }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_ai } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_ai }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 8 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_yehangxing } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_yehangxing }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_yehangxing } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_yehangxing }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 9 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_rock } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_rock }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_rock } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_rock }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 10 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_quanyu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_quanyu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_quanyu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_quanyu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 11 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_potianguang } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_potianguang }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_potianguang } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_potianguang }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_1_id = 12 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s1_sailor } } }
+			add_dynamic_modifier = { modifier = lty_dm_s1_sailor }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s1_sailor } }
+		remove_dynamic_modifier = { modifier = lty_dm_s1_sailor }
+	}
+}
+
+lty_sync_slot_2_dm = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_slot_2 } }
+		remove_dynamic_modifier = { modifier = lty_dm_slot_2 }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 1 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_v4 } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_v4 }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_v4 } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_v4 }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 2 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_yuming } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_yuming }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_yuming } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_yuming }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 3 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_v4j } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_v4j }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_v4j } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_v4j }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 4 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_shiguang } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_shiguang }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_shiguang } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_shiguang }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 5 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_eshifu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_eshifu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_eshifu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_eshifu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 6 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_sanyueyu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_sanyueyu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_sanyueyu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_sanyueyu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 7 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_ai } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_ai }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_ai } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_ai }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 8 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_yehangxing } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_yehangxing }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_yehangxing } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_yehangxing }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 9 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_rock } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_rock }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_rock } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_rock }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 10 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_quanyu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_quanyu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_quanyu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_quanyu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 11 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_potianguang } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_potianguang }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_potianguang } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_potianguang }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_2_id = 12 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s2_sailor } } }
+			add_dynamic_modifier = { modifier = lty_dm_s2_sailor }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s2_sailor } }
+		remove_dynamic_modifier = { modifier = lty_dm_s2_sailor }
+	}
+}
+
+lty_sync_slot_3_dm = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_slot_3 } }
+		remove_dynamic_modifier = { modifier = lty_dm_slot_3 }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 1 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_v4 } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_v4 }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_v4 } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_v4 }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 2 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_yuming } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_yuming }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_yuming } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_yuming }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 3 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_v4j } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_v4j }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_v4j } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_v4j }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 4 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_shiguang } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_shiguang }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_shiguang } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_shiguang }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 5 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_eshifu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_eshifu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_eshifu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_eshifu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 6 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_sanyueyu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_sanyueyu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_sanyueyu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_sanyueyu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 7 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_ai } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_ai }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_ai } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_ai }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 8 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_yehangxing } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_yehangxing }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_yehangxing } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_yehangxing }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 9 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_rock } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_rock }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_rock } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_rock }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 10 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_quanyu } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_quanyu }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_quanyu } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_quanyu }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 11 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_potianguang } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_potianguang }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_potianguang } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_potianguang }
+	}
+	if = {
+		limit = { check_variable = { lty_slot_3_id = 12 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = lty_dm_s3_sailor } } }
+			add_dynamic_modifier = { modifier = lty_dm_s3_sailor }
+		}
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = lty_dm_s3_sailor } }
+		remove_dynamic_modifier = { modifier = lty_dm_s3_sailor }
+	}
+}

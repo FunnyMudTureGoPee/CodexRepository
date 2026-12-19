@@ -1,0 +1,3337 @@
+defined_text = {
+	name = LtyCost
+	text = {
+		trigger = { has_country_flag = lty_done_finale_a }
+		localization_key = "lty_cheap"
+	}
+	text = {
+		localization_key = "lty_price"
+	}
+}
+
+defined_text = {
+	name = LtyHireHint
+	text = {
+		trigger = { NOT = { OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes } } }
+		localization_key = "lty_busy"
+	}
+	text = {
+		trigger = { NOT = { lty_can_pay = yes } }
+		localization_key = "lty_need"
+	}
+	text = {
+		localization_key = "lty_hire"
+	}
+}
+
+defined_text = {
+	name = LtyRemoveHint
+	text = {
+		trigger = { has_country_flag = lty_done_finale_a }
+		localization_key = "lty_removal_a"
+	}
+	text = {
+		localization_key = "lty_removal"
+	}
+}
+
+defined_text = {
+	name = LtyRemoveLabel
+	text = {
+		trigger = { has_country_flag = lty_done_finale_a }
+		localization_key = "lty_remove_cheap"
+	}
+	text = {
+		localization_key = "lty_remove_price"
+	}
+}
+
+defined_text = {
+	name = LtyRate
+	text = {
+		trigger = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE } }
+		localization_key = "lty_rate_low"
+	}
+	text = {
+		trigger = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED } }
+		localization_key = "lty_rate_high"
+	}
+	text = {
+		localization_key = "lty_rate_std"
+	}
+}
+
+defined_text = {
+	name = LtyFinaleStatus
+	text = {
+		trigger = { OR = { has_country_flag = lty_done_finale_a has_country_flag = lty_done_finale_b } }
+		localization_key = "lty_end_done"
+	}
+	text = {
+		trigger = { lty_can_start_finale = yes }
+		localization_key = "lty_end_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_next_finale > 0 } }
+		localization_key = "lty_end_progress"
+	}
+	text = {
+		localization_key = "lty_end_lock"
+	}
+}
+
+defined_text = {
+	name = LtyEntryTip
+	text = {
+		trigger = { lty_can_start_finale = yes }
+		localization_key = "lty_entry_ready"
+	}
+	text = {
+		localization_key = "lty_entry_tt"
+	}
+}
+
+defined_text = {
+	name = LtyName1
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 1 } }
+		localization_key = "lty_member_v4"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 2 } }
+		localization_key = "lty_member_yuming"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 3 } }
+		localization_key = "lty_member_v4j"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 4 } }
+		localization_key = "lty_member_shiguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 5 } }
+		localization_key = "lty_member_eshifu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 6 } }
+		localization_key = "lty_member_sanyueyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 7 } }
+		localization_key = "lty_member_ai"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 8 } }
+		localization_key = "lty_member_yehangxing"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 9 } }
+		localization_key = "lty_member_rock"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 10 } }
+		localization_key = "lty_member_quanyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 11 } }
+		localization_key = "lty_member_potianguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 12 } }
+		localization_key = "lty_member_sailor"
+	}
+	text = {
+		localization_key = "lty_empty"
+	}
+}
+
+defined_text = {
+	name = LtyTask1
+	text = {
+		trigger = { check_variable = { lty_cooldown_1 > 0 } }
+		localization_key = "lty_cool"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 0 } }
+		localization_key = "lty_ready"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_timer > 0 } }
+		localization_key = "lty_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 1 } }
+		localization_key = "lty_v4_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 2 } }
+		localization_key = "lty_v4_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 3 } }
+		localization_key = "lty_v4_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 4 } }
+		localization_key = "lty_v4_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 5 } }
+		localization_key = "lty_v4_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 6 } }
+		localization_key = "lty_ym_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 7 } }
+		localization_key = "lty_ym_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 8 } }
+		localization_key = "lty_ym_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 9 } }
+		localization_key = "lty_vj_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 10 } }
+		localization_key = "lty_vj_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 11 } }
+		localization_key = "lty_vj_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 12 } }
+		localization_key = "lty_vj_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 13 } }
+		localization_key = "lty_end_p1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 14 } }
+		localization_key = "lty_end_p2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 15 } }
+		localization_key = "lty_sg_t1a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 16 } }
+		localization_key = "lty_sg_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 17 } }
+		localization_key = "lty_sg_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 18 } }
+		localization_key = "lty_sg_t1b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 19 } }
+		localization_key = "lty_sg_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 20 } }
+		localization_key = "lty_sg_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 21 } }
+		localization_key = "lty_es_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 22 } }
+		localization_key = "lty_es_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 23 } }
+		localization_key = "lty_es_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 24 } }
+		localization_key = "lty_sy_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 25 } }
+		localization_key = "lty_sy_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 26 } }
+		localization_key = "lty_sy_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 27 } }
+		localization_key = "lty_end_i1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 28 } }
+		localization_key = "lty_end_i2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 29 } }
+		localization_key = "lty_ai_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 30 } }
+		localization_key = "lty_ai_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 31 } }
+		localization_key = "lty_ai_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 32 } }
+		localization_key = "lty_yh_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 33 } }
+		localization_key = "lty_yh_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 34 } }
+		localization_key = "lty_yh_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 35 } }
+		localization_key = "lty_yh_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 36 } }
+		localization_key = "lty_yh_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 37 } }
+		localization_key = "lty_rk_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 38 } }
+		localization_key = "lty_rk_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 39 } }
+		localization_key = "lty_rk_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 40 } }
+		localization_key = "lty_end_s1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 41 } }
+		localization_key = "lty_end_s2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 42 } }
+		localization_key = "lty_qy_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 43 } }
+		localization_key = "lty_qy_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 44 } }
+		localization_key = "lty_qy_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 45 } }
+		localization_key = "lty_pt_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 46 } }
+		localization_key = "lty_pt_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 47 } }
+		localization_key = "lty_pt_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 48 } }
+		localization_key = "lty_sl_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 49 } }
+		localization_key = "lty_sl_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 50 } }
+		localization_key = "lty_sl_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 51 } }
+		localization_key = "lty_sl_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 52 } }
+		localization_key = "lty_end_m1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 53 } }
+		localization_key = "lty_end_m2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 56 } }
+		localization_key = "lty_ym_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_next = 57 } }
+		localization_key = "lty_ym_t3b"
+	}
+	text = {
+		localization_key = "lty_complete"
+	}
+}
+
+defined_text = {
+	name = LtyDays1
+	text = {
+		trigger = { check_variable = { lty_cooldown_1 > 0 } }
+		localization_key = "lty_s1_cool"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_timer > 0 } }
+		localization_key = "lty_s1_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_s1_total > 0 } }
+		localization_key = "lty_s1_days"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyCard1
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 1 }  }
+		localization_key = "GFX_lty_portrait_v4"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 2 }  }
+		localization_key = "GFX_lty_portrait_yuming"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 3 }  }
+		localization_key = "GFX_lty_portrait_v4j"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 4 } lty_shiguang_black = yes }
+		localization_key = "GFX_lty_portrait_shiguang_black"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 4 }  }
+		localization_key = "GFX_lty_portrait_shiguang_white"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 5 }  }
+		localization_key = "GFX_lty_portrait_eshifu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 6 }  }
+		localization_key = "GFX_lty_portrait_sanyueyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 7 }  }
+		localization_key = "GFX_lty_portrait_ai"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 8 }  }
+		localization_key = "GFX_lty_portrait_yehangxing"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 9 } has_country_flag = lty_done_rk_t2 }
+		localization_key = "GFX_lty_portrait_rock_black"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 9 } has_country_flag = lty_done_rk_t1 }
+		localization_key = "GFX_lty_portrait_rock_purple"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 9 }  }
+		localization_key = "GFX_lty_portrait_rock_pink"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 10 }  }
+		localization_key = "GFX_lty_portrait_quanyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 11 }  }
+		localization_key = "GFX_lty_portrait_potianguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 12 }  }
+		localization_key = "GFX_lty_portrait_sailor"
+	}
+	text = {
+		localization_key = "GFX_lty_ui_empty"
+	}
+}
+
+defined_text = {
+	name = LtyCardTip1
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 1 } }
+		localization_key = "lty_member_v4_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 2 } }
+		localization_key = "lty_member_yuming_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 3 } }
+		localization_key = "lty_member_v4j_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 4 } }
+		localization_key = "lty_member_shiguang_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 5 } }
+		localization_key = "lty_member_eshifu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 6 } }
+		localization_key = "lty_member_sanyueyu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 7 } }
+		localization_key = "lty_member_ai_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 8 } }
+		localization_key = "lty_member_yehangxing_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 9 } }
+		localization_key = "lty_member_rock_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 10 } }
+		localization_key = "lty_member_quanyu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 11 } }
+		localization_key = "lty_member_potianguang_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_1_id = 12 } }
+		localization_key = "lty_member_sailor_tt"
+	}
+	text = {
+		localization_key = "lty_entry_tt"
+	}
+}
+
+defined_text = {
+	name = LtyName2
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 1 } }
+		localization_key = "lty_member_v4"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 2 } }
+		localization_key = "lty_member_yuming"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 3 } }
+		localization_key = "lty_member_v4j"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 4 } }
+		localization_key = "lty_member_shiguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 5 } }
+		localization_key = "lty_member_eshifu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 6 } }
+		localization_key = "lty_member_sanyueyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 7 } }
+		localization_key = "lty_member_ai"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 8 } }
+		localization_key = "lty_member_yehangxing"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 9 } }
+		localization_key = "lty_member_rock"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 10 } }
+		localization_key = "lty_member_quanyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 11 } }
+		localization_key = "lty_member_potianguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 12 } }
+		localization_key = "lty_member_sailor"
+	}
+	text = {
+		localization_key = "lty_empty"
+	}
+}
+
+defined_text = {
+	name = LtyTask2
+	text = {
+		trigger = { check_variable = { lty_cooldown_2 > 0 } }
+		localization_key = "lty_cool"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 0 } }
+		localization_key = "lty_ready"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_timer > 0 } }
+		localization_key = "lty_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 1 } }
+		localization_key = "lty_v4_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 2 } }
+		localization_key = "lty_v4_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 3 } }
+		localization_key = "lty_v4_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 4 } }
+		localization_key = "lty_v4_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 5 } }
+		localization_key = "lty_v4_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 6 } }
+		localization_key = "lty_ym_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 7 } }
+		localization_key = "lty_ym_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 8 } }
+		localization_key = "lty_ym_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 9 } }
+		localization_key = "lty_vj_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 10 } }
+		localization_key = "lty_vj_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 11 } }
+		localization_key = "lty_vj_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 12 } }
+		localization_key = "lty_vj_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 13 } }
+		localization_key = "lty_end_p1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 14 } }
+		localization_key = "lty_end_p2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 15 } }
+		localization_key = "lty_sg_t1a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 16 } }
+		localization_key = "lty_sg_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 17 } }
+		localization_key = "lty_sg_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 18 } }
+		localization_key = "lty_sg_t1b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 19 } }
+		localization_key = "lty_sg_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 20 } }
+		localization_key = "lty_sg_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 21 } }
+		localization_key = "lty_es_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 22 } }
+		localization_key = "lty_es_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 23 } }
+		localization_key = "lty_es_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 24 } }
+		localization_key = "lty_sy_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 25 } }
+		localization_key = "lty_sy_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 26 } }
+		localization_key = "lty_sy_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 27 } }
+		localization_key = "lty_end_i1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 28 } }
+		localization_key = "lty_end_i2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 29 } }
+		localization_key = "lty_ai_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 30 } }
+		localization_key = "lty_ai_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 31 } }
+		localization_key = "lty_ai_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 32 } }
+		localization_key = "lty_yh_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 33 } }
+		localization_key = "lty_yh_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 34 } }
+		localization_key = "lty_yh_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 35 } }
+		localization_key = "lty_yh_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 36 } }
+		localization_key = "lty_yh_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 37 } }
+		localization_key = "lty_rk_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 38 } }
+		localization_key = "lty_rk_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 39 } }
+		localization_key = "lty_rk_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 40 } }
+		localization_key = "lty_end_s1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 41 } }
+		localization_key = "lty_end_s2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 42 } }
+		localization_key = "lty_qy_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 43 } }
+		localization_key = "lty_qy_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 44 } }
+		localization_key = "lty_qy_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 45 } }
+		localization_key = "lty_pt_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 46 } }
+		localization_key = "lty_pt_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 47 } }
+		localization_key = "lty_pt_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 48 } }
+		localization_key = "lty_sl_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 49 } }
+		localization_key = "lty_sl_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 50 } }
+		localization_key = "lty_sl_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 51 } }
+		localization_key = "lty_sl_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 52 } }
+		localization_key = "lty_end_m1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 53 } }
+		localization_key = "lty_end_m2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 56 } }
+		localization_key = "lty_ym_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_next = 57 } }
+		localization_key = "lty_ym_t3b"
+	}
+	text = {
+		localization_key = "lty_complete"
+	}
+}
+
+defined_text = {
+	name = LtyDays2
+	text = {
+		trigger = { check_variable = { lty_cooldown_2 > 0 } }
+		localization_key = "lty_s2_cool"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_timer > 0 } }
+		localization_key = "lty_s2_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_s2_total > 0 } }
+		localization_key = "lty_s2_days"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyCard2
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 1 }  }
+		localization_key = "GFX_lty_portrait_v4"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 2 }  }
+		localization_key = "GFX_lty_portrait_yuming"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 3 }  }
+		localization_key = "GFX_lty_portrait_v4j"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 4 } lty_shiguang_black = yes }
+		localization_key = "GFX_lty_portrait_shiguang_black"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 4 }  }
+		localization_key = "GFX_lty_portrait_shiguang_white"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 5 }  }
+		localization_key = "GFX_lty_portrait_eshifu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 6 }  }
+		localization_key = "GFX_lty_portrait_sanyueyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 7 }  }
+		localization_key = "GFX_lty_portrait_ai"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 8 }  }
+		localization_key = "GFX_lty_portrait_yehangxing"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 9 } has_country_flag = lty_done_rk_t2 }
+		localization_key = "GFX_lty_portrait_rock_black"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 9 } has_country_flag = lty_done_rk_t1 }
+		localization_key = "GFX_lty_portrait_rock_purple"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 9 }  }
+		localization_key = "GFX_lty_portrait_rock_pink"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 10 }  }
+		localization_key = "GFX_lty_portrait_quanyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 11 }  }
+		localization_key = "GFX_lty_portrait_potianguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 12 }  }
+		localization_key = "GFX_lty_portrait_sailor"
+	}
+	text = {
+		localization_key = "GFX_lty_ui_empty"
+	}
+}
+
+defined_text = {
+	name = LtyCardTip2
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 1 } }
+		localization_key = "lty_member_v4_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 2 } }
+		localization_key = "lty_member_yuming_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 3 } }
+		localization_key = "lty_member_v4j_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 4 } }
+		localization_key = "lty_member_shiguang_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 5 } }
+		localization_key = "lty_member_eshifu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 6 } }
+		localization_key = "lty_member_sanyueyu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 7 } }
+		localization_key = "lty_member_ai_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 8 } }
+		localization_key = "lty_member_yehangxing_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 9 } }
+		localization_key = "lty_member_rock_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 10 } }
+		localization_key = "lty_member_quanyu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 11 } }
+		localization_key = "lty_member_potianguang_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_2_id = 12 } }
+		localization_key = "lty_member_sailor_tt"
+	}
+	text = {
+		localization_key = "lty_entry_tt"
+	}
+}
+
+defined_text = {
+	name = LtyName3
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 1 } }
+		localization_key = "lty_member_v4"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 2 } }
+		localization_key = "lty_member_yuming"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 3 } }
+		localization_key = "lty_member_v4j"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 4 } }
+		localization_key = "lty_member_shiguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 5 } }
+		localization_key = "lty_member_eshifu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 6 } }
+		localization_key = "lty_member_sanyueyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 7 } }
+		localization_key = "lty_member_ai"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 8 } }
+		localization_key = "lty_member_yehangxing"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 9 } }
+		localization_key = "lty_member_rock"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 10 } }
+		localization_key = "lty_member_quanyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 11 } }
+		localization_key = "lty_member_potianguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 12 } }
+		localization_key = "lty_member_sailor"
+	}
+	text = {
+		localization_key = "lty_empty"
+	}
+}
+
+defined_text = {
+	name = LtyTask3
+	text = {
+		trigger = { check_variable = { lty_cooldown_3 > 0 } }
+		localization_key = "lty_cool"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 0 } }
+		localization_key = "lty_ready"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_timer > 0 } }
+		localization_key = "lty_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 1 } }
+		localization_key = "lty_v4_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 2 } }
+		localization_key = "lty_v4_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 3 } }
+		localization_key = "lty_v4_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 4 } }
+		localization_key = "lty_v4_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 5 } }
+		localization_key = "lty_v4_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 6 } }
+		localization_key = "lty_ym_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 7 } }
+		localization_key = "lty_ym_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 8 } }
+		localization_key = "lty_ym_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 9 } }
+		localization_key = "lty_vj_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 10 } }
+		localization_key = "lty_vj_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 11 } }
+		localization_key = "lty_vj_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 12 } }
+		localization_key = "lty_vj_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 13 } }
+		localization_key = "lty_end_p1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 14 } }
+		localization_key = "lty_end_p2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 15 } }
+		localization_key = "lty_sg_t1a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 16 } }
+		localization_key = "lty_sg_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 17 } }
+		localization_key = "lty_sg_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 18 } }
+		localization_key = "lty_sg_t1b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 19 } }
+		localization_key = "lty_sg_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 20 } }
+		localization_key = "lty_sg_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 21 } }
+		localization_key = "lty_es_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 22 } }
+		localization_key = "lty_es_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 23 } }
+		localization_key = "lty_es_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 24 } }
+		localization_key = "lty_sy_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 25 } }
+		localization_key = "lty_sy_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 26 } }
+		localization_key = "lty_sy_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 27 } }
+		localization_key = "lty_end_i1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 28 } }
+		localization_key = "lty_end_i2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 29 } }
+		localization_key = "lty_ai_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 30 } }
+		localization_key = "lty_ai_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 31 } }
+		localization_key = "lty_ai_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 32 } }
+		localization_key = "lty_yh_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 33 } }
+		localization_key = "lty_yh_t2a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 34 } }
+		localization_key = "lty_yh_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 35 } }
+		localization_key = "lty_yh_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 36 } }
+		localization_key = "lty_yh_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 37 } }
+		localization_key = "lty_rk_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 38 } }
+		localization_key = "lty_rk_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 39 } }
+		localization_key = "lty_rk_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 40 } }
+		localization_key = "lty_end_s1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 41 } }
+		localization_key = "lty_end_s2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 42 } }
+		localization_key = "lty_qy_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 43 } }
+		localization_key = "lty_qy_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 44 } }
+		localization_key = "lty_qy_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 45 } }
+		localization_key = "lty_pt_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 46 } }
+		localization_key = "lty_pt_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 47 } }
+		localization_key = "lty_pt_t3"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 48 } }
+		localization_key = "lty_sl_t1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 49 } }
+		localization_key = "lty_sl_t2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 50 } }
+		localization_key = "lty_sl_t3a"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 51 } }
+		localization_key = "lty_sl_t3b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 52 } }
+		localization_key = "lty_end_m1"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 53 } }
+		localization_key = "lty_end_m2"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 56 } }
+		localization_key = "lty_ym_t2b"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_next = 57 } }
+		localization_key = "lty_ym_t3b"
+	}
+	text = {
+		localization_key = "lty_complete"
+	}
+}
+
+defined_text = {
+	name = LtyDays3
+	text = {
+		trigger = { check_variable = { lty_cooldown_3 > 0 } }
+		localization_key = "lty_s3_cool"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_timer > 0 } }
+		localization_key = "lty_s3_wait"
+	}
+	text = {
+		trigger = { check_variable = { lty_s3_total > 0 } }
+		localization_key = "lty_s3_days"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyCard3
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 1 }  }
+		localization_key = "GFX_lty_portrait_v4"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 2 }  }
+		localization_key = "GFX_lty_portrait_yuming"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 3 }  }
+		localization_key = "GFX_lty_portrait_v4j"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 4 } lty_shiguang_black = yes }
+		localization_key = "GFX_lty_portrait_shiguang_black"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 4 }  }
+		localization_key = "GFX_lty_portrait_shiguang_white"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 5 }  }
+		localization_key = "GFX_lty_portrait_eshifu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 6 }  }
+		localization_key = "GFX_lty_portrait_sanyueyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 7 }  }
+		localization_key = "GFX_lty_portrait_ai"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 8 }  }
+		localization_key = "GFX_lty_portrait_yehangxing"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 9 } has_country_flag = lty_done_rk_t2 }
+		localization_key = "GFX_lty_portrait_rock_black"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 9 } has_country_flag = lty_done_rk_t1 }
+		localization_key = "GFX_lty_portrait_rock_purple"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 9 }  }
+		localization_key = "GFX_lty_portrait_rock_pink"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 10 }  }
+		localization_key = "GFX_lty_portrait_quanyu"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 11 }  }
+		localization_key = "GFX_lty_portrait_potianguang"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 12 }  }
+		localization_key = "GFX_lty_portrait_sailor"
+	}
+	text = {
+		localization_key = "GFX_lty_ui_empty"
+	}
+}
+
+defined_text = {
+	name = LtyCardTip3
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 1 } }
+		localization_key = "lty_member_v4_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 2 } }
+		localization_key = "lty_member_yuming_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 3 } }
+		localization_key = "lty_member_v4j_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 4 } }
+		localization_key = "lty_member_shiguang_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 5 } }
+		localization_key = "lty_member_eshifu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 6 } }
+		localization_key = "lty_member_sanyueyu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 7 } }
+		localization_key = "lty_member_ai_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 8 } }
+		localization_key = "lty_member_yehangxing_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 9 } }
+		localization_key = "lty_member_rock_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 10 } }
+		localization_key = "lty_member_quanyu_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 11 } }
+		localization_key = "lty_member_potianguang_tt"
+	}
+	text = {
+		trigger = { check_variable = { lty_slot_3_id = 12 } }
+		localization_key = "lty_member_sailor_tt"
+	}
+	text = {
+		localization_key = "lty_entry_tt"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintv4
+	text = {
+		trigger = { lty_active_v4 = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_v4 > 0 } }
+		localization_key = "lty_member_v4_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintyuming
+	text = {
+		trigger = { lty_active_yuming = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_yuming > 0 } }
+		localization_key = "lty_member_yuming_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintv4j
+	text = {
+		trigger = { lty_active_v4j = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_v4j > 0 } }
+		localization_key = "lty_member_v4j_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtyMedalShiguang
+	text = {
+		trigger = { lty_shiguang_black = yes }
+		localization_key = "GFX_lty_medal_shiguang_black"
+	}
+	text = {
+		localization_key = "GFX_lty_medal_shiguang_white"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintshiguang
+	text = {
+		trigger = { lty_active_shiguang = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_shiguang > 0 } }
+		localization_key = "lty_member_shiguang_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHinteshifu
+	text = {
+		trigger = { lty_active_eshifu = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_eshifu > 0 } }
+		localization_key = "lty_member_eshifu_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintsanyueyu
+	text = {
+		trigger = { lty_active_sanyueyu = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_sanyueyu > 0 } }
+		localization_key = "lty_member_sanyueyu_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintai
+	text = {
+		trigger = { lty_active_ai = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_ai > 0 } }
+		localization_key = "lty_member_ai_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintyehangxing
+	text = {
+		trigger = { lty_active_yehangxing = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_yehangxing > 0 } }
+		localization_key = "lty_member_yehangxing_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtyMedalRock
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 }
+		localization_key = "GFX_lty_medal_rock_black"
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 }
+		localization_key = "GFX_lty_medal_rock_purple"
+	}
+	text = {
+		localization_key = "GFX_lty_medal_rock_pink"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintrock
+	text = {
+		trigger = { lty_active_rock = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_rock > 0 } }
+		localization_key = "lty_member_rock_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintquanyu
+	text = {
+		trigger = { lty_active_quanyu = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_quanyu > 0 } }
+		localization_key = "lty_member_quanyu_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintpotianguang
+	text = {
+		trigger = { lty_active_potianguang = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_potianguang > 0 } }
+		localization_key = "lty_member_potianguang_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtySeatHintsailor
+	text = {
+		trigger = { lty_active_sailor = yes }
+		localization_key = "lty_serving"
+	}
+	text = {
+		trigger = { check_variable = { lty_prog_sailor > 0 } }
+		localization_key = "lty_member_sailor_resuming"
+	}
+	text = {
+		localization_key = "lty_hire_hint"
+	}
+}
+
+defined_text = {
+	name = LtyStatev4_t1
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 1 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewV4T1
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t1 }
+		localization_key = "lty_read_recap_v4_t1"
+	}
+	text = {
+		localization_key = "lty_node_v4_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatev4_t2a
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 2 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_v4_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewV4T2a
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2a }
+		localization_key = "lty_read_recap_v4_t2a"
+	}
+	text = {
+		localization_key = "lty_node_v4_t2a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatev4_t3a
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 3 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_v4_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewV4T3a
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3a }
+		localization_key = "lty_read_recap_v4_t3a"
+	}
+	text = {
+		localization_key = "lty_node_v4_t3a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatev4_t2b
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 4 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_v4_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewV4T2b
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t2b }
+		localization_key = "lty_read_recap_v4_t2b"
+	}
+	text = {
+		localization_key = "lty_node_v4_t2b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatev4_t3b
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 5 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_v4_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewV4T3b
+	text = {
+		trigger = { has_country_flag = lty_done_v4_t3b }
+		localization_key = "lty_read_recap_v4_t3b"
+	}
+	text = {
+		localization_key = "lty_node_v4_t3b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateym_t1
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 6 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYmT1
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t1 }
+		localization_key = "lty_read_recap_ym_t1"
+	}
+	text = {
+		localization_key = "lty_node_ym_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateym_t2a
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 7 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yuming_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYmT2a
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2a }
+		localization_key = "lty_read_recap_ym_t2a"
+	}
+	text = {
+		localization_key = "lty_node_ym_t2a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateym_t3a
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 8 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yuming_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYmT3a
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3a }
+		localization_key = "lty_read_recap_ym_t3a"
+	}
+	text = {
+		localization_key = "lty_node_ym_t3a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatevj_t1
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4j = yes check_variable = { lty_next_v4j = 9 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewVjT1
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t1 }
+		localization_key = "lty_read_recap_vj_t1"
+	}
+	text = {
+		localization_key = "lty_node_vj_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatevj_t2
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4j = yes check_variable = { lty_next_v4j = 10 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewVjT2
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t2 }
+		localization_key = "lty_read_recap_vj_t2"
+	}
+	text = {
+		localization_key = "lty_node_vj_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatevj_t3a
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4j = yes check_variable = { lty_next_v4j = 11 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_v4j_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewVjT3a
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3a }
+		localization_key = "lty_read_recap_vj_t3a"
+	}
+	text = {
+		localization_key = "lty_node_vj_t3a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatevj_t3b
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4j = yes check_variable = { lty_next_v4j = 12 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_v4j_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewVjT3b
+	text = {
+		trigger = { has_country_flag = lty_done_vj_t3b }
+		localization_key = "lty_read_recap_vj_t3b"
+	}
+	text = {
+		localization_key = "lty_node_vj_t3b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_p1
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 13 } } AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 13 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_p1
+	text = {
+		trigger = { has_country_flag = lty_owner_end_p1_v4 }
+		localization_key = "lty_member_v4"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_p1_yuming }
+		localization_key = "lty_member_yuming"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndP1
+	text = {
+		trigger = { has_country_flag = lty_done_end_p1 }
+		localization_key = "lty_read_recap_end_p1"
+	}
+	text = {
+		localization_key = "lty_node_end_p1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_p2
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 14 } } AND = { lty_active_v4j = yes check_variable = { lty_next_v4j = 14 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_p2
+	text = {
+		trigger = { has_country_flag = lty_owner_end_p2_yuming }
+		localization_key = "lty_member_yuming"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_p2_v4j }
+		localization_key = "lty_member_v4j"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndP2
+	text = {
+		trigger = { has_country_flag = lty_done_end_p2 }
+		localization_key = "lty_read_recap_end_p2"
+	}
+	text = {
+		localization_key = "lty_node_end_p2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesg_t1a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 15 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { lty_selected_sg_t1b = yes }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSgT1a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1a }
+		localization_key = "lty_read_recap_sg_t1a"
+	}
+	text = {
+		localization_key = "lty_node_sg_t1a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesg_t2a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 16 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { lty_selected_sg_t2b = yes }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSgT2a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2a }
+		localization_key = "lty_read_recap_sg_t2a"
+	}
+	text = {
+		localization_key = "lty_node_sg_t2a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesg_t3a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 17 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { lty_selected_sg_t3b = yes }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSgT3a
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3a }
+		localization_key = "lty_read_recap_sg_t3a"
+	}
+	text = {
+		localization_key = "lty_node_sg_t3a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesg_t1b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 18 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { lty_selected_sg_t1a = yes }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSgT1b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t1b }
+		localization_key = "lty_read_recap_sg_t1b"
+	}
+	text = {
+		localization_key = "lty_node_sg_t1b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesg_t2b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 19 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { lty_selected_sg_t2a = yes }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSgT2b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t2b }
+		localization_key = "lty_read_recap_sg_t2b"
+	}
+	text = {
+		localization_key = "lty_node_sg_t2b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesg_t3b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 20 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { lty_selected_sg_t3a = yes }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSgT3b
+	text = {
+		trigger = { has_country_flag = lty_done_sg_t3b }
+		localization_key = "lty_read_recap_sg_t3b"
+	}
+	text = {
+		localization_key = "lty_node_sg_t3b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatees_t1
+	text = {
+		trigger = { has_country_flag = lty_done_es_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 21 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEsT1
+	text = {
+		trigger = { has_country_flag = lty_done_es_t1 }
+		localization_key = "lty_read_recap_es_t1"
+	}
+	text = {
+		localization_key = "lty_node_es_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatees_t2
+	text = {
+		trigger = { has_country_flag = lty_done_es_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 22 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEsT2
+	text = {
+		trigger = { has_country_flag = lty_done_es_t2 }
+		localization_key = "lty_read_recap_es_t2"
+	}
+	text = {
+		localization_key = "lty_node_es_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatees_t3
+	text = {
+		trigger = { has_country_flag = lty_done_es_t3 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 23 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEsT3
+	text = {
+		trigger = { has_country_flag = lty_done_es_t3 }
+		localization_key = "lty_read_recap_es_t3"
+	}
+	text = {
+		localization_key = "lty_node_es_t3_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesy_t1
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sanyueyu = yes check_variable = { lty_next_sanyueyu = 24 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSyT1
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t1 }
+		localization_key = "lty_read_recap_sy_t1"
+	}
+	text = {
+		localization_key = "lty_node_sy_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesy_t2
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sanyueyu = yes check_variable = { lty_next_sanyueyu = 25 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSyT2
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t2 }
+		localization_key = "lty_read_recap_sy_t2"
+	}
+	text = {
+		localization_key = "lty_node_sy_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesy_t3
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t3 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sanyueyu = yes check_variable = { lty_next_sanyueyu = 26 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSyT3
+	text = {
+		trigger = { has_country_flag = lty_done_sy_t3 }
+		localization_key = "lty_read_recap_sy_t3"
+	}
+	text = {
+		localization_key = "lty_node_sy_t3_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_i1
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 27 } } AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 27 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_i1
+	text = {
+		trigger = { has_country_flag = lty_owner_end_i1_shiguang }
+		localization_key = "lty_member_shiguang"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_i1_eshifu }
+		localization_key = "lty_member_eshifu"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndI1
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 }
+		localization_key = "lty_read_recap_end_i1"
+	}
+	text = {
+		localization_key = "lty_node_end_i1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_i2
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 28 } } AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 28 } } AND = { lty_active_sanyueyu = yes check_variable = { lty_next_sanyueyu = 28 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_i1 }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_i2
+	text = {
+		trigger = { has_country_flag = lty_owner_end_i2_shiguang }
+		localization_key = "lty_member_shiguang"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_i2_eshifu }
+		localization_key = "lty_member_eshifu"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_i2_sanyueyu }
+		localization_key = "lty_member_sanyueyu"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndI2
+	text = {
+		trigger = { has_country_flag = lty_done_end_i2 }
+		localization_key = "lty_read_recap_end_i2"
+	}
+	text = {
+		localization_key = "lty_node_end_i2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateai_t1
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_ai = yes check_variable = { lty_next_ai = 29 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewAiT1
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t1 }
+		localization_key = "lty_read_recap_ai_t1"
+	}
+	text = {
+		localization_key = "lty_node_ai_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateai_t2
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_ai = yes check_variable = { lty_next_ai = 30 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewAiT2
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t2 }
+		localization_key = "lty_read_recap_ai_t2"
+	}
+	text = {
+		localization_key = "lty_node_ai_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateai_t3
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_ai = yes check_variable = { lty_next_ai = 31 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewAiT3
+	text = {
+		trigger = { has_country_flag = lty_done_ai_t3 }
+		localization_key = "lty_read_recap_ai_t3"
+	}
+	text = {
+		localization_key = "lty_node_ai_t3_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateyh_t1
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 32 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYhT1
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t1 }
+		localization_key = "lty_read_recap_yh_t1"
+	}
+	text = {
+		localization_key = "lty_node_yh_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateyh_t2a
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 33 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yehangxing_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYhT2a
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2a }
+		localization_key = "lty_read_recap_yh_t2a"
+	}
+	text = {
+		localization_key = "lty_node_yh_t2a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateyh_t3a
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 34 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yehangxing_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYhT3a
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3a }
+		localization_key = "lty_read_recap_yh_t3a"
+	}
+	text = {
+		localization_key = "lty_node_yh_t3a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateyh_t2b
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 35 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yehangxing_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYhT2b
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t2b }
+		localization_key = "lty_read_recap_yh_t2b"
+	}
+	text = {
+		localization_key = "lty_node_yh_t2b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateyh_t3b
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 36 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yehangxing_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYhT3b
+	text = {
+		trigger = { has_country_flag = lty_done_yh_t3b }
+		localization_key = "lty_read_recap_yh_t3b"
+	}
+	text = {
+		localization_key = "lty_node_yh_t3b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStaterk_t1
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_rock = yes check_variable = { lty_next_rock = 37 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewRkT1
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t1 }
+		localization_key = "lty_read_recap_rk_t1"
+	}
+	text = {
+		localization_key = "lty_node_rk_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStaterk_t2
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_rock = yes check_variable = { lty_next_rock = 38 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewRkT2
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t2 }
+		localization_key = "lty_read_recap_rk_t2"
+	}
+	text = {
+		localization_key = "lty_node_rk_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStaterk_t3
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t3 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_rock = yes check_variable = { lty_next_rock = 39 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewRkT3
+	text = {
+		trigger = { has_country_flag = lty_done_rk_t3 }
+		localization_key = "lty_read_recap_rk_t3"
+	}
+	text = {
+		localization_key = "lty_node_rk_t3_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_s1
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_ai = yes check_variable = { lty_next_ai = 40 } } AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 40 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_s1
+	text = {
+		trigger = { has_country_flag = lty_owner_end_s1_ai }
+		localization_key = "lty_member_ai"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_s1_yehangxing }
+		localization_key = "lty_member_yehangxing"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndS1
+	text = {
+		trigger = { has_country_flag = lty_done_end_s1 }
+		localization_key = "lty_read_recap_end_s1"
+	}
+	text = {
+		localization_key = "lty_node_end_s1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_s2
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 41 } } AND = { lty_active_rock = yes check_variable = { lty_next_rock = 41 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_s2
+	text = {
+		trigger = { has_country_flag = lty_owner_end_s2_yehangxing }
+		localization_key = "lty_member_yehangxing"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_s2_rock }
+		localization_key = "lty_member_rock"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndS2
+	text = {
+		trigger = { has_country_flag = lty_done_end_s2 }
+		localization_key = "lty_read_recap_end_s2"
+	}
+	text = {
+		localization_key = "lty_node_end_s2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateqy_t1
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 42 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewQyT1
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t1 }
+		localization_key = "lty_read_recap_qy_t1"
+	}
+	text = {
+		localization_key = "lty_node_qy_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateqy_t2
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 43 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewQyT2
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t2 }
+		localization_key = "lty_read_recap_qy_t2"
+	}
+	text = {
+		localization_key = "lty_node_qy_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateqy_t3
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t3 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 44 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewQyT3
+	text = {
+		trigger = { has_country_flag = lty_done_qy_t3 }
+		localization_key = "lty_read_recap_qy_t3"
+	}
+	text = {
+		localization_key = "lty_node_qy_t3_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatept_t1
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 45 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewPtT1
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t1 }
+		localization_key = "lty_read_recap_pt_t1"
+	}
+	text = {
+		localization_key = "lty_node_pt_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatept_t2
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 46 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewPtT2
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t2 }
+		localization_key = "lty_read_recap_pt_t2"
+	}
+	text = {
+		localization_key = "lty_node_pt_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatept_t3
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t3 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 47 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewPtT3
+	text = {
+		trigger = { has_country_flag = lty_done_pt_t3 }
+		localization_key = "lty_read_recap_pt_t3"
+	}
+	text = {
+		localization_key = "lty_node_pt_t3_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesl_t1
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 48 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSlT1
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t1 }
+		localization_key = "lty_read_recap_sl_t1"
+	}
+	text = {
+		localization_key = "lty_node_sl_t1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesl_t2
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 49 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSlT2
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t2 }
+		localization_key = "lty_read_recap_sl_t2"
+	}
+	text = {
+		localization_key = "lty_node_sl_t2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesl_t3a
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 50 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_sailor_b }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSlT3a
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3a }
+		localization_key = "lty_read_recap_sl_t3a"
+	}
+	text = {
+		localization_key = "lty_node_sl_t3a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatesl_t3b
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 51 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_sailor_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewSlT3b
+	text = {
+		trigger = { has_country_flag = lty_done_sl_t3b }
+		localization_key = "lty_read_recap_sl_t3b"
+	}
+	text = {
+		localization_key = "lty_node_sl_t3b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_m1
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 52 } } AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 52 } } AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 52 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_m1
+	text = {
+		trigger = { has_country_flag = lty_owner_end_m1_quanyu }
+		localization_key = "lty_member_quanyu"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_m1_potianguang }
+		localization_key = "lty_member_potianguang"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_m1_sailor }
+		localization_key = "lty_member_sailor"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndM1
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 }
+		localization_key = "lty_read_recap_end_m1"
+	}
+	text = {
+		localization_key = "lty_node_end_m1_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateend_m2
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 53 } } AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 53 } } AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 53 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_done_end_m1 }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyOwnerend_m2
+	text = {
+		trigger = { has_country_flag = lty_owner_end_m2_quanyu }
+		localization_key = "lty_member_quanyu"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_m2_potianguang }
+		localization_key = "lty_member_potianguang"
+	}
+	text = {
+		trigger = { has_country_flag = lty_owner_end_m2_sailor }
+		localization_key = "lty_member_sailor"
+	}
+	text = {
+		localization_key = "lty_dash"
+	}
+}
+
+defined_text = {
+	name = LtyReviewEndM2
+	text = {
+		trigger = { has_country_flag = lty_done_end_m2 }
+		localization_key = "lty_read_recap_end_m2"
+	}
+	text = {
+		localization_key = "lty_node_end_m2_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatefinale_a
+	text = {
+		trigger = { has_country_flag = lty_done_finale_a }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { check_variable = { lty_next_finale = 54 } }
+		localization_key = "lty_finale_progress_tt"
+	}
+	text = {
+		trigger = { OR = { has_country_flag = lty_done_finale_b check_variable = { lty_next_finale = 55 } } }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		trigger = { lty_can_start_finale = yes }
+		localization_key = "lty_finale_pick"
+	}
+	text = {
+		localization_key = "lty_finale_locked"
+	}
+}
+
+defined_text = {
+	name = LtyReviewFinaleA
+	text = {
+		trigger = { has_country_flag = lty_done_finale_a }
+		localization_key = "lty_read_recap_finale_a"
+	}
+	text = {
+		localization_key = "lty_node_finale_a_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStatefinale_b
+	text = {
+		trigger = { has_country_flag = lty_done_finale_b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { check_variable = { lty_next_finale = 55 } }
+		localization_key = "lty_finale_progress_tt"
+	}
+	text = {
+		trigger = { OR = { has_country_flag = lty_done_finale_a check_variable = { lty_next_finale = 54 } } }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		trigger = { lty_can_start_finale = yes }
+		localization_key = "lty_finale_pick"
+	}
+	text = {
+		localization_key = "lty_finale_locked"
+	}
+}
+
+defined_text = {
+	name = LtyReviewFinaleB
+	text = {
+		trigger = { has_country_flag = lty_done_finale_b }
+		localization_key = "lty_read_recap_finale_b"
+	}
+	text = {
+		localization_key = "lty_node_finale_b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateym_t2b
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 56 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yuming_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYmT2b
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t2b }
+		localization_key = "lty_read_recap_ym_t2b"
+	}
+	text = {
+		localization_key = "lty_node_ym_t2b_tt"
+	}
+}
+
+defined_text = {
+	name = LtyStateym_t3b
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3b }
+		localization_key = "lty_state_done"
+	}
+	text = {
+		trigger = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 57 } } } }
+		localization_key = "lty_state_active"
+	}
+	text = {
+		trigger = { has_country_flag = lty_route_yuming_a }
+		localization_key = "lty_state_locked"
+	}
+	text = {
+		localization_key = "lty_state_off"
+	}
+}
+
+defined_text = {
+	name = LtyReviewYmT3b
+	text = {
+		trigger = { has_country_flag = lty_done_ym_t3b }
+		localization_key = "lty_read_recap_ym_t3b"
+	}
+	text = {
+		localization_key = "lty_node_ym_t3b_tt"
+	}
+}

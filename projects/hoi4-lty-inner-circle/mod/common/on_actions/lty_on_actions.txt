@@ -1,0 +1,61 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = { is_ai = no }
+				lty_init = yes
+				if = {
+					limit = { NOT = { has_country_flag = lty_welcome_seen } }
+					set_country_flag = lty_welcome_seen
+					country_event = { id = lty_welcome.1 }
+				}
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = { is_ai = no }
+				lty_daily = yes
+			}
+		}
+	}
+	on_war_relation_added = {
+		effect = {
+			if = {
+				limit = { is_ai = no lty_active_sanyueyu = yes }
+				lty_recalculate_all_modifiers = yes
+			}
+			FROM = {
+				if = {
+					limit = { is_ai = no lty_active_sanyueyu = yes }
+					lty_recalculate_all_modifiers = yes
+				}
+			}
+		}
+	}
+	on_war = {
+		effect = {
+			if = {
+				limit = { is_ai = no has_country_flag = lty_initialized }
+				lty_recalculate_all_modifiers = yes
+			}
+		}
+	}
+	on_peace = {
+		effect = {
+			if = {
+				limit = { is_ai = no has_country_flag = lty_initialized }
+				lty_recalculate_all_modifiers = yes
+			}
+		}
+	}
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { is_ai = no has_country_flag = lty_initialized }
+				lty_recalculate_all_modifiers = yes
+			}
+		}
+	}
+}

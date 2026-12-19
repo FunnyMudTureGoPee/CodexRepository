@@ -1,0 +1,22 @@
+LTY_INNER_CIRCLE_BALANCE = {
+	name = LTY_RULE_TITLE
+	group = LTY_RULE_GROUP
+	default = {
+		name = STANDARD
+		text = LTY_RULE_STANDARD
+		desc = LTY_RULE_STANDARD_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = HARDCORE
+		text = LTY_RULE_HARDCORE
+		desc = LTY_RULE_HARDCORE_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = RELAXED
+		text = LTY_RULE_RELAXED
+		desc = LTY_RULE_RELAXED_DESC
+		allow_achievements = no
+	}
+}

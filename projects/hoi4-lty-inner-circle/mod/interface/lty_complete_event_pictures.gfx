@@ -1,0 +1,479 @@
+# Generated GFX sprite registrations by hoi4skill
+spriteTypes = {
+
+	# source_texturefile = gfx/interface/events/lty/ai_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ai_t1"
+		texturefile = "gfx/interface/events/lty/ai_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ai_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ai_t2"
+		texturefile = "gfx/interface/events/lty/ai_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ai_t3.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ai_t3"
+		texturefile = "gfx/interface/events/lty/ai_t3.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_i1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_i1"
+		texturefile = "gfx/interface/events/lty/end_i1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_i2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_i2"
+		texturefile = "gfx/interface/events/lty/end_i2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_m1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_m1"
+		texturefile = "gfx/interface/events/lty/end_m1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_m2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_m2"
+		texturefile = "gfx/interface/events/lty/end_m2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_p1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_p1"
+		texturefile = "gfx/interface/events/lty/end_p1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_p2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_p2"
+		texturefile = "gfx/interface/events/lty/end_p2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_s1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_s1"
+		texturefile = "gfx/interface/events/lty/end_s1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/end_s2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_end_s2"
+		texturefile = "gfx/interface/events/lty/end_s2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/es_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_es_t1"
+		texturefile = "gfx/interface/events/lty/es_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/es_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_es_t2"
+		texturefile = "gfx/interface/events/lty/es_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/es_t3.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_es_t3"
+		texturefile = "gfx/interface/events/lty/es_t3.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/finale_a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_finale_a"
+		texturefile = "gfx/interface/events/lty/finale_a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/finale_b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_finale_b"
+		texturefile = "gfx/interface/events/lty/finale_b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_end_i1_end_i2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_end_i1_end_i2"
+		texturefile = "gfx/interface/events/lty/pair_end_i1_end_i2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_end_m1_end_m2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_end_m1_end_m2"
+		texturefile = "gfx/interface/events/lty/pair_end_m1_end_m2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_finale_a_finale_b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_finale_a_finale_b"
+		texturefile = "gfx/interface/events/lty/pair_finale_a_finale_b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_sg_t1a_sg_t1b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_sg_t1a_sg_t1b"
+		texturefile = "gfx/interface/events/lty/pair_sg_t1a_sg_t1b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_sg_t2a_sg_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_sg_t2a_sg_t2b"
+		texturefile = "gfx/interface/events/lty/pair_sg_t2a_sg_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_sg_t3a_sg_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_sg_t3a_sg_t3b"
+		texturefile = "gfx/interface/events/lty/pair_sg_t3a_sg_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_sl_t3a_sl_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_sl_t3a_sl_t3b"
+		texturefile = "gfx/interface/events/lty/pair_sl_t3a_sl_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_v4_t2a_v4_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_v4_t2a_v4_t2b"
+		texturefile = "gfx/interface/events/lty/pair_v4_t2a_v4_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_vj_t3a_vj_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_vj_t3a_vj_t3b"
+		texturefile = "gfx/interface/events/lty/pair_vj_t3a_vj_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_yh_t2a_yh_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_yh_t2a_yh_t2b"
+		texturefile = "gfx/interface/events/lty/pair_yh_t2a_yh_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pair_ym_t2a_ym_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pair_ym_t2a_ym_t2b"
+		texturefile = "gfx/interface/events/lty/pair_ym_t2a_ym_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pt_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pt_t1"
+		texturefile = "gfx/interface/events/lty/pt_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pt_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pt_t2"
+		texturefile = "gfx/interface/events/lty/pt_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/pt_t3.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_pt_t3"
+		texturefile = "gfx/interface/events/lty/pt_t3.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/qy_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_qy_t1"
+		texturefile = "gfx/interface/events/lty/qy_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/qy_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_qy_t2"
+		texturefile = "gfx/interface/events/lty/qy_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/qy_t3.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_qy_t3"
+		texturefile = "gfx/interface/events/lty/qy_t3.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/rk_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_rk_t1"
+		texturefile = "gfx/interface/events/lty/rk_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/rk_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_rk_t2"
+		texturefile = "gfx/interface/events/lty/rk_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/rk_t3.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_rk_t3"
+		texturefile = "gfx/interface/events/lty/rk_t3.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sg_t1a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sg_t1a"
+		texturefile = "gfx/interface/events/lty/sg_t1a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sg_t1b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sg_t1b"
+		texturefile = "gfx/interface/events/lty/sg_t1b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sg_t2a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sg_t2a"
+		texturefile = "gfx/interface/events/lty/sg_t2a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sg_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sg_t2b"
+		texturefile = "gfx/interface/events/lty/sg_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sg_t3a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sg_t3a"
+		texturefile = "gfx/interface/events/lty/sg_t3a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sg_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sg_t3b"
+		texturefile = "gfx/interface/events/lty/sg_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sl_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sl_t1"
+		texturefile = "gfx/interface/events/lty/sl_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sl_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sl_t2"
+		texturefile = "gfx/interface/events/lty/sl_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sl_t3a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sl_t3a"
+		texturefile = "gfx/interface/events/lty/sl_t3a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sl_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sl_t3b"
+		texturefile = "gfx/interface/events/lty/sl_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sy_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sy_t1"
+		texturefile = "gfx/interface/events/lty/sy_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sy_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sy_t2"
+		texturefile = "gfx/interface/events/lty/sy_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/sy_t3.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_sy_t3"
+		texturefile = "gfx/interface/events/lty/sy_t3.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/v4_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_v4_t1"
+		texturefile = "gfx/interface/events/lty/v4_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/v4_t2a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_v4_t2a"
+		texturefile = "gfx/interface/events/lty/v4_t2a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/v4_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_v4_t2b"
+		texturefile = "gfx/interface/events/lty/v4_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/v4_t3a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_v4_t3a"
+		texturefile = "gfx/interface/events/lty/v4_t3a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/v4_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_v4_t3b"
+		texturefile = "gfx/interface/events/lty/v4_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/vj_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_vj_t1"
+		texturefile = "gfx/interface/events/lty/vj_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/vj_t2.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_vj_t2"
+		texturefile = "gfx/interface/events/lty/vj_t2.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/vj_t3a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_vj_t3a"
+		texturefile = "gfx/interface/events/lty/vj_t3a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/vj_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_vj_t3b"
+		texturefile = "gfx/interface/events/lty/vj_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/yh_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_yh_t1"
+		texturefile = "gfx/interface/events/lty/yh_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/yh_t2a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_yh_t2a"
+		texturefile = "gfx/interface/events/lty/yh_t2a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/yh_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_yh_t2b"
+		texturefile = "gfx/interface/events/lty/yh_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/yh_t3a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_yh_t3a"
+		texturefile = "gfx/interface/events/lty/yh_t3a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/yh_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_yh_t3b"
+		texturefile = "gfx/interface/events/lty/yh_t3b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ym_t1.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ym_t1"
+		texturefile = "gfx/interface/events/lty/ym_t1.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ym_t2a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ym_t2a"
+		texturefile = "gfx/interface/events/lty/ym_t2a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ym_t2b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ym_t2b"
+		texturefile = "gfx/interface/events/lty/ym_t2b.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ym_t3a.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ym_t3a"
+		texturefile = "gfx/interface/events/lty/ym_t3a.tga"
+	}
+
+	# source_texturefile = gfx/interface/events/lty/ym_t3b.tga
+	# 备注：本地文件名已经是英文/ASCII，未执行自动重命名。
+	spriteType = {
+		name = "GFX_report_event_lty_complete_events_lty_ym_t3b"
+		texturefile = "gfx/interface/events/lty/ym_t3b.tga"
+	}
+}

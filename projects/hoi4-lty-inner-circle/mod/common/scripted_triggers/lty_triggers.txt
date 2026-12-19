@@ -1,0 +1,186 @@
+lty_can_pay = {
+	is_ai = no
+	OR = { AND = { has_country_flag = lty_done_finale_a NOT = { has_political_power < 25 } } AND = { NOT = { has_country_flag = lty_done_finale_a } NOT = { has_political_power < 50 } } }
+}
+
+lty_free_1 = {
+	check_variable = { lty_slot_1_id = 0 }
+	check_variable = { lty_cooldown_1 = 0 }
+}
+
+lty_can_remove_1 = {
+	lty_can_pay = yes
+	check_variable = { lty_slot_1_id > 0 }
+}
+
+lty_free_2 = {
+	check_variable = { lty_slot_2_id = 0 }
+	check_variable = { lty_cooldown_2 = 0 }
+}
+
+lty_can_remove_2 = {
+	lty_can_pay = yes
+	check_variable = { lty_slot_2_id > 0 }
+}
+
+lty_free_3 = {
+	check_variable = { lty_slot_3_id = 0 }
+	check_variable = { lty_cooldown_3 = 0 }
+}
+
+lty_can_remove_3 = {
+	lty_can_pay = yes
+	check_variable = { lty_slot_3_id > 0 }
+}
+
+lty_active_v4 = {
+	OR = { check_variable = { lty_slot_1_id = 1 } check_variable = { lty_slot_2_id = 1 } check_variable = { lty_slot_3_id = 1 } }
+}
+
+lty_can_hire_v4 = {
+	lty_can_pay = yes
+	NOT = { lty_active_v4 = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_yuming = {
+	OR = { check_variable = { lty_slot_1_id = 2 } check_variable = { lty_slot_2_id = 2 } check_variable = { lty_slot_3_id = 2 } }
+}
+
+lty_can_hire_yuming = {
+	lty_can_pay = yes
+	NOT = { lty_active_yuming = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_v4j = {
+	OR = { check_variable = { lty_slot_1_id = 3 } check_variable = { lty_slot_2_id = 3 } check_variable = { lty_slot_3_id = 3 } }
+}
+
+lty_can_hire_v4j = {
+	lty_can_pay = yes
+	NOT = { lty_active_v4j = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_shiguang = {
+	OR = { check_variable = { lty_slot_1_id = 4 } check_variable = { lty_slot_2_id = 4 } check_variable = { lty_slot_3_id = 4 } }
+}
+
+lty_can_hire_shiguang = {
+	lty_can_pay = yes
+	NOT = { lty_active_shiguang = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_eshifu = {
+	OR = { check_variable = { lty_slot_1_id = 5 } check_variable = { lty_slot_2_id = 5 } check_variable = { lty_slot_3_id = 5 } }
+}
+
+lty_can_hire_eshifu = {
+	lty_can_pay = yes
+	NOT = { lty_active_eshifu = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_sanyueyu = {
+	OR = { check_variable = { lty_slot_1_id = 6 } check_variable = { lty_slot_2_id = 6 } check_variable = { lty_slot_3_id = 6 } }
+}
+
+lty_can_hire_sanyueyu = {
+	lty_can_pay = yes
+	NOT = { lty_active_sanyueyu = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_ai = {
+	OR = { check_variable = { lty_slot_1_id = 7 } check_variable = { lty_slot_2_id = 7 } check_variable = { lty_slot_3_id = 7 } }
+}
+
+lty_can_hire_ai = {
+	lty_can_pay = yes
+	NOT = { lty_active_ai = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_yehangxing = {
+	OR = { check_variable = { lty_slot_1_id = 8 } check_variable = { lty_slot_2_id = 8 } check_variable = { lty_slot_3_id = 8 } }
+}
+
+lty_can_hire_yehangxing = {
+	lty_can_pay = yes
+	NOT = { lty_active_yehangxing = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_rock = {
+	OR = { check_variable = { lty_slot_1_id = 9 } check_variable = { lty_slot_2_id = 9 } check_variable = { lty_slot_3_id = 9 } }
+}
+
+lty_can_hire_rock = {
+	lty_can_pay = yes
+	NOT = { lty_active_rock = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_quanyu = {
+	OR = { check_variable = { lty_slot_1_id = 10 } check_variable = { lty_slot_2_id = 10 } check_variable = { lty_slot_3_id = 10 } }
+}
+
+lty_can_hire_quanyu = {
+	lty_can_pay = yes
+	NOT = { lty_active_quanyu = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_potianguang = {
+	OR = { check_variable = { lty_slot_1_id = 11 } check_variable = { lty_slot_2_id = 11 } check_variable = { lty_slot_3_id = 11 } }
+}
+
+lty_can_hire_potianguang = {
+	lty_can_pay = yes
+	NOT = { lty_active_potianguang = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_active_sailor = {
+	OR = { check_variable = { lty_slot_1_id = 12 } check_variable = { lty_slot_2_id = 12 } check_variable = { lty_slot_3_id = 12 } }
+}
+
+lty_can_hire_sailor = {
+	lty_can_pay = yes
+	NOT = { lty_active_sailor = yes }
+	OR = { lty_free_1 = yes lty_free_2 = yes lty_free_3 = yes }
+}
+
+lty_can_start_finale = {
+	AND = { is_ai = no check_variable = { lty_t4_count > 1 } check_variable = { lty_next_finale = 0 } NOT = { has_country_flag = lty_done_finale_a } NOT = { has_country_flag = lty_done_finale_b } }
+}
+
+lty_selected_sg_t1a = {
+	OR = { check_variable = { lty_next_shiguang = 15 } has_country_flag = lty_done_sg_t1a has_country_flag = lty_route_shiguang_a }
+}
+
+lty_selected_sg_t1b = {
+	OR = { check_variable = { lty_next_shiguang = 18 } has_country_flag = lty_done_sg_t1b has_country_flag = lty_route_shiguang_b }
+}
+
+lty_selected_sg_t2a = {
+	OR = { check_variable = { lty_next_shiguang = 16 } has_country_flag = lty_done_sg_t2a has_country_flag = lty_route_shiguang_t2_a }
+}
+
+lty_selected_sg_t2b = {
+	OR = { check_variable = { lty_next_shiguang = 19 } has_country_flag = lty_done_sg_t2b has_country_flag = lty_route_shiguang_t2_b }
+}
+
+lty_selected_sg_t3a = {
+	OR = { check_variable = { lty_next_shiguang = 17 } has_country_flag = lty_done_sg_t3a has_country_flag = lty_route_shiguang_t3_a }
+}
+
+lty_selected_sg_t3b = {
+	OR = { check_variable = { lty_next_shiguang = 20 } has_country_flag = lty_done_sg_t3b has_country_flag = lty_route_shiguang_t3_b }
+}
+
+lty_shiguang_black = {
+	OR = { lty_selected_sg_t3b = yes AND = { NOT = { lty_selected_sg_t3a = yes } OR = { lty_selected_sg_t2b = yes AND = { NOT = { lty_selected_sg_t2a = yes } lty_selected_sg_t1b = yes } } } }
+}

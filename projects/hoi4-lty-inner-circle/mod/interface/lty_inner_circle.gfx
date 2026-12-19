@@ -1,0 +1,632 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_lty_focus_ai_t1"
+		texturefile = "gfx/interface/lty/focuses/ai_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ai_t2"
+		texturefile = "gfx/interface/lty/focuses/ai_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ai_t3"
+		texturefile = "gfx/interface/lty/focuses/ai_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_i1"
+		texturefile = "gfx/interface/lty/focuses/end_i1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_i2"
+		texturefile = "gfx/interface/lty/focuses/end_i2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_m1"
+		texturefile = "gfx/interface/lty/focuses/end_m1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_m2"
+		texturefile = "gfx/interface/lty/focuses/end_m2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_p1"
+		texturefile = "gfx/interface/lty/focuses/end_p1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_p2"
+		texturefile = "gfx/interface/lty/focuses/end_p2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_s1"
+		texturefile = "gfx/interface/lty/focuses/end_s1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_end_s2"
+		texturefile = "gfx/interface/lty/focuses/end_s2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_es_t1"
+		texturefile = "gfx/interface/lty/focuses/es_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_es_t2"
+		texturefile = "gfx/interface/lty/focuses/es_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_es_t3"
+		texturefile = "gfx/interface/lty/focuses/es_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_finale_a"
+		texturefile = "gfx/interface/lty/focuses/finale_a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_finale_b"
+		texturefile = "gfx/interface/lty/focuses/finale_b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_pt_t1"
+		texturefile = "gfx/interface/lty/focuses/pt_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_pt_t2"
+		texturefile = "gfx/interface/lty/focuses/pt_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_pt_t3"
+		texturefile = "gfx/interface/lty/focuses/pt_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_qy_t1"
+		texturefile = "gfx/interface/lty/focuses/qy_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_qy_t2"
+		texturefile = "gfx/interface/lty/focuses/qy_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_qy_t3"
+		texturefile = "gfx/interface/lty/focuses/qy_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_rk_t1"
+		texturefile = "gfx/interface/lty/focuses/rk_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_rk_t2"
+		texturefile = "gfx/interface/lty/focuses/rk_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_rk_t3"
+		texturefile = "gfx/interface/lty/focuses/rk_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sg_t1a"
+		texturefile = "gfx/interface/lty/focuses/sg_t1a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sg_t1b"
+		texturefile = "gfx/interface/lty/focuses/sg_t1b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sg_t2a"
+		texturefile = "gfx/interface/lty/focuses/sg_t2a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sg_t2b"
+		texturefile = "gfx/interface/lty/focuses/sg_t2b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sg_t3a"
+		texturefile = "gfx/interface/lty/focuses/sg_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sg_t3b"
+		texturefile = "gfx/interface/lty/focuses/sg_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sl_t1"
+		texturefile = "gfx/interface/lty/focuses/sl_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sl_t2"
+		texturefile = "gfx/interface/lty/focuses/sl_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sl_t3a"
+		texturefile = "gfx/interface/lty/focuses/sl_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sl_t3b"
+		texturefile = "gfx/interface/lty/focuses/sl_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sy_t1"
+		texturefile = "gfx/interface/lty/focuses/sy_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sy_t2"
+		texturefile = "gfx/interface/lty/focuses/sy_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_sy_t3"
+		texturefile = "gfx/interface/lty/focuses/sy_t3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_v4_t1"
+		texturefile = "gfx/interface/lty/focuses/v4_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_v4_t2a"
+		texturefile = "gfx/interface/lty/focuses/v4_t2a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_v4_t2b"
+		texturefile = "gfx/interface/lty/focuses/v4_t2b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_v4_t3a"
+		texturefile = "gfx/interface/lty/focuses/v4_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_v4_t3b"
+		texturefile = "gfx/interface/lty/focuses/v4_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_vj_t1"
+		texturefile = "gfx/interface/lty/focuses/vj_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_vj_t2"
+		texturefile = "gfx/interface/lty/focuses/vj_t2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_vj_t3a"
+		texturefile = "gfx/interface/lty/focuses/vj_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_vj_t3b"
+		texturefile = "gfx/interface/lty/focuses/vj_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_yh_t1"
+		texturefile = "gfx/interface/lty/focuses/yh_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_yh_t2a"
+		texturefile = "gfx/interface/lty/focuses/yh_t2a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_yh_t2b"
+		texturefile = "gfx/interface/lty/focuses/yh_t2b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_yh_t3a"
+		texturefile = "gfx/interface/lty/focuses/yh_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_yh_t3b"
+		texturefile = "gfx/interface/lty/focuses/yh_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ym_t1"
+		texturefile = "gfx/interface/lty/focuses/ym_t1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ym_t2a"
+		texturefile = "gfx/interface/lty/focuses/ym_t2a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ym_t2b"
+		texturefile = "gfx/interface/lty/focuses/ym_t2b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ym_t3a"
+		texturefile = "gfx/interface/lty/focuses/ym_t3a.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_focus_ym_t3b"
+		texturefile = "gfx/interface/lty/focuses/ym_t3b.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_ai"
+		texturefile = "gfx/interface/lty/medals/ai.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_eshifu"
+		texturefile = "gfx/interface/lty/medals/eshifu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_potianguang"
+		texturefile = "gfx/interface/lty/medals/potianguang.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_quanyu"
+		texturefile = "gfx/interface/lty/medals/quanyu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_rock_black"
+		texturefile = "gfx/interface/lty/medals/rock_black.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_rock_pink"
+		texturefile = "gfx/interface/lty/medals/rock_pink.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_rock_purple"
+		texturefile = "gfx/interface/lty/medals/rock_purple.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_sailor"
+		texturefile = "gfx/interface/lty/medals/sailor.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_sanyueyu"
+		texturefile = "gfx/interface/lty/medals/sanyueyu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_shiguang_black"
+		texturefile = "gfx/interface/lty/medals/shiguang_black.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_shiguang_white"
+		texturefile = "gfx/interface/lty/medals/shiguang_white.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_v4"
+		texturefile = "gfx/interface/lty/medals/v4.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_v4j"
+		texturefile = "gfx/interface/lty/medals/v4j.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_yehangxing"
+		texturefile = "gfx/interface/lty/medals/yehangxing.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_medal_yuming"
+		texturefile = "gfx/interface/lty/medals/yuming.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_ai"
+		texturefile = "gfx/interface/lty/portraits/ai.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_eshifu"
+		texturefile = "gfx/interface/lty/portraits/eshifu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_potianguang"
+		texturefile = "gfx/interface/lty/portraits/potianguang.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_quanyu"
+		texturefile = "gfx/interface/lty/portraits/quanyu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_rock_black"
+		texturefile = "gfx/interface/lty/portraits/rock_black.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_rock_pink"
+		texturefile = "gfx/interface/lty/portraits/rock_pink.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_rock_purple"
+		texturefile = "gfx/interface/lty/portraits/rock_purple.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_sailor"
+		texturefile = "gfx/interface/lty/portraits/sailor.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_sanyueyu"
+		texturefile = "gfx/interface/lty/portraits/sanyueyu.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_shiguang_black"
+		texturefile = "gfx/interface/lty/portraits/shiguang_black.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_shiguang_white"
+		texturefile = "gfx/interface/lty/portraits/shiguang_white.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_v4"
+		texturefile = "gfx/interface/lty/portraits/v4.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_v4j"
+		texturefile = "gfx/interface/lty/portraits/v4j.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_yehangxing"
+		texturefile = "gfx/interface/lty/portraits/yehangxing.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_yuebingchuan"
+		texturefile = "gfx/interface/lty/portraits/yuebingchuan.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_portrait_yuming"
+		texturefile = "gfx/interface/lty/portraits/yuming.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_finale"
+		texturefile = "gfx/interface/lty/spirits/finale.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_slot_1"
+		texturefile = "gfx/interface/lty/spirits/slot_1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_slot_2"
+		texturefile = "gfx/interface/lty/spirits/slot_2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_idea_lty_slot_3"
+		texturefile = "gfx/interface/lty/spirits/slot_3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_active_148"
+		texturefile = "gfx/interface/lty/ui/active_148.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_active_170"
+		texturefile = "gfx/interface/lty/ui/active_170.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_active_216"
+		texturefile = "gfx/interface/lty/ui/active_216.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_active_224"
+		texturefile = "gfx/interface/lty/ui/active_224.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_active_288"
+		texturefile = "gfx/interface/lty/ui/active_288.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_active_ring"
+		texturefile = "gfx/interface/lty/ui/active_ring.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_board"
+		texturefile = "gfx/interface/lty/ui/board.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_choice_marker"
+		texturefile = "gfx/interface/lty/ui/choice_marker.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_close"
+		texturefile = "gfx/interface/lty/ui/close.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_dismiss"
+		texturefile = "gfx/interface/lty/ui/dismiss.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_done_148"
+		texturefile = "gfx/interface/lty/ui/done_148.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_done_170"
+		texturefile = "gfx/interface/lty/ui/done_170.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_done_216"
+		texturefile = "gfx/interface/lty/ui/done_216.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_done_224"
+		texturefile = "gfx/interface/lty/ui/done_224.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_done_288"
+		texturefile = "gfx/interface/lty/ui/done_288.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_done_ring"
+		texturefile = "gfx/interface/lty/ui/done_ring.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_empty"
+		texturefile = "gfx/interface/lty/ui/empty.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_hit"
+		texturefile = "gfx/interface/lty/ui/hit.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_links_1"
+		texturefile = "gfx/interface/lty/ui/links_1.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_links_2"
+		texturefile = "gfx/interface/lty/ui/links_2.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_links_3"
+		texturefile = "gfx/interface/lty/ui/links_3.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_links_4"
+		texturefile = "gfx/interface/lty/ui/links_4.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_locked_148"
+		texturefile = "gfx/interface/lty/ui/locked_148.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_locked_170"
+		texturefile = "gfx/interface/lty/ui/locked_170.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_locked_216"
+		texturefile = "gfx/interface/lty/ui/locked_216.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_locked_224"
+		texturefile = "gfx/interface/lty/ui/locked_224.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_locked_288"
+		texturefile = "gfx/interface/lty/ui/locked_288.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_open"
+		texturefile = "gfx/interface/lty/ui/open.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_pick_finale"
+		texturefile = "gfx/interface/lty/ui/pick_finale.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_progress"
+		texturefile = "gfx/interface/lty/ui/progress.tga"
+		noOfFrames = 31
+	}
+	spriteType = {
+		name = "GFX_lty_ui_ready_288"
+		texturefile = "gfx/interface/lty/ui/ready_288.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_ready_ring"
+		texturefile = "gfx/interface/lty/ui/ready_ring.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_tab"
+		texturefile = "gfx/interface/lty/ui/tab.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_tab_on"
+		texturefile = "gfx/interface/lty/ui/tab_on.tga"
+		noOfFrames = 1
+	}
+}

@@ -1,0 +1,47 @@
+lty_inner_circle_portal = {
+	icon = lty_portal
+	priority = 100
+	visible_when_empty = yes
+	scripted_gui = lty_decision_portal_ui
+	visible = {
+		is_ai = no
+	}
+}
+
+lty_airwaves = {
+	icon = generic_propaganda
+	visible = {
+		is_ai = no
+		OR = {
+			has_country_flag = lty_public_relief_unlocked
+			has_country_flag = lty_cultural_offensive_unlocked
+		}
+	}
+}
+
+lty_yuming_governance = {
+	icon = lty_ym_governance
+	priority = 12
+	visible = {
+		is_ai = no
+		OR = {
+			has_country_flag = lty_done_ym_t2a
+			has_country_flag = lty_done_ym_t3a
+			has_country_flag = lty_done_ym_t2b
+			has_country_flag = lty_done_ym_t3b
+		}
+	}
+}
+
+lty_rock_subversion = {
+	icon = lty_rk_subversion
+	priority = 11
+	visible = {
+		is_ai = no
+		NOT = { has_dlc = "La Resistance" }
+		OR = {
+			has_country_flag = lty_done_rk_t2
+			has_country_flag = lty_done_rk_t3
+		}
+	}
+}

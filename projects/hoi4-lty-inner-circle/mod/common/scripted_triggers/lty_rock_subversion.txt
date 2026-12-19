@@ -1,0 +1,121 @@
+# Evaluated in the target foreign country scope (THIS = target, ROOT = player sponsor).
+
+lty_rock_valid_subversion_target = {
+	is_ai = yes
+	exists = yes
+	NOT = { is_subject_of = ROOT }
+	has_civil_war = no
+	NOT = { tag = ROOT }
+	NOT = { is_in_faction_with = ROOT }
+	NOT = { has_government = ROOT }
+}
+
+lty_rock_target_ideology_at_least_20 = {
+	OR = {
+		AND = {
+			ROOT = { has_government = communism }
+			communism > 0.2
+		}
+		AND = {
+			ROOT = { has_government = democratic }
+			democratic > 0.2
+		}
+		AND = {
+			ROOT = { has_government = fascism }
+			fascism > 0.2
+		}
+		AND = {
+			ROOT = { has_government = neutrality }
+			neutrality > 0.2
+		}
+	}
+}
+
+lty_rock_target_ideology_at_least_30 = {
+	OR = {
+		AND = {
+			ROOT = { has_government = communism }
+			communism > 0.3
+		}
+		AND = {
+			ROOT = { has_government = democratic }
+			democratic > 0.3
+		}
+		AND = {
+			ROOT = { has_government = fascism }
+			fascism > 0.3
+		}
+		AND = {
+			ROOT = { has_government = neutrality }
+			neutrality > 0.3
+		}
+	}
+}
+
+lty_rock_target_ideology_at_least_45 = {
+	OR = {
+		AND = {
+			ROOT = { has_government = communism }
+			communism > 0.45
+		}
+		AND = {
+			ROOT = { has_government = democratic }
+			democratic > 0.45
+		}
+		AND = {
+			ROOT = { has_government = fascism }
+			fascism > 0.45
+		}
+		AND = {
+			ROOT = { has_government = neutrality }
+			neutrality > 0.45
+		}
+	}
+}
+
+lty_rock_reachable_target = {
+	OR = {
+		is_neighbor_of = ROOT
+		is_major = yes
+		has_war_with = ROOT
+		has_country_flag = lty_rock_infiltrated
+	}
+}
+
+# Evaluated on an infiltrated country when checking peaceful regime flip into a puppet.
+lty_rock_peaceful_flip_ready = {
+	is_ai = yes
+	exists = yes
+	has_civil_war = no
+	has_country_flag = lty_rock_infiltrated
+	has_variable = lty_rock_infiltrator
+	NOT = { has_country_flag = lty_rock_cw_loyalist }
+	NOT = { is_subject_of = var:lty_rock_infiltrator }
+	var:lty_rock_infiltrator = {
+		exists = yes
+		is_ai = no
+		NOT = { has_war_with = PREV }
+	}
+	OR = {
+		AND = {
+			has_country_flag = lty_rock_pushed_communism
+			has_government = communism
+			var:lty_rock_infiltrator = { has_government = communism }
+		}
+		AND = {
+			has_country_flag = lty_rock_pushed_democratic
+			has_government = democratic
+			var:lty_rock_infiltrator = { has_government = democratic }
+		}
+		AND = {
+			has_country_flag = lty_rock_pushed_fascism
+			has_government = fascism
+			var:lty_rock_infiltrator = { has_government = fascism }
+		}
+		AND = {
+			has_country_flag = lty_rock_pushed_neutrality
+			has_government = neutrality
+			var:lty_rock_infiltrator = { has_government = neutrality }
+		}
+	}
+}

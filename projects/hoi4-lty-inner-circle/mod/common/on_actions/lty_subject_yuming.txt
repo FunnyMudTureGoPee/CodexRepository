@@ -1,0 +1,96 @@
+on_actions = {
+	# ROOT is the new subject, FROM is its overlord.
+
+	on_puppet = {
+		effect = {
+			if = {
+				limit = { OR = { FROM = { is_ai = no } lty_yuming_treaty_recipient = yes } }
+				lty_refresh_yuming_subject = yes
+			}
+		}
+	}
+
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = { OR = { FROM = { is_ai = no } lty_yuming_treaty_recipient = yes } }
+				lty_refresh_yuming_subject = yes
+			}
+		}
+	}
+
+	on_subject_autonomy_level_change = {
+		effect = {
+			if = {
+				limit = { OR = { FROM = { is_ai = no } lty_yuming_treaty_recipient = yes } }
+				lty_refresh_yuming_subject = yes
+			}
+		}
+	}
+
+	# ROOT is the former subject, FROM is its former overlord.
+
+	on_subject_free = {
+		effect = {
+			if = {
+				limit = { OR = { FROM = { is_ai = no } lty_yuming_treaty_recipient = yes has_country_flag = lty_yuming_enrolled_t2b has_country_flag = lty_yuming_enrolled_t3b } }
+				if = {
+					limit = { is_subject = yes NOT = { is_subject_of = FROM } }
+					lty_clear_yuming_treaties = yes
+				}
+				else = {
+					lty_clear_yuming_treaties = yes
+				}
+			}
+		}
+	}
+
+	on_release_as_free = {
+		effect = {
+			if = {
+				limit = { OR = { FROM = { is_ai = no } lty_yuming_treaty_recipient = yes has_country_flag = lty_yuming_enrolled_t2b has_country_flag = lty_yuming_enrolled_t3b } }
+				lty_clear_yuming_treaties = yes
+			}
+		}
+	}
+
+	on_subject_annexed = {
+		effect = {
+			if = {
+				limit = { OR = { FROM = { is_ai = no } lty_yuming_treaty_recipient = yes has_country_flag = lty_yuming_enrolled_t2b has_country_flag = lty_yuming_enrolled_t3b } }
+				lty_clear_yuming_treaties = yes
+			}
+		}
+	}
+
+	on_peaceconference_ended = {
+		effect = {
+			if = {
+				limit = { is_ai = no lty_yuming_treaty_sponsor = yes }
+				lty_sync_yuming_subjects = yes
+			}
+		}
+	}
+
+	on_daily = {
+		effect = {
+			if = {
+				limit = { is_ai = no lty_yuming_treaty_sponsor = yes }
+				lty_sync_yuming_subjects = yes
+			}
+			if = {
+				limit = { lty_yuming_treaty_recipient = yes NOT = { lty_yuming_treaty_relationship = yes } }
+				lty_clear_yuming_treaties = yes
+			}
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { OR = { AND = { is_ai = no is_subject = yes } lty_yuming_treaty_recipient = yes } }
+				lty_refresh_yuming_subject = yes
+			}
+		}
+	}
+}

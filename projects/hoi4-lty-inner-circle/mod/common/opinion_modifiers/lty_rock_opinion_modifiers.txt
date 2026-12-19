@@ -1,0 +1,12 @@
+opinion_modifiers = {
+	lty_rock_revolution_patron = {
+		value = 75
+		months = 60
+	}
+
+	lty_rock_subversion_hostility = {
+		value = -40
+		months = 36
+		decay = 1
+	}
+}

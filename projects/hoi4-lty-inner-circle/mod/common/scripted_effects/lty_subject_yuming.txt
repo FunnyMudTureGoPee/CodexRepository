@@ -1,27 +1,11 @@
 lty_clear_yuming_treaties = {
 	if = {
-		limit = { has_idea = lty_subject_yuming_t2b_hard }
-		remove_ideas = lty_subject_yuming_t2b_hard
-	}
-	if = {
 		limit = { has_idea = lty_subject_yuming_t2b_normal }
 		remove_ideas = lty_subject_yuming_t2b_normal
 	}
 	if = {
-		limit = { has_idea = lty_subject_yuming_t2b_relaxed }
-		remove_ideas = lty_subject_yuming_t2b_relaxed
-	}
-	if = {
-		limit = { has_idea = lty_subject_yuming_t3b_hard }
-		remove_ideas = lty_subject_yuming_t3b_hard
-	}
-	if = {
 		limit = { has_idea = lty_subject_yuming_t3b_normal }
 		remove_ideas = lty_subject_yuming_t3b_normal
-	}
-	if = {
-		limit = { has_idea = lty_subject_yuming_t3b_relaxed }
-		remove_ideas = lty_subject_yuming_t3b_relaxed
 	}
 	clr_country_flag = lty_yuming_enrolled_t2b
 	clr_country_flag = lty_yuming_enrolled_t3b
@@ -32,17 +16,7 @@ lty_apply_yuming_t2b_spirit = {
 		lty_clear_yuming_treaties = yes
 		set_country_flag = lty_yuming_enrolled_t2b
 	}
-	if = {
-		limit = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE } }
-		add_ideas = lty_subject_yuming_t2b_hard
-	}
-	else_if = {
-		limit = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED } }
-		add_ideas = lty_subject_yuming_t2b_relaxed
-	}
-	else = {
-		add_ideas = lty_subject_yuming_t2b_normal
-	}
+	add_ideas = lty_subject_yuming_t2b_normal
 }
 
 lty_apply_yuming_t3b_spirit = {
@@ -50,44 +24,18 @@ lty_apply_yuming_t3b_spirit = {
 		lty_clear_yuming_treaties = yes
 		set_country_flag = lty_yuming_enrolled_t3b
 	}
-	if = {
-		limit = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = HARDCORE } }
-		add_ideas = lty_subject_yuming_t3b_hard
-	}
-	else_if = {
-		limit = { has_game_rule = { rule = LTY_INNER_CIRCLE_BALANCE option = RELAXED } }
-		add_ideas = lty_subject_yuming_t3b_relaxed
-	}
-	else = {
-		add_ideas = lty_subject_yuming_t3b_normal
-	}
+	add_ideas = lty_subject_yuming_t3b_normal
 }
 
 lty_refresh_yuming_subject = {
 	# Remove invalid spirits if subject broke free or overlord no longer qualifies.
 	if = {
-		limit = { has_idea = lty_subject_yuming_t2b_hard NOT = { lty_subject_yuming_t2b_hard_valid = yes } }
-		remove_ideas = lty_subject_yuming_t2b_hard
-	}
-	if = {
 		limit = { has_idea = lty_subject_yuming_t2b_normal NOT = { lty_subject_yuming_t2b_normal_valid = yes } }
 		remove_ideas = lty_subject_yuming_t2b_normal
 	}
 	if = {
-		limit = { has_idea = lty_subject_yuming_t2b_relaxed NOT = { lty_subject_yuming_t2b_relaxed_valid = yes } }
-		remove_ideas = lty_subject_yuming_t2b_relaxed
-	}
-	if = {
-		limit = { has_idea = lty_subject_yuming_t3b_hard NOT = { lty_subject_yuming_t3b_hard_valid = yes } }
-		remove_ideas = lty_subject_yuming_t3b_hard
-	}
-	if = {
 		limit = { has_idea = lty_subject_yuming_t3b_normal NOT = { lty_subject_yuming_t3b_normal_valid = yes } }
 		remove_ideas = lty_subject_yuming_t3b_normal
-	}
-	if = {
-		limit = { has_idea = lty_subject_yuming_t3b_relaxed NOT = { lty_subject_yuming_t3b_relaxed_valid = yes } }
-		remove_ideas = lty_subject_yuming_t3b_relaxed
 	}
 	if = {
 		limit = { NOT = { lty_yuming_treaty_relationship = yes } }

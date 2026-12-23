@@ -1,0 +1,28 @@
+lty_all_dm_out_of_sync = {
+	OR = {
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_v4 NOT = { has_dynamic_modifier = { modifier = lty_dm_m_v4 } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_v4 } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_v4 } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_yuming NOT = { has_dynamic_modifier = { modifier = lty_dm_m_yuming } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_yuming } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_yuming } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_v4j NOT = { has_dynamic_modifier = { modifier = lty_dm_m_v4j } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_v4j } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_v4j } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_shiguang NOT = { has_dynamic_modifier = { modifier = lty_dm_m_shiguang } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_shiguang } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_shiguang } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_eshifu NOT = { has_dynamic_modifier = { modifier = lty_dm_m_eshifu } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_eshifu } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_eshifu } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_sanyueyu NOT = { has_dynamic_modifier = { modifier = lty_dm_m_sanyueyu } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_sanyueyu } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_sanyueyu } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_ai NOT = { has_dynamic_modifier = { modifier = lty_dm_m_ai } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_ai } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_ai } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_yehangxing NOT = { has_dynamic_modifier = { modifier = lty_dm_m_yehangxing } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_yehangxing } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_yehangxing } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_rock NOT = { has_dynamic_modifier = { modifier = lty_dm_m_rock } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_rock } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_rock } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_quanyu NOT = { has_dynamic_modifier = { modifier = lty_dm_m_quanyu } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_quanyu } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_quanyu } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_potianguang NOT = { has_dynamic_modifier = { modifier = lty_dm_m_potianguang } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_potianguang } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_potianguang } } }
+		AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_sailor NOT = { has_dynamic_modifier = { modifier = lty_dm_m_sailor } } }
+		AND = { has_dynamic_modifier = { modifier = lty_dm_m_sailor } NOT = { AND = { lty_is_all_seats_mode = yes has_country_flag = lty_all_active_sailor } } }
+	}
+}

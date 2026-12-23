@@ -23,7 +23,7 @@ guiTypes = {
 			font = "hoi_16mbs"
 			text = "lty_gui_ltyrate"
 			format = left
-			maxWidth = 220
+			maxWidth = 320
 			maxHeight = 24
 			alwaystransparent = yes
 		}
@@ -224,9 +224,454 @@ guiTypes = {
 			maxHeight = 24
 			alwaystransparent = yes
 		}
+		iconType = {
+			name = "lty_all_header_bg"
+			position = { x = 14 y = 35 }
+			spriteType = "GFX_lty_ui_header_all_12"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_v4_art"
+			position = { x = 18 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_v4_shade"
+			position = { x = 16 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_v4_on"
+			position = { x = 16 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_v4_status"
+			position = { x = 18 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_v4"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_v4_btn"
+			position = { x = 16 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_v4_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_yuming_art"
+			position = { x = 103 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_yuming_shade"
+			position = { x = 101 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_yuming_on"
+			position = { x = 101 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_yuming_status"
+			position = { x = 103 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_yuming"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_yuming_btn"
+			position = { x = 101 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_yuming_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_v4j_art"
+			position = { x = 188 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_v4j_shade"
+			position = { x = 186 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_v4j_on"
+			position = { x = 186 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_v4j_status"
+			position = { x = 188 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_v4j"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_v4j_btn"
+			position = { x = 186 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_v4j_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_shiguang_art"
+			position = { x = 271 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_shiguang_shade"
+			position = { x = 269 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_shiguang_on"
+			position = { x = 269 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_shiguang_status"
+			position = { x = 271 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_shiguang"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_shiguang_btn"
+			position = { x = 269 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_shiguang_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_eshifu_art"
+			position = { x = 356 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_eshifu_shade"
+			position = { x = 354 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_eshifu_on"
+			position = { x = 354 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_eshifu_status"
+			position = { x = 356 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_eshifu"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_eshifu_btn"
+			position = { x = 354 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_eshifu_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_sanyueyu_art"
+			position = { x = 441 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_sanyueyu_shade"
+			position = { x = 439 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_sanyueyu_on"
+			position = { x = 439 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_sanyueyu_status"
+			position = { x = 441 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_sanyueyu"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_sanyueyu_btn"
+			position = { x = 439 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_sanyueyu_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_ai_art"
+			position = { x = 524 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_ai_shade"
+			position = { x = 522 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_ai_on"
+			position = { x = 522 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_ai_status"
+			position = { x = 524 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_ai"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_ai_btn"
+			position = { x = 522 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_ai_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_yehangxing_art"
+			position = { x = 609 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_yehangxing_shade"
+			position = { x = 607 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_yehangxing_on"
+			position = { x = 607 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_yehangxing_status"
+			position = { x = 609 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_yehangxing"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_yehangxing_btn"
+			position = { x = 607 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_yehangxing_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_rock_art"
+			position = { x = 694 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_rock_shade"
+			position = { x = 692 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_rock_on"
+			position = { x = 692 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_rock_status"
+			position = { x = 694 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_rock"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_rock_btn"
+			position = { x = 692 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_rock_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_quanyu_art"
+			position = { x = 777 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_quanyu_shade"
+			position = { x = 775 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_quanyu_on"
+			position = { x = 775 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_quanyu_status"
+			position = { x = 777 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_quanyu"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_quanyu_btn"
+			position = { x = 775 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_quanyu_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_potianguang_art"
+			position = { x = 862 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_potianguang_shade"
+			position = { x = 860 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_potianguang_on"
+			position = { x = 860 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_potianguang_status"
+			position = { x = 862 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_potianguang"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_potianguang_btn"
+			position = { x = 860 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_potianguang_tt"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_all_card_sailor_art"
+			position = { x = 947 y = 37 }
+			spriteType = "GFX_lty_ui_empty"
+			scale = 0.485
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_sailor_shade"
+			position = { x = 945 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_shade"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_card_sailor_on"
+			position = { x = 945 y = 37 }
+			spriteType = "GFX_lty_ui_mini_card_active"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_card_sailor_status"
+			position = { x = 947 y = 118 }
+			font = "hoi_16mbs"
+			text = "lty_gui_ltyminicardstatus_sailor"
+			format = center
+			maxWidth = 76
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_all_card_sailor_btn"
+			position = { x = 945 y = 37 }
+			quadTextureSprite = "GFX_lty_ui_mini_card_hit"
+			pdx_tooltip = "lty_member_sailor_tt"
+			clicksound = click_default
+		}
 		buttonType = {
 			name = "lty_tab_1_button"
 			position = { x = 16 y = 124 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_share"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "lty_all_tab_1_button"
+			position = { x = 16 y = 144 }
 			quadTextureSprite = "GFX_lty_ui_tab"
 			pdx_tooltip = "lty_share"
 			clicksound = click_default
@@ -237,9 +682,25 @@ guiTypes = {
 			spriteType = "GFX_lty_ui_tab_on"
 			alwaystransparent = yes
 		}
+		iconType = {
+			name = "lty_all_tab_1_light"
+			position = { x = 16 y = 144 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
 		instantTextBoxType = {
 			name = "lty_tab_1_label"
 			position = { x = 16 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_1"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_tab_1_label"
+			position = { x = 16 y = 150 }
 			font = "hoi_18mbs"
 			text = "lty_tab_1"
 			format = center
@@ -260,15 +721,38 @@ guiTypes = {
 			pdx_tooltip = "lty_strike"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_tab_2_button"
+			position = { x = 269 y = 144 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_strike"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_tab_2_light"
 			position = { x = 269 y = 124 }
 			spriteType = "GFX_lty_ui_tab_on"
 			alwaystransparent = yes
 		}
+		iconType = {
+			name = "lty_all_tab_2_light"
+			position = { x = 269 y = 144 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
 		instantTextBoxType = {
 			name = "lty_tab_2_label"
 			position = { x = 269 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_2"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_tab_2_label"
+			position = { x = 269 y = 150 }
 			font = "hoi_18mbs"
 			text = "lty_tab_2"
 			format = center
@@ -289,15 +773,38 @@ guiTypes = {
 			pdx_tooltip = "lty_share"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_tab_3_button"
+			position = { x = 522 y = 144 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_share"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_tab_3_light"
 			position = { x = 522 y = 124 }
 			spriteType = "GFX_lty_ui_tab_on"
 			alwaystransparent = yes
 		}
+		iconType = {
+			name = "lty_all_tab_3_light"
+			position = { x = 522 y = 144 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
 		instantTextBoxType = {
 			name = "lty_tab_3_label"
 			position = { x = 522 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_3"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_tab_3_label"
+			position = { x = 522 y = 150 }
 			font = "hoi_18mbs"
 			text = "lty_tab_3"
 			format = center
@@ -318,15 +825,38 @@ guiTypes = {
 			pdx_tooltip = "lty_strike"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_tab_4_button"
+			position = { x = 775 y = 144 }
+			quadTextureSprite = "GFX_lty_ui_tab"
+			pdx_tooltip = "lty_strike"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_tab_4_light"
 			position = { x = 775 y = 124 }
 			spriteType = "GFX_lty_ui_tab_on"
 			alwaystransparent = yes
 		}
+		iconType = {
+			name = "lty_all_tab_4_light"
+			position = { x = 775 y = 144 }
+			spriteType = "GFX_lty_ui_tab_on"
+			alwaystransparent = yes
+		}
 		instantTextBoxType = {
 			name = "lty_tab_4_label"
 			position = { x = 775 y = 130 }
+			font = "hoi_18mbs"
+			text = "lty_tab_4"
+			format = center
+			maxWidth = 250
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lty_all_tab_4_label"
+			position = { x = 775 y = 150 }
 			font = "hoi_18mbs"
 			text = "lty_tab_4"
 			format = center
@@ -344,6 +874,13 @@ guiTypes = {
 			name = "lty_member_v4_art"
 			position = { x = 135 y = 156 }
 			spriteType = "GFX_lty_medal_v4"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_v4_art"
+			position = { x = 145 y = 176 }
+			spriteType = "GFX_lty_medal_v4"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -381,10 +918,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_v4_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_v4_hire"
+			position = { x = 95 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_v4_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_yuming_art"
 			position = { x = 475 y = 156 }
 			spriteType = "GFX_lty_medal_yuming"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_yuming_art"
+			position = { x = 485 y = 176 }
+			spriteType = "GFX_lty_medal_yuming"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -422,10 +973,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_yuming_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_yuming_hire"
+			position = { x = 435 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_yuming_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_v4j_art"
 			position = { x = 815 y = 156 }
 			spriteType = "GFX_lty_medal_v4j"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_v4j_art"
+			position = { x = 825 y = 176 }
+			spriteType = "GFX_lty_medal_v4j"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -463,10 +1028,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_v4j_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_v4j_hire"
+			position = { x = 775 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_v4j_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_shiguang_art"
 			position = { x = 135 y = 156 }
 			spriteType = "GFX_lty_medal_shiguang_white"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_shiguang_art"
+			position = { x = 145 y = 176 }
+			spriteType = "GFX_lty_medal_shiguang_white"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -504,10 +1083,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_shiguang_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_shiguang_hire"
+			position = { x = 95 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_shiguang_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_eshifu_art"
 			position = { x = 475 y = 156 }
 			spriteType = "GFX_lty_medal_eshifu"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_eshifu_art"
+			position = { x = 485 y = 176 }
+			spriteType = "GFX_lty_medal_eshifu"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -545,10 +1138,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_eshifu_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_eshifu_hire"
+			position = { x = 435 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_eshifu_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_sanyueyu_art"
 			position = { x = 815 y = 156 }
 			spriteType = "GFX_lty_medal_sanyueyu"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_sanyueyu_art"
+			position = { x = 825 y = 176 }
+			spriteType = "GFX_lty_medal_sanyueyu"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -586,10 +1193,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_sanyueyu_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_sanyueyu_hire"
+			position = { x = 775 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_sanyueyu_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_ai_art"
 			position = { x = 135 y = 156 }
 			spriteType = "GFX_lty_medal_ai"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_ai_art"
+			position = { x = 145 y = 176 }
+			spriteType = "GFX_lty_medal_ai"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -627,10 +1248,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_ai_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_ai_hire"
+			position = { x = 95 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_ai_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_yehangxing_art"
 			position = { x = 475 y = 156 }
 			spriteType = "GFX_lty_medal_yehangxing"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_yehangxing_art"
+			position = { x = 485 y = 176 }
+			spriteType = "GFX_lty_medal_yehangxing"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -668,10 +1303,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_yehangxing_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_yehangxing_hire"
+			position = { x = 435 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_yehangxing_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_rock_art"
 			position = { x = 815 y = 156 }
 			spriteType = "GFX_lty_medal_rock_pink"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_rock_art"
+			position = { x = 825 y = 176 }
+			spriteType = "GFX_lty_medal_rock_pink"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -709,10 +1358,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_rock_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_rock_hire"
+			position = { x = 775 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_rock_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_quanyu_art"
 			position = { x = 135 y = 156 }
 			spriteType = "GFX_lty_medal_quanyu"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_quanyu_art"
+			position = { x = 145 y = 176 }
+			spriteType = "GFX_lty_medal_quanyu"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -750,10 +1413,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_quanyu_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_quanyu_hire"
+			position = { x = 95 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_quanyu_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_potianguang_art"
 			position = { x = 475 y = 156 }
 			spriteType = "GFX_lty_medal_potianguang"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_potianguang_art"
+			position = { x = 485 y = 176 }
+			spriteType = "GFX_lty_medal_potianguang"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -791,10 +1468,24 @@ guiTypes = {
 			pdx_tooltip = "lty_member_potianguang_tt"
 			clicksound = click_default
 		}
+		buttonType = {
+			name = "lty_all_badge_potianguang_hire"
+			position = { x = 435 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
+			pdx_tooltip = "lty_member_potianguang_tt"
+			clicksound = click_default
+		}
 		iconType = {
 			name = "lty_member_sailor_art"
 			position = { x = 815 y = 156 }
 			spriteType = "GFX_lty_medal_sailor"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_all_badge_sailor_art"
+			position = { x = 825 y = 176 }
+			spriteType = "GFX_lty_medal_sailor"
+			scale = 0.78
 			alwaystransparent = yes
 		}
 		iconType = {
@@ -829,6 +1520,13 @@ guiTypes = {
 			name = "lty_member_sailor_hire"
 			position = { x = 775 y = 156 }
 			quadTextureSprite = "GFX_lty_ui_hit"
+			pdx_tooltip = "lty_member_sailor_tt"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "lty_all_badge_sailor_hire"
+			position = { x = 775 y = 176 }
+			quadTextureSprite = "GFX_lty_ui_all_badge_hit"
 			pdx_tooltip = "lty_member_sailor_tt"
 			clicksound = click_default
 		}

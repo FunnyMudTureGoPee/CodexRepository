@@ -1,22 +1,16 @@
-LTY_INNER_CIRCLE_BALANCE = {
-	name = LTY_RULE_TITLE
+LTY_INNER_CIRCLE_SEAT_MODE = {
+	name = LTY_INNER_CIRCLE_SEAT_MODE
 	group = LTY_RULE_GROUP
 	default = {
-		name = STANDARD
-		text = LTY_RULE_STANDARD
-		desc = LTY_RULE_STANDARD_DESC
+		name = THREE_SEATS
+		text = LTY_SEAT_RULE_THREE
+		desc = LTY_SEAT_RULE_THREE_DESC
 		allow_achievements = no
 	}
 	option = {
-		name = HARDCORE
-		text = LTY_RULE_HARDCORE
-		desc = LTY_RULE_HARDCORE_DESC
-		allow_achievements = no
-	}
-	option = {
-		name = RELAXED
-		text = LTY_RULE_RELAXED
-		desc = LTY_RULE_RELAXED_DESC
+		name = ALL_SEATS
+		text = LTY_SEAT_RULE_ALL
+		desc = LTY_SEAT_RULE_ALL_DESC
 		allow_achievements = no
 	}
 }

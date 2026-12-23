@@ -12,28 +12,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportV4T1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_v4_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptV4T1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_v4_t1_normal_base_detail
 	}
@@ -42,28 +26,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportV4T2a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t2a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t2a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_v4_t2a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptV4T2a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t2a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t2a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_v4_t2a_normal_base_detail
 	}
@@ -72,28 +40,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportV4T3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t3a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t3a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_v4_t3a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptV4T3a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t3a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t3a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_v4_t3a_normal_base_detail
 	}
@@ -102,28 +54,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportV4T2b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t2b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t2b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_v4_t2b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptV4T2b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t2b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t2b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_v4_t2b_normal_base_detail
 	}
@@ -132,28 +68,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportV4T3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t3b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t3b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_v4_t3b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptV4T3b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_v4_t3b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_v4_t3b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_v4_t3b_normal_base_detail
 	}
@@ -162,28 +82,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportYmT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_ym_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptYmT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_ym_t1_normal_base_detail
 	}
@@ -192,28 +96,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportYmT2a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t2a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t2a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_ym_t2a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptYmT2a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t2a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t2a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_ym_t2a_normal_base_detail
 	}
@@ -222,28 +110,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportYmT3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t3a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t3a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_ym_t3a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptYmT3a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t3a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t3a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_ym_t3a_normal_base_detail
 	}
@@ -252,28 +124,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportVjT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_vj_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptVjT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_vj_t1_normal_base_detail
 	}
@@ -282,28 +138,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportVjT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_vj_t2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptVjT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_vj_t2_normal_base_detail
 	}
@@ -312,14 +152,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportVjT3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t3a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t3a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_vj_t3a_normal_base
 	}
 }
@@ -327,36 +159,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptVjT3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t3a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t3a_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_vj_t3a_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportVjT3b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_vj_t3b_hard_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t3b_hard_no_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_vj_t3b_relaxed_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t3b_relaxed_no_aat
-	}
 	text = {
 		trigger = { has_dlc = "Arms Against Tyranny" }
 		localization_key = lty_notice_vj_t3b_normal_aat
@@ -369,22 +177,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptVjT3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_vj_t3b_hard_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_vj_t3b_hard_no_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_vj_t3b_relaxed_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_vj_t3b_relaxed_no_aat_detail
-	}
-	text = {
 		trigger = { has_dlc = "Arms Against Tyranny" }
 		localization_key = lty_notice_vj_t3b_normal_aat_detail
 	}
@@ -396,28 +188,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEndP1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_p1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_p1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_end_p1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEndP1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_p1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_p1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_end_p1_normal_base_detail
 	}
@@ -426,28 +202,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEndP2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_p2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_p2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_end_p2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEndP2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_p2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_p2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_end_p2_normal_base_detail
 	}
@@ -456,28 +216,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSgT1a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t1a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t1a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sg_t1a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSgT1a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t1a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t1a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sg_t1a_normal_base_detail
 	}
@@ -486,14 +230,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportSgT2a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t2a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t2a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sg_t2a_normal_base
 	}
 }
@@ -501,36 +237,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptSgT2a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t2a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t2a_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_sg_t2a_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportSgT3a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_country_flag = lty_pending_slots_sg_t3a }
-		localization_key = lty_notice_sg_t3a_hard_pending
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t3a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_country_flag = lty_pending_slots_sg_t3a }
-		localization_key = lty_notice_sg_t3a_relaxed_pending
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t3a_relaxed_base
-	}
 	text = {
 		trigger = { has_country_flag = lty_pending_slots_sg_t3a }
 		localization_key = lty_notice_sg_t3a_normal_pending
@@ -543,22 +255,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptSgT3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_country_flag = lty_pending_slots_sg_t3a }
-		localization_key = lty_notice_sg_t3a_hard_pending_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t3a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_country_flag = lty_pending_slots_sg_t3a }
-		localization_key = lty_notice_sg_t3a_relaxed_pending_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t3a_relaxed_base_detail
-	}
-	text = {
 		trigger = { has_country_flag = lty_pending_slots_sg_t3a }
 		localization_key = lty_notice_sg_t3a_normal_pending_detail
 	}
@@ -570,28 +266,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSgT1b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t1b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t1b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sg_t1b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSgT1b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t1b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t1b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sg_t1b_normal_base_detail
 	}
@@ -600,14 +280,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportSgT2b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t2b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t2b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sg_t2b_normal_base
 	}
 }
@@ -615,36 +287,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptSgT2b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t2b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t2b_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_sg_t2b_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportSgT3b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_sg_t3b_hard_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t3b_hard_no_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_sg_t3b_relaxed_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t3b_relaxed_no_aat
-	}
 	text = {
 		trigger = { has_dlc = "Arms Against Tyranny" }
 		localization_key = lty_notice_sg_t3b_normal_aat
@@ -657,22 +305,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptSgT3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_sg_t3b_hard_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sg_t3b_hard_no_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_sg_t3b_relaxed_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sg_t3b_relaxed_no_aat_detail
-	}
-	text = {
 		trigger = { has_dlc = "Arms Against Tyranny" }
 		localization_key = lty_notice_sg_t3b_normal_aat_detail
 	}
@@ -684,28 +316,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEsT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_es_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_es_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_es_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEsT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_es_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_es_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_es_t1_normal_base_detail
 	}
@@ -714,28 +330,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEsT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_es_t2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_es_t2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_es_t2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEsT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_es_t2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_es_t2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_es_t2_normal_base_detail
 	}
@@ -744,28 +344,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEsT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_es_t3_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_es_t3_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_es_t3_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEsT3
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_es_t3_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_es_t3_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_es_t3_normal_base_detail
 	}
@@ -774,28 +358,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSyT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sy_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sy_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sy_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSyT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sy_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sy_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sy_t1_normal_base_detail
 	}
@@ -804,28 +372,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSyT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sy_t2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sy_t2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sy_t2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSyT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sy_t2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sy_t2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sy_t2_normal_base_detail
 	}
@@ -834,28 +386,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSyT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sy_t3_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sy_t3_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sy_t3_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSyT3
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sy_t3_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sy_t3_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sy_t3_normal_base_detail
 	}
@@ -864,14 +400,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportEndI1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_i1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_i1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_end_i1_normal_base
 	}
 }
@@ -879,36 +407,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptEndI1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_i1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_i1_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_end_i1_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportEndI2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_country_flag = lty_pending_slots_end_i2 }
-		localization_key = lty_notice_end_i2_hard_pending
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_i2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_country_flag = lty_pending_slots_end_i2 }
-		localization_key = lty_notice_end_i2_relaxed_pending
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_i2_relaxed_base
-	}
 	text = {
 		trigger = { has_country_flag = lty_pending_slots_end_i2 }
 		localization_key = lty_notice_end_i2_normal_pending
@@ -921,22 +425,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptEndI2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_country_flag = lty_pending_slots_end_i2 }
-		localization_key = lty_notice_end_i2_hard_pending_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_i2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_country_flag = lty_pending_slots_end_i2 }
-		localization_key = lty_notice_end_i2_relaxed_pending_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_i2_relaxed_base_detail
-	}
-	text = {
 		trigger = { has_country_flag = lty_pending_slots_end_i2 }
 		localization_key = lty_notice_end_i2_normal_pending_detail
 	}
@@ -948,14 +436,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportAiT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ai_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ai_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_ai_t1_normal_base
 	}
 }
@@ -963,44 +443,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptAiT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ai_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ai_t1_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_ai_t1_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportAiT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_air_facility } }
-		localization_key = lty_notice_ai_t2_hard_built
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_ai_t2_hard_no_site
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ai_t2_hard_no_gtd
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_air_facility } }
-		localization_key = lty_notice_ai_t2_relaxed_built
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_ai_t2_relaxed_no_site
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ai_t2_relaxed_no_gtd
-	}
 	text = {
 		trigger = { has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_air_facility } }
 		localization_key = lty_notice_ai_t2_normal_built
@@ -1017,30 +465,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptAiT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_air_facility } }
-		localization_key = lty_notice_ai_t2_hard_built_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_ai_t2_hard_no_site_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ai_t2_hard_no_gtd_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_air_facility } }
-		localization_key = lty_notice_ai_t2_relaxed_built_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_ai_t2_relaxed_no_site_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ai_t2_relaxed_no_gtd_detail
-	}
-	text = {
 		trigger = { has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_air_facility } }
 		localization_key = lty_notice_ai_t2_normal_built_detail
 	}
@@ -1056,22 +480,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportAiT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_ai_t3_hard_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ai_t3_hard_no_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_ai_t3_relaxed_aat
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ai_t3_relaxed_no_aat
-	}
-	text = {
 		trigger = { has_dlc = "Arms Against Tyranny" }
 		localization_key = lty_notice_ai_t3_normal_aat
 	}
@@ -1083,22 +491,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptAiT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_ai_t3_hard_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ai_t3_hard_no_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Arms Against Tyranny" }
-		localization_key = lty_notice_ai_t3_relaxed_aat_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ai_t3_relaxed_no_aat_detail
-	}
-	text = {
 		trigger = { has_dlc = "Arms Against Tyranny" }
 		localization_key = lty_notice_ai_t3_normal_aat_detail
 	}
@@ -1109,30 +501,6 @@ defined_text = {
 
 defined_text = {
 	name = LtyReportYhT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t1_hard_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_country_flag = lty_report_fallback_radar }
-		localization_key = lty_notice_yh_t1_hard_no_site
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t1_hard_no_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t1_relaxed_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_country_flag = lty_report_fallback_radar }
-		localization_key = lty_notice_yh_t1_relaxed_no_site
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t1_relaxed_no_lar
-	}
 	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_yh_t1_normal_lar
@@ -1149,30 +517,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptYhT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t1_hard_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_country_flag = lty_report_fallback_radar }
-		localization_key = lty_notice_yh_t1_hard_no_site_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t1_hard_no_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t1_relaxed_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_country_flag = lty_report_fallback_radar }
-		localization_key = lty_notice_yh_t1_relaxed_no_site_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t1_relaxed_no_lar_detail
-	}
-	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_yh_t1_normal_lar_detail
 	}
@@ -1188,22 +532,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportYhT2a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t2a_hard_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t2a_hard_no_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t2a_relaxed_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t2a_relaxed_no_lar
-	}
-	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_yh_t2a_normal_lar
 	}
@@ -1214,22 +542,6 @@ defined_text = {
 
 defined_text = {
 	name = LtyReceiptYhT2a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t2a_hard_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t2a_hard_no_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t2a_relaxed_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t2a_relaxed_no_lar_detail
-	}
 	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_yh_t2a_normal_lar_detail
@@ -1242,22 +554,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportYhT3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t3a_hard_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t3a_hard_no_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t3a_relaxed_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t3a_relaxed_no_lar
-	}
-	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_yh_t3a_normal_lar
 	}
@@ -1268,22 +564,6 @@ defined_text = {
 
 defined_text = {
 	name = LtyReceiptYhT3a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t3a_hard_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t3a_hard_no_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_yh_t3a_relaxed_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t3a_relaxed_no_lar_detail
-	}
 	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_yh_t3a_normal_lar_detail
@@ -1296,22 +576,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportYhT2b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_yh_t2b_hard_gtd
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t2b_hard_no_gtd
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_yh_t2b_relaxed_gtd
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t2b_relaxed_no_gtd
-	}
-	text = {
 		trigger = { has_dlc = "Gotterdammerung" }
 		localization_key = lty_notice_yh_t2b_normal_gtd
 	}
@@ -1322,22 +586,6 @@ defined_text = {
 
 defined_text = {
 	name = LtyReceiptYhT2b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_yh_t2b_hard_gtd_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t2b_hard_no_gtd_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_yh_t2b_relaxed_gtd_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t2b_relaxed_no_gtd_detail
-	}
 	text = {
 		trigger = { has_dlc = "Gotterdammerung" }
 		localization_key = lty_notice_yh_t2b_normal_gtd_detail
@@ -1350,14 +598,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportYhT3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t3b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t3b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_yh_t3b_normal_base
 	}
 }
@@ -1365,36 +605,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptYhT3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_yh_t3b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_yh_t3b_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_yh_t3b_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportRkT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t1_hard_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_rk_t1_hard_no_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t1_relaxed_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_rk_t1_relaxed_no_lar
-	}
 	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_rk_t1_normal_lar
@@ -1407,22 +623,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptRkT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t1_hard_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_rk_t1_hard_no_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t1_relaxed_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_rk_t1_relaxed_no_lar_detail
-	}
-	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_rk_t1_normal_lar_detail
 	}
@@ -1433,22 +633,6 @@ defined_text = {
 
 defined_text = {
 	name = LtyReportRkT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t2_hard_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_rk_t2_hard_no_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t2_relaxed_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_rk_t2_relaxed_no_lar
-	}
 	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_rk_t2_normal_lar
@@ -1461,22 +645,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptRkT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t2_hard_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_rk_t2_hard_no_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_rk_t2_relaxed_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_rk_t2_relaxed_no_lar_detail
-	}
-	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_rk_t2_normal_lar_detail
 	}
@@ -1488,14 +656,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportRkT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_rk_t3_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_rk_t3_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_rk_t3_normal_base
 	}
 }
@@ -1503,44 +663,12 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptRkT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_rk_t3_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_rk_t3_relaxed_base_detail
-	}
-	text = {
 		localization_key = lty_notice_rk_t3_normal_base_detail
 	}
 }
 
 defined_text = {
 	name = LtyReportEndS1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_nuclear_facility } }
-		localization_key = lty_notice_end_s1_hard_built
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_end_s1_hard_no_site
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_s1_hard_no_gtd
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_nuclear_facility } }
-		localization_key = lty_notice_end_s1_relaxed_built
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_end_s1_relaxed_no_site
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_s1_relaxed_no_gtd
-	}
 	text = {
 		trigger = { has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_nuclear_facility } }
 		localization_key = lty_notice_end_s1_normal_built
@@ -1557,30 +685,6 @@ defined_text = {
 defined_text = {
 	name = LtyReceiptEndS1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_nuclear_facility } }
-		localization_key = lty_notice_end_s1_hard_built_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_end_s1_hard_no_site_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_s1_hard_no_gtd_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_nuclear_facility } }
-		localization_key = lty_notice_end_s1_relaxed_built_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "Gotterdammerung" }
-		localization_key = lty_notice_end_s1_relaxed_no_site_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_s1_relaxed_no_gtd_detail
-	}
-	text = {
 		trigger = { has_dlc = "Gotterdammerung" NOT = { has_country_flag = lty_report_fallback_nuclear_facility } }
 		localization_key = lty_notice_end_s1_normal_built_detail
 	}
@@ -1596,22 +700,6 @@ defined_text = {
 defined_text = {
 	name = LtyReportEndS2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_end_s2_hard_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_s2_hard_no_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_end_s2_relaxed_lar
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_s2_relaxed_no_lar
-	}
-	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_end_s2_normal_lar
 	}
@@ -1622,22 +710,6 @@ defined_text = {
 
 defined_text = {
 	name = LtyReceiptEndS2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_end_s2_hard_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_s2_hard_no_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } has_dlc = "La Resistance" }
-		localization_key = lty_notice_end_s2_relaxed_lar_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_s2_relaxed_no_lar_detail
-	}
 	text = {
 		trigger = { has_dlc = "La Resistance" }
 		localization_key = lty_notice_end_s2_normal_lar_detail
@@ -1650,28 +722,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportQyT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_qy_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_qy_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_qy_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptQyT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_qy_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_qy_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_qy_t1_normal_base_detail
 	}
@@ -1680,28 +736,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportQyT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_qy_t2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_qy_t2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_qy_t2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptQyT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_qy_t2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_qy_t2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_qy_t2_normal_base_detail
 	}
@@ -1710,28 +750,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportQyT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_qy_t3_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_qy_t3_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_qy_t3_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptQyT3
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_qy_t3_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_qy_t3_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_qy_t3_normal_base_detail
 	}
@@ -1740,28 +764,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportPtT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_pt_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_pt_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_pt_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptPtT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_pt_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_pt_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_pt_t1_normal_base_detail
 	}
@@ -1770,28 +778,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportPtT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_pt_t2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_pt_t2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_pt_t2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptPtT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_pt_t2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_pt_t2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_pt_t2_normal_base_detail
 	}
@@ -1800,28 +792,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportPtT3
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_pt_t3_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_pt_t3_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_pt_t3_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptPtT3
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_pt_t3_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_pt_t3_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_pt_t3_normal_base_detail
 	}
@@ -1830,28 +806,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSlT1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sl_t1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSlT1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sl_t1_normal_base_detail
 	}
@@ -1860,28 +820,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSlT2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sl_t2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSlT2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sl_t2_normal_base_detail
 	}
@@ -1890,28 +834,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSlT3a
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t3a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t3a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sl_t3a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSlT3a
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t3a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t3a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sl_t3a_normal_base_detail
 	}
@@ -1920,28 +848,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportSlT3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t3b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t3b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_sl_t3b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptSlT3b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_sl_t3b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_sl_t3b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_sl_t3b_normal_base_detail
 	}
@@ -1950,28 +862,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEndM1
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_m1_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_m1_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_end_m1_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEndM1
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_m1_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_m1_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_end_m1_normal_base_detail
 	}
@@ -1980,28 +876,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportEndM2
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_m2_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_m2_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_end_m2_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptEndM2
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_end_m2_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_end_m2_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_end_m2_normal_base_detail
 	}
@@ -2010,28 +890,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportFinaleA
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_finale_a_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_finale_a_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_finale_a_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptFinaleA
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_finale_a_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_finale_a_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_finale_a_normal_base_detail
 	}
@@ -2040,28 +904,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportFinaleB
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_finale_b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_finale_b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_finale_b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptFinaleB
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_finale_b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_finale_b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_finale_b_normal_base_detail
 	}
@@ -2070,28 +918,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportYmT2b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t2b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t2b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_ym_t2b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptYmT2b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t2b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t2b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_ym_t2b_normal_base_detail
 	}
@@ -2100,28 +932,12 @@ defined_text = {
 defined_text = {
 	name = LtyReportYmT3b
 	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t3b_hard_base
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t3b_relaxed_base
-	}
-	text = {
 		localization_key = lty_notice_ym_t3b_normal_base
 	}
 }
 
 defined_text = {
 	name = LtyReceiptYmT3b
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 0.75 } }
-		localization_key = lty_notice_ym_t3b_hard_base_detail
-	}
-	text = {
-		trigger = { check_variable = { lty_scale_factor = 1.5 } }
-		localization_key = lty_notice_ym_t3b_relaxed_base_detail
-	}
 	text = {
 		localization_key = lty_notice_ym_t3b_normal_base_detail
 	}

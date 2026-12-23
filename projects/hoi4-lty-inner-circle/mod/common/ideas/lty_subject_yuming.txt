@@ -1,20 +1,5 @@
 ideas = {
 	country = {
-		lty_subject_yuming_t2b_hard = {
-			picture = lty_ym_t2b
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { NOT = { lty_subject_yuming_t2b_hard_valid = yes } }
-			removal_cost = -1
-			modifier = {
-				cic_to_overlord_factor = 0.075
-				extra_trade_to_overlord_factor = 0.3
-				overlord_trade_cost_factor = -0.1875
-				stability_factor = 0.0375
-				production_speed_buildings_factor = 0.075
-			}
-		}
-
 		lty_subject_yuming_t2b_normal = {
 			picture = lty_ym_t2b
 			allowed = { always = no }
@@ -27,40 +12,6 @@ ideas = {
 				overlord_trade_cost_factor = -0.25
 				stability_factor = 0.05
 				production_speed_buildings_factor = 0.1
-			}
-		}
-
-		lty_subject_yuming_t2b_relaxed = {
-			picture = lty_ym_t2b
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { NOT = { lty_subject_yuming_t2b_relaxed_valid = yes } }
-			removal_cost = -1
-			modifier = {
-				cic_to_overlord_factor = 0.15
-				extra_trade_to_overlord_factor = 0.6
-				overlord_trade_cost_factor = -0.375
-				stability_factor = 0.075
-				production_speed_buildings_factor = 0.15
-			}
-		}
-
-		lty_subject_yuming_t3b_hard = {
-			picture = lty_ym_t3b
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { NOT = { lty_subject_yuming_t3b_hard_valid = yes } }
-			removal_cost = -1
-			modifier = {
-				cic_to_overlord_factor = 0.1125
-				mic_to_overlord_factor = 0.1125
-				extra_trade_to_overlord_factor = 0.45
-				overlord_trade_cost_factor = -0.375
-				autonomy_gain_global_factor = -0.15
-				stability_factor = 0.075
-				production_speed_buildings_factor = 0.1125
-				industrial_capacity_factory = 0.075
-				conscription_factor = 0.075
 			}
 		}
 
@@ -83,23 +34,5 @@ ideas = {
 			}
 		}
 
-		lty_subject_yuming_t3b_relaxed = {
-			picture = lty_ym_t3b
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { NOT = { lty_subject_yuming_t3b_relaxed_valid = yes } }
-			removal_cost = -1
-			modifier = {
-				cic_to_overlord_factor = 0.225
-				mic_to_overlord_factor = 0.225
-				extra_trade_to_overlord_factor = 0.9
-				overlord_trade_cost_factor = -0.75
-				autonomy_gain_global_factor = -0.3
-				stability_factor = 0.15
-				production_speed_buildings_factor = 0.225
-				industrial_capacity_factory = 0.15
-				conscription_factor = 0.15
-			}
-		}
 	}
 }

@@ -639,4 +639,29 @@ spriteTypes = {
 		texturefile = "gfx/interface/lty/ui/tab_on.tga"
 		noOfFrames = 1
 	}
+	spriteType = {
+		name = "GFX_lty_ui_header_all_12"
+		texturefile = "gfx\interface\lty\ui/header_all_12.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_mini_card_shade"
+		texturefile = "gfx\interface\lty\ui/mini_card_shade.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_mini_card_active"
+		texturefile = "gfx\interface\lty\ui/mini_card_active.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_mini_card_hit"
+		texturefile = "gfx\interface\lty\ui/mini_card_hit.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_all_badge_hit"
+		texturefile = "gfx/interface/lty/ui/all_badge_hit.tga"
+		noOfFrames = 1
+	}
 }

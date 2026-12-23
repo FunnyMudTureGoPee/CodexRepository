@@ -1,24 +1,6 @@
 ideas = {
 	hidden_ideas = {
-		lty_research_support_1_hard = {
-			removal_cost = -1
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { always = yes }
-		}
 		lty_research_support_1_normal = {
-			removal_cost = -1
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { always = yes }
-		}
-		lty_research_support_1_relaxed = {
-			removal_cost = -1
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { always = yes }
-		}
-		lty_research_support_3_hard = {
 			removal_cost = -1
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
@@ -30,24 +12,6 @@ ideas = {
 			allowed_civil_war = { always = no }
 			cancel = { always = yes }
 		}
-		lty_research_support_3_relaxed = {
-			removal_cost = -1
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { always = yes }
-		}
-		lty_submarines_hard = {
-			removal_cost = -1
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { is_ai = yes }
-			equipment_bonus = {
-				ship_hull_submarine = {
-					instant = yes
-					sub_visibility = -0.1125
-				}
-			}
-		}
 		lty_submarines_normal = {
 			removal_cost = -1
 			allowed = { always = no }
@@ -57,18 +21,6 @@ ideas = {
 				ship_hull_submarine = {
 					instant = yes
 					sub_visibility = -0.15
-				}
-			}
-		}
-		lty_submarines_relaxed = {
-			removal_cost = -1
-			allowed = { always = no }
-			allowed_civil_war = { always = no }
-			cancel = { is_ai = yes }
-			equipment_bonus = {
-				ship_hull_submarine = {
-					instant = yes
-					sub_visibility = -0.225
 				}
 			}
 		}

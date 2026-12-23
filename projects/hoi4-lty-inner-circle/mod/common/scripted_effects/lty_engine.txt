@@ -546,12 +546,6 @@ lty_init = {
 			clr_country_flag = lty_ask_agenda_yuming
 			clr_country_flag = lty_wait_choice_yuming
 			set_variable = { lty_timer_yuming = 0 }
-			if = {
-				limit = { AND = { check_variable = { lty_next_yuming = 0 } NOT = { has_country_flag = lty_done_end_p1 } NOT = { has_country_flag = lty_owner_end_p2_yuming } } }
-				set_variable = { lty_prog_yuming = 0 }
-				set_variable = { lty_next_yuming = 13 }
-				set_variable = { lty_total_yuming = 140 }
-			}
 		}
 		if = {
 			limit = { has_country_flag = lty_route_agenda_yuming_a }
@@ -1063,146 +1057,6 @@ lty_choose_yuming_b = {
 	}
 }
 
-lty_choose_agenda_shiguang_a = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_shiguang }
-		clr_country_flag = lty_wait_choice_shiguang
-		clr_country_flag = lty_ask_agenda_shiguang
-		set_variable = { lty_timer_shiguang = 0 }
-		set_country_flag = lty_route_agenda_shiguang_a
-		set_variable = { lty_prog_shiguang = 0 }
-		set_variable = { lty_next_shiguang = 27 }
-		set_variable = { lty_total_shiguang = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_shiguang_b = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_shiguang }
-		clr_country_flag = lty_wait_choice_shiguang
-		clr_country_flag = lty_ask_agenda_shiguang
-		set_variable = { lty_timer_shiguang = 0 }
-		set_country_flag = lty_route_agenda_shiguang_b
-		set_variable = { lty_prog_shiguang = 0 }
-		set_variable = { lty_next_shiguang = 28 }
-		set_variable = { lty_total_shiguang = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_eshifu_a = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_eshifu }
-		clr_country_flag = lty_wait_choice_eshifu
-		clr_country_flag = lty_ask_agenda_eshifu
-		set_variable = { lty_timer_eshifu = 0 }
-		set_country_flag = lty_route_agenda_eshifu_a
-		set_variable = { lty_prog_eshifu = 0 }
-		set_variable = { lty_next_eshifu = 27 }
-		set_variable = { lty_total_eshifu = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_eshifu_b = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_eshifu }
-		clr_country_flag = lty_wait_choice_eshifu
-		clr_country_flag = lty_ask_agenda_eshifu
-		set_variable = { lty_timer_eshifu = 0 }
-		set_country_flag = lty_route_agenda_eshifu_b
-		set_variable = { lty_prog_eshifu = 0 }
-		set_variable = { lty_next_eshifu = 28 }
-		set_variable = { lty_total_eshifu = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_quanyu_a = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_quanyu }
-		clr_country_flag = lty_wait_choice_quanyu
-		clr_country_flag = lty_ask_agenda_quanyu
-		set_variable = { lty_timer_quanyu = 0 }
-		set_country_flag = lty_route_agenda_quanyu_a
-		set_variable = { lty_prog_quanyu = 0 }
-		set_variable = { lty_next_quanyu = 52 }
-		set_variable = { lty_total_quanyu = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_quanyu_b = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_quanyu }
-		clr_country_flag = lty_wait_choice_quanyu
-		clr_country_flag = lty_ask_agenda_quanyu
-		set_variable = { lty_timer_quanyu = 0 }
-		set_country_flag = lty_route_agenda_quanyu_b
-		set_variable = { lty_prog_quanyu = 0 }
-		set_variable = { lty_next_quanyu = 53 }
-		set_variable = { lty_total_quanyu = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_potianguang_a = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_potianguang }
-		clr_country_flag = lty_wait_choice_potianguang
-		clr_country_flag = lty_ask_agenda_potianguang
-		set_variable = { lty_timer_potianguang = 0 }
-		set_country_flag = lty_route_agenda_potianguang_a
-		set_variable = { lty_prog_potianguang = 0 }
-		set_variable = { lty_next_potianguang = 52 }
-		set_variable = { lty_total_potianguang = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_potianguang_b = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_potianguang }
-		clr_country_flag = lty_wait_choice_potianguang
-		clr_country_flag = lty_ask_agenda_potianguang
-		set_variable = { lty_timer_potianguang = 0 }
-		set_country_flag = lty_route_agenda_potianguang_b
-		set_variable = { lty_prog_potianguang = 0 }
-		set_variable = { lty_next_potianguang = 53 }
-		set_variable = { lty_total_potianguang = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_sailor_a = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_sailor }
-		clr_country_flag = lty_wait_choice_sailor
-		clr_country_flag = lty_ask_agenda_sailor
-		set_variable = { lty_timer_sailor = 0 }
-		set_country_flag = lty_route_agenda_sailor_a
-		set_variable = { lty_prog_sailor = 0 }
-		set_variable = { lty_next_sailor = 52 }
-		set_variable = { lty_total_sailor = 140 }
-		lty_update_panels = yes
-	}
-}
-
-lty_choose_agenda_sailor_b = {
-	if = {
-		limit = { is_ai = no has_country_flag = lty_ask_agenda_sailor }
-		clr_country_flag = lty_wait_choice_sailor
-		clr_country_flag = lty_ask_agenda_sailor
-		set_variable = { lty_timer_sailor = 0 }
-		set_country_flag = lty_route_agenda_sailor_b
-		set_variable = { lty_prog_sailor = 0 }
-		set_variable = { lty_next_sailor = 53 }
-		set_variable = { lty_total_sailor = 140 }
-		lty_update_panels = yes
-	}
-}
-
 lty_choose_finale_a = {
 	if = {
 		limit = { is_ai = no has_country_flag = lty_ask_finale }
@@ -1342,16 +1196,15 @@ lty_tick_v4 = {
 				limit = { AND = { check_variable = { lty_next_v4 = 3 } NOT = { has_country_flag = lty_done_v4_t3a } } }
 				set_country_flag = lty_done_v4_t3a
 				lty_reward_v4_t3a = yes
+				set_variable = { lty_prog_v4 = 0 }
+				set_variable = { lty_next_v4 = 0 }
+				set_variable = { lty_total_v4 = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_p1 } }
-					set_variable = { lty_prog_v4 = 0 }
-					set_variable = { lty_next_v4 = 13 }
-					set_variable = { lty_total_v4 = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_v4 = 0 }
-					set_variable = { lty_next_v4 = 0 }
-					set_variable = { lty_total_v4 = 0 }
+					limit = { NOT = { lty_t4_end_p1_locked = yes } }
+					set_country_flag = lty_wait_choice_v4
+					set_country_flag = lty_ask_agenda_v4
+					set_variable = { lty_timer_v4 = 14 }
+					country_event = { id = lty_choice.15 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_v4_t3a
@@ -1372,16 +1225,15 @@ lty_tick_v4 = {
 				limit = { AND = { check_variable = { lty_next_v4 = 5 } NOT = { has_country_flag = lty_done_v4_t3b } } }
 				set_country_flag = lty_done_v4_t3b
 				lty_reward_v4_t3b = yes
+				set_variable = { lty_prog_v4 = 0 }
+				set_variable = { lty_next_v4 = 0 }
+				set_variable = { lty_total_v4 = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_p1 } }
-					set_variable = { lty_prog_v4 = 0 }
-					set_variable = { lty_next_v4 = 13 }
-					set_variable = { lty_total_v4 = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_v4 = 0 }
-					set_variable = { lty_next_v4 = 0 }
-					set_variable = { lty_total_v4 = 0 }
+					limit = { NOT = { lty_t4_end_p1_locked = yes } }
+					set_country_flag = lty_wait_choice_v4
+					set_country_flag = lty_ask_agenda_v4
+					set_variable = { lty_timer_v4 = 14 }
+					country_event = { id = lty_choice.15 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_v4_t3b
@@ -1451,16 +1303,15 @@ lty_tick_yuming = {
 				limit = { AND = { check_variable = { lty_next_yuming = 8 } AND = { NOT = { has_country_flag = lty_done_ym_t3a } has_country_flag = lty_route_yuming_a NOT = { has_country_flag = lty_route_yuming_b } } } }
 				set_country_flag = lty_done_ym_t3a
 				lty_reward_ym_t3a = yes
+				set_variable = { lty_prog_yuming = 0 }
+				set_variable = { lty_next_yuming = 0 }
+				set_variable = { lty_total_yuming = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_p1 } }
-					set_variable = { lty_prog_yuming = 0 }
-					set_variable = { lty_next_yuming = 13 }
-					set_variable = { lty_total_yuming = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_yuming = 0 }
-					set_variable = { lty_next_yuming = 0 }
-					set_variable = { lty_total_yuming = 0 }
+					limit = { NOT = { lty_t4_end_p1_locked = yes } }
+					set_country_flag = lty_wait_choice_yuming
+					set_country_flag = lty_ask_agenda_yuming_p1
+					set_variable = { lty_timer_yuming = 14 }
+					country_event = { id = lty_choice.16 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_ym_t3a
@@ -1481,16 +1332,15 @@ lty_tick_yuming = {
 				limit = { AND = { check_variable = { lty_next_yuming = 57 } AND = { NOT = { has_country_flag = lty_done_ym_t3b } has_country_flag = lty_route_yuming_b NOT = { has_country_flag = lty_route_yuming_a } } } }
 				set_country_flag = lty_done_ym_t3b
 				lty_reward_ym_t3b = yes
+				set_variable = { lty_prog_yuming = 0 }
+				set_variable = { lty_next_yuming = 0 }
+				set_variable = { lty_total_yuming = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_p2 } }
-					set_variable = { lty_prog_yuming = 0 }
-					set_variable = { lty_next_yuming = 14 }
-					set_variable = { lty_total_yuming = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_yuming = 0 }
-					set_variable = { lty_next_yuming = 0 }
-					set_variable = { lty_total_yuming = 0 }
+					limit = { NOT = { lty_t4_end_p2_locked = yes } }
+					set_country_flag = lty_wait_choice_yuming
+					set_country_flag = lty_ask_agenda_yuming_p2
+					set_variable = { lty_timer_yuming = 14 }
+					country_event = { id = lty_choice.17 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_ym_t3b
@@ -1578,16 +1428,15 @@ lty_tick_v4j = {
 			else_if = {
 				limit = { AND = { check_variable = { lty_next_v4j = 11 } NOT = { has_country_flag = lty_done_vj_t3a } } }
 				set_country_flag = lty_done_vj_t3a
+				set_variable = { lty_prog_v4j = 0 }
+				set_variable = { lty_next_v4j = 0 }
+				set_variable = { lty_total_v4j = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_p2 } }
-					set_variable = { lty_prog_v4j = 0 }
-					set_variable = { lty_next_v4j = 14 }
-					set_variable = { lty_total_v4j = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_v4j = 0 }
-					set_variable = { lty_next_v4j = 0 }
-					set_variable = { lty_total_v4j = 0 }
+					limit = { NOT = { lty_t4_end_p2_locked = yes } }
+					set_country_flag = lty_wait_choice_v4j
+					set_country_flag = lty_ask_agenda_v4j
+					set_variable = { lty_timer_v4j = 14 }
+					country_event = { id = lty_choice.18 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_vj_t3a
@@ -1596,16 +1445,15 @@ lty_tick_v4j = {
 			else_if = {
 				limit = { AND = { check_variable = { lty_next_v4j = 12 } NOT = { has_country_flag = lty_done_vj_t3b } } }
 				set_country_flag = lty_done_vj_t3b
+				set_variable = { lty_prog_v4j = 0 }
+				set_variable = { lty_next_v4j = 0 }
+				set_variable = { lty_total_v4j = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_p2 } }
-					set_variable = { lty_prog_v4j = 0 }
-					set_variable = { lty_next_v4j = 14 }
-					set_variable = { lty_total_v4j = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_v4j = 0 }
-					set_variable = { lty_next_v4j = 0 }
-					set_variable = { lty_total_v4j = 0 }
+					limit = { NOT = { lty_t4_end_p2_locked = yes } }
+					set_country_flag = lty_wait_choice_v4j
+					set_country_flag = lty_ask_agenda_v4j
+					set_variable = { lty_timer_v4j = 14 }
+					country_event = { id = lty_choice.18 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_vj_t3b
@@ -1679,20 +1527,15 @@ lty_tick_shiguang = {
 				limit = { AND = { check_variable = { lty_next_shiguang = 17 } AND = { NOT = { has_country_flag = lty_done_sg_t3a } NOT = { lty_selected_sg_t3b = yes } } } }
 				set_country_flag = lty_done_sg_t3a
 				lty_reward_sg_t3a = yes
+				set_variable = { lty_prog_shiguang = 0 }
+				set_variable = { lty_next_shiguang = 0 }
+				set_variable = { lty_total_shiguang = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_i1 } NOT = { has_country_flag = lty_done_end_i2 } } }
-					set_variable = { lty_prog_shiguang = 0 }
-					set_variable = { lty_next_shiguang = 0 }
-					set_variable = { lty_total_shiguang = 0 }
+					limit = { NOT = { lty_t4_end_i_locked = yes } }
 					set_country_flag = lty_wait_choice_shiguang
 					set_country_flag = lty_ask_agenda_shiguang
 					set_variable = { lty_timer_shiguang = 14 }
 					country_event = { id = lty_choice.7 }
-				}
-				else = {
-					set_variable = { lty_prog_shiguang = 0 }
-					set_variable = { lty_next_shiguang = 0 }
-					set_variable = { lty_total_shiguang = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_sg_t3a
@@ -1732,20 +1575,15 @@ lty_tick_shiguang = {
 				limit = { AND = { check_variable = { lty_next_shiguang = 20 } AND = { NOT = { has_country_flag = lty_done_sg_t3b } NOT = { lty_selected_sg_t3a = yes } } } }
 				set_country_flag = lty_done_sg_t3b
 				lty_reward_sg_t3b = yes
+				set_variable = { lty_prog_shiguang = 0 }
+				set_variable = { lty_next_shiguang = 0 }
+				set_variable = { lty_total_shiguang = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_i1 } NOT = { has_country_flag = lty_done_end_i2 } } }
-					set_variable = { lty_prog_shiguang = 0 }
-					set_variable = { lty_next_shiguang = 0 }
-					set_variable = { lty_total_shiguang = 0 }
+					limit = { NOT = { lty_t4_end_i_locked = yes } }
 					set_country_flag = lty_wait_choice_shiguang
 					set_country_flag = lty_ask_agenda_shiguang
 					set_variable = { lty_timer_shiguang = 14 }
 					country_event = { id = lty_choice.7 }
-				}
-				else = {
-					set_variable = { lty_prog_shiguang = 0 }
-					set_variable = { lty_next_shiguang = 0 }
-					set_variable = { lty_total_shiguang = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_sg_t3b
@@ -1842,20 +1680,15 @@ lty_tick_eshifu = {
 				limit = { AND = { check_variable = { lty_next_eshifu = 23 } NOT = { has_country_flag = lty_done_es_t3 } } }
 				set_country_flag = lty_done_es_t3
 				lty_reward_es_t3 = yes
+				set_variable = { lty_prog_eshifu = 0 }
+				set_variable = { lty_next_eshifu = 0 }
+				set_variable = { lty_total_eshifu = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_i1 } NOT = { has_country_flag = lty_done_end_i2 } } }
-					set_variable = { lty_prog_eshifu = 0 }
-					set_variable = { lty_next_eshifu = 0 }
-					set_variable = { lty_total_eshifu = 0 }
+					limit = { NOT = { lty_t4_end_i_locked = yes } }
 					set_country_flag = lty_wait_choice_eshifu
 					set_country_flag = lty_ask_agenda_eshifu
 					set_variable = { lty_timer_eshifu = 14 }
 					country_event = { id = lty_choice.8 }
-				}
-				else = {
-					set_variable = { lty_prog_eshifu = 0 }
-					set_variable = { lty_next_eshifu = 0 }
-					set_variable = { lty_total_eshifu = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_es_t3
@@ -1952,16 +1785,15 @@ lty_tick_sanyueyu = {
 				limit = { AND = { check_variable = { lty_next_sanyueyu = 26 } NOT = { has_country_flag = lty_done_sy_t3 } } }
 				set_country_flag = lty_done_sy_t3
 				lty_reward_sy_t3 = yes
+				set_variable = { lty_prog_sanyueyu = 0 }
+				set_variable = { lty_next_sanyueyu = 0 }
+				set_variable = { lty_total_sanyueyu = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_i1 } NOT = { has_country_flag = lty_done_end_i2 } } }
-					set_variable = { lty_prog_sanyueyu = 0 }
-					set_variable = { lty_next_sanyueyu = 28 }
-					set_variable = { lty_total_sanyueyu = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_sanyueyu = 0 }
-					set_variable = { lty_next_sanyueyu = 0 }
-					set_variable = { lty_total_sanyueyu = 0 }
+					limit = { NOT = { lty_t4_end_i_locked = yes } }
+					set_country_flag = lty_wait_choice_sanyueyu
+					set_country_flag = lty_ask_agenda_sanyueyu
+					set_variable = { lty_timer_sanyueyu = 14 }
+					country_event = { id = lty_choice.19 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_sy_t3
@@ -2039,16 +1871,15 @@ lty_tick_ai = {
 				limit = { AND = { check_variable = { lty_next_ai = 31 } NOT = { has_country_flag = lty_done_ai_t3 } } }
 				set_country_flag = lty_done_ai_t3
 				lty_reward_ai_t3 = yes
+				set_variable = { lty_prog_ai = 0 }
+				set_variable = { lty_next_ai = 0 }
+				set_variable = { lty_total_ai = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_s1 } }
-					set_variable = { lty_prog_ai = 0 }
-					set_variable = { lty_next_ai = 40 }
-					set_variable = { lty_total_ai = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_ai = 0 }
-					set_variable = { lty_next_ai = 0 }
-					set_variable = { lty_total_ai = 0 }
+					limit = { NOT = { lty_t4_end_s1_locked = yes } }
+					set_country_flag = lty_wait_choice_ai
+					set_country_flag = lty_ask_agenda_ai
+					set_variable = { lty_timer_ai = 14 }
+					country_event = { id = lty_choice.20 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_ai_t3
@@ -2118,16 +1949,15 @@ lty_tick_yehangxing = {
 				limit = { AND = { check_variable = { lty_next_yehangxing = 34 } NOT = { has_country_flag = lty_done_yh_t3a } } }
 				set_country_flag = lty_done_yh_t3a
 				lty_reward_yh_t3a = yes
+				set_variable = { lty_prog_yehangxing = 0 }
+				set_variable = { lty_next_yehangxing = 0 }
+				set_variable = { lty_total_yehangxing = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_s2 } }
-					set_variable = { lty_prog_yehangxing = 0 }
-					set_variable = { lty_next_yehangxing = 41 }
-					set_variable = { lty_total_yehangxing = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_yehangxing = 0 }
-					set_variable = { lty_next_yehangxing = 0 }
-					set_variable = { lty_total_yehangxing = 0 }
+					limit = { NOT = { lty_t4_end_s2_locked = yes } }
+					set_country_flag = lty_wait_choice_yehangxing
+					set_country_flag = lty_ask_agenda_yehangxing_s2
+					set_variable = { lty_timer_yehangxing = 14 }
+					country_event = { id = lty_choice.22 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_yh_t3a
@@ -2148,16 +1978,15 @@ lty_tick_yehangxing = {
 				limit = { AND = { check_variable = { lty_next_yehangxing = 36 } NOT = { has_country_flag = lty_done_yh_t3b } } }
 				set_country_flag = lty_done_yh_t3b
 				lty_reward_yh_t3b = yes
+				set_variable = { lty_prog_yehangxing = 0 }
+				set_variable = { lty_next_yehangxing = 0 }
+				set_variable = { lty_total_yehangxing = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_s1 } }
-					set_variable = { lty_prog_yehangxing = 0 }
-					set_variable = { lty_next_yehangxing = 40 }
-					set_variable = { lty_total_yehangxing = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_yehangxing = 0 }
-					set_variable = { lty_next_yehangxing = 0 }
-					set_variable = { lty_total_yehangxing = 0 }
+					limit = { NOT = { lty_t4_end_s1_locked = yes } }
+					set_country_flag = lty_wait_choice_yehangxing
+					set_country_flag = lty_ask_agenda_yehangxing_s1
+					set_variable = { lty_timer_yehangxing = 14 }
+					country_event = { id = lty_choice.21 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_yh_t3b
@@ -2242,16 +2071,15 @@ lty_tick_rock = {
 				limit = { AND = { check_variable = { lty_next_rock = 39 } NOT = { has_country_flag = lty_done_rk_t3 } } }
 				set_country_flag = lty_done_rk_t3
 				lty_reward_rk_t3 = yes
+				set_variable = { lty_prog_rock = 0 }
+				set_variable = { lty_next_rock = 0 }
+				set_variable = { lty_total_rock = 0 }
 				if = {
-					limit = { NOT = { has_country_flag = lty_done_end_s2 } }
-					set_variable = { lty_prog_rock = 0 }
-					set_variable = { lty_next_rock = 41 }
-					set_variable = { lty_total_rock = 140 }
-				}
-				else = {
-					set_variable = { lty_prog_rock = 0 }
-					set_variable = { lty_next_rock = 0 }
-					set_variable = { lty_total_rock = 0 }
+					limit = { NOT = { lty_t4_end_s2_locked = yes } }
+					set_country_flag = lty_wait_choice_rock
+					set_country_flag = lty_ask_agenda_rock
+					set_variable = { lty_timer_rock = 14 }
+					country_event = { id = lty_choice.23 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_rk_t3
@@ -2317,20 +2145,15 @@ lty_tick_quanyu = {
 				limit = { AND = { check_variable = { lty_next_quanyu = 44 } NOT = { has_country_flag = lty_done_qy_t3 } } }
 				set_country_flag = lty_done_qy_t3
 				lty_reward_qy_t3 = yes
+				set_variable = { lty_prog_quanyu = 0 }
+				set_variable = { lty_next_quanyu = 0 }
+				set_variable = { lty_total_quanyu = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_m1 } NOT = { has_country_flag = lty_done_end_m2 } } }
-					set_variable = { lty_prog_quanyu = 0 }
-					set_variable = { lty_next_quanyu = 0 }
-					set_variable = { lty_total_quanyu = 0 }
+					limit = { NOT = { lty_t4_end_m_locked = yes } }
 					set_country_flag = lty_wait_choice_quanyu
 					set_country_flag = lty_ask_agenda_quanyu
 					set_variable = { lty_timer_quanyu = 14 }
 					country_event = { id = lty_choice.9 }
-				}
-				else = {
-					set_variable = { lty_prog_quanyu = 0 }
-					set_variable = { lty_next_quanyu = 0 }
-					set_variable = { lty_total_quanyu = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_qy_t3
@@ -2439,20 +2262,15 @@ lty_tick_potianguang = {
 				limit = { AND = { check_variable = { lty_next_potianguang = 47 } NOT = { has_country_flag = lty_done_pt_t3 } } }
 				set_country_flag = lty_done_pt_t3
 				lty_reward_pt_t3 = yes
+				set_variable = { lty_prog_potianguang = 0 }
+				set_variable = { lty_next_potianguang = 0 }
+				set_variable = { lty_total_potianguang = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_m1 } NOT = { has_country_flag = lty_done_end_m2 } } }
-					set_variable = { lty_prog_potianguang = 0 }
-					set_variable = { lty_next_potianguang = 0 }
-					set_variable = { lty_total_potianguang = 0 }
+					limit = { NOT = { lty_t4_end_m_locked = yes } }
 					set_country_flag = lty_wait_choice_potianguang
 					set_country_flag = lty_ask_agenda_potianguang
 					set_variable = { lty_timer_potianguang = 14 }
 					country_event = { id = lty_choice.10 }
-				}
-				else = {
-					set_variable = { lty_prog_potianguang = 0 }
-					set_variable = { lty_next_potianguang = 0 }
-					set_variable = { lty_total_potianguang = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_pt_t3
@@ -2565,20 +2383,15 @@ lty_tick_sailor = {
 				limit = { AND = { check_variable = { lty_next_sailor = 50 } NOT = { has_country_flag = lty_done_sl_t3a } } }
 				set_country_flag = lty_done_sl_t3a
 				lty_reward_sl_t3a = yes
+				set_variable = { lty_prog_sailor = 0 }
+				set_variable = { lty_next_sailor = 0 }
+				set_variable = { lty_total_sailor = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_m1 } NOT = { has_country_flag = lty_done_end_m2 } } }
-					set_variable = { lty_prog_sailor = 0 }
-					set_variable = { lty_next_sailor = 0 }
-					set_variable = { lty_total_sailor = 0 }
+					limit = { NOT = { lty_t4_end_m_locked = yes } }
 					set_country_flag = lty_wait_choice_sailor
 					set_country_flag = lty_ask_agenda_sailor
 					set_variable = { lty_timer_sailor = 14 }
 					country_event = { id = lty_choice.11 }
-				}
-				else = {
-					set_variable = { lty_prog_sailor = 0 }
-					set_variable = { lty_next_sailor = 0 }
-					set_variable = { lty_total_sailor = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_sl_t3a
@@ -2588,20 +2401,15 @@ lty_tick_sailor = {
 				limit = { AND = { check_variable = { lty_next_sailor = 51 } NOT = { has_country_flag = lty_done_sl_t3b } } }
 				set_country_flag = lty_done_sl_t3b
 				lty_reward_sl_t3b = yes
+				set_variable = { lty_prog_sailor = 0 }
+				set_variable = { lty_next_sailor = 0 }
+				set_variable = { lty_total_sailor = 0 }
 				if = {
-					limit = { AND = { NOT = { has_country_flag = lty_done_end_m1 } NOT = { has_country_flag = lty_done_end_m2 } } }
-					set_variable = { lty_prog_sailor = 0 }
-					set_variable = { lty_next_sailor = 0 }
-					set_variable = { lty_total_sailor = 0 }
+					limit = { NOT = { lty_t4_end_m_locked = yes } }
 					set_country_flag = lty_wait_choice_sailor
 					set_country_flag = lty_ask_agenda_sailor
 					set_variable = { lty_timer_sailor = 14 }
 					country_event = { id = lty_choice.11 }
-				}
-				else = {
-					set_variable = { lty_prog_sailor = 0 }
-					set_variable = { lty_next_sailor = 0 }
-					set_variable = { lty_total_sailor = 0 }
 				}
 				lty_recalculate_all_modifiers = yes
 				set_country_flag = lty_unread_sl_t3b
@@ -2790,11 +2598,43 @@ lty_daily = {
 			}
 		}
 		if = {
+			limit = { has_country_flag = lty_ask_agenda_v4 }
+			add_to_variable = { lty_timer_v4 = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_v4 < 1 } }
+				lty_choose_agenda_v4_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_yuming_p1 }
+			add_to_variable = { lty_timer_yuming = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_yuming < 1 } }
+				lty_choose_agenda_yuming_p1_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_yuming_p2 }
+			add_to_variable = { lty_timer_yuming = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_yuming < 1 } }
+				lty_choose_agenda_yuming_p2_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_v4j }
+			add_to_variable = { lty_timer_v4j = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_v4j < 1 } }
+				lty_choose_agenda_v4j_decline = yes
+			}
+		}
+		if = {
 			limit = { has_country_flag = lty_ask_agenda_shiguang }
 			add_to_variable = { lty_timer_shiguang = -1 }
 			if = {
 				limit = { check_variable = { lty_timer_shiguang < 1 } }
-				lty_choose_agenda_shiguang_a = yes
+				lty_choose_agenda_shiguang_decline = yes
 			}
 		}
 		if = {
@@ -2802,7 +2642,47 @@ lty_daily = {
 			add_to_variable = { lty_timer_eshifu = -1 }
 			if = {
 				limit = { check_variable = { lty_timer_eshifu < 1 } }
-				lty_choose_agenda_eshifu_a = yes
+				lty_choose_agenda_eshifu_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_sanyueyu }
+			add_to_variable = { lty_timer_sanyueyu = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_sanyueyu < 1 } }
+				lty_choose_agenda_sanyueyu_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_ai }
+			add_to_variable = { lty_timer_ai = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_ai < 1 } }
+				lty_choose_agenda_ai_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_yehangxing_s1 }
+			add_to_variable = { lty_timer_yehangxing = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_yehangxing < 1 } }
+				lty_choose_agenda_yehangxing_s1_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_yehangxing_s2 }
+			add_to_variable = { lty_timer_yehangxing = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_yehangxing < 1 } }
+				lty_choose_agenda_yehangxing_s2_decline = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = lty_ask_agenda_rock }
+			add_to_variable = { lty_timer_rock = -1 }
+			if = {
+				limit = { check_variable = { lty_timer_rock < 1 } }
+				lty_choose_agenda_rock_decline = yes
 			}
 		}
 		if = {
@@ -2810,7 +2690,7 @@ lty_daily = {
 			add_to_variable = { lty_timer_quanyu = -1 }
 			if = {
 				limit = { check_variable = { lty_timer_quanyu < 1 } }
-				lty_choose_agenda_quanyu_a = yes
+				lty_choose_agenda_quanyu_decline = yes
 			}
 		}
 		if = {
@@ -2818,7 +2698,7 @@ lty_daily = {
 			add_to_variable = { lty_timer_potianguang = -1 }
 			if = {
 				limit = { check_variable = { lty_timer_potianguang < 1 } }
-				lty_choose_agenda_potianguang_a = yes
+				lty_choose_agenda_potianguang_decline = yes
 			}
 		}
 		if = {
@@ -2826,7 +2706,7 @@ lty_daily = {
 			add_to_variable = { lty_timer_sailor = -1 }
 			if = {
 				limit = { check_variable = { lty_timer_sailor < 1 } }
-				lty_choose_agenda_sailor_a = yes
+				lty_choose_agenda_sailor_decline = yes
 			}
 		}
 		if = {

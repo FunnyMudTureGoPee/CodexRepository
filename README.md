@@ -4,7 +4,7 @@
 
 | 项目 | 目录 | 功能分支 |
 | --- | --- | --- |
-| 洛天依核心圈（协奏共鸣） · HOI4 Mod 1.0 | [projects/hoi4-lty-inner-circle/](projects/hoi4-lty-inner-circle/) | [feature/hoi4-lty-inner-circle](https://github.com/FunnyMudTureGoPee/CodexRepository/tree/feature/hoi4-lty-inner-circle) |
+| 洛天依核心圈（协奏共鸣） · HOI4 Mod 1.1 | [projects/hoi4-lty-inner-circle/](projects/hoi4-lty-inner-circle/) | [feature/hoi4-lty-inner-circle](https://github.com/FunnyMudTureGoPee/CodexRepository/tree/feature/hoi4-lty-inner-circle) |
 | 洛天依二进制绘制器 | `projects/tianyi-binary-studio/` | [feature/tianyi-binary-studio](https://github.com/FunnyMudTureGoPee/CodexRepository/tree/feature/tianyi-binary-studio/projects/tianyi-binary-studio) |
 | 洛天依 Live2D（T50 最新工程与状态） | `projects/live2d/` | [feature/live2d](https://github.com/FunnyMudTureGoPee/CodexRepository/tree/feature/live2d/projects/live2d) |
 | AI / Agent 工具、MCP、技能与来源索引 | `projects/ai-tooling/` | [feature/ai-tooling](https://github.com/FunnyMudTureGoPee/CodexRepository/tree/feature/ai-tooling/projects/ai-tooling) |

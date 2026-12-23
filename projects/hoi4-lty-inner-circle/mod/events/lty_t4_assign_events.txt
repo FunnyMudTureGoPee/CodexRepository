@@ -1,0 +1,254 @@
+add_namespace = lty_assign
+
+country_event = {
+	id = lty_assign.1
+	title = lty_assign.1.t
+	desc = lty_assign.1.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p1
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_p1 = yes }
+	option = {
+		name = lty_assign.1.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.1.v4
+		trigger = { lty_can_assign_end_p1_v4 = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p1_tt
+		hidden_effect = { lty_assign_end_p1_v4 = yes }
+	}
+	option = {
+		name = lty_assign.1.yuming
+		trigger = { lty_can_assign_end_p1_yuming = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p1_tt
+		hidden_effect = { lty_assign_end_p1_yuming = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.2
+	title = lty_assign.2.t
+	desc = lty_assign.2.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p2
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_p2 = yes }
+	option = {
+		name = lty_assign.2.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.2.yuming
+		trigger = { lty_can_assign_end_p2_yuming = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p2_tt
+		hidden_effect = { lty_assign_end_p2_yuming = yes }
+	}
+	option = {
+		name = lty_assign.2.v4j
+		trigger = { lty_can_assign_end_p2_v4j = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p2_tt
+		hidden_effect = { lty_assign_end_p2_v4j = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.3
+	title = lty_assign.3.t
+	desc = lty_assign.3.d
+	picture = GFX_report_event_lty_complete_events_lty_end_i1
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_i1 = yes }
+	option = {
+		name = lty_assign.3.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.3.shiguang
+		trigger = { lty_can_assign_end_i1_shiguang = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_i1_tt
+		hidden_effect = { lty_assign_end_i1_shiguang = yes }
+	}
+	option = {
+		name = lty_assign.3.eshifu
+		trigger = { lty_can_assign_end_i1_eshifu = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_i1_tt
+		hidden_effect = { lty_assign_end_i1_eshifu = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.4
+	title = lty_assign.4.t
+	desc = lty_assign.4.d
+	picture = GFX_report_event_lty_complete_events_lty_end_i2
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_i2 = yes }
+	option = {
+		name = lty_assign.4.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.4.shiguang
+		trigger = { lty_can_assign_end_i2_shiguang = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_i2_tt
+		hidden_effect = { lty_assign_end_i2_shiguang = yes }
+	}
+	option = {
+		name = lty_assign.4.eshifu
+		trigger = { lty_can_assign_end_i2_eshifu = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_i2_tt
+		hidden_effect = { lty_assign_end_i2_eshifu = yes }
+	}
+	option = {
+		name = lty_assign.4.sanyueyu
+		trigger = { lty_can_assign_end_i2_sanyueyu = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_i2_tt
+		hidden_effect = { lty_assign_end_i2_sanyueyu = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.5
+	title = lty_assign.5.t
+	desc = lty_assign.5.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s1
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_s1 = yes }
+	option = {
+		name = lty_assign.5.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.5.ai
+		trigger = { lty_can_assign_end_s1_ai = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s1_tt
+		hidden_effect = { lty_assign_end_s1_ai = yes }
+	}
+	option = {
+		name = lty_assign.5.yehangxing
+		trigger = { lty_can_assign_end_s1_yehangxing = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s1_tt
+		hidden_effect = { lty_assign_end_s1_yehangxing = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.6
+	title = lty_assign.6.t
+	desc = lty_assign.6.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s2
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_s2 = yes }
+	option = {
+		name = lty_assign.6.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.6.yehangxing
+		trigger = { lty_can_assign_end_s2_yehangxing = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s2_tt
+		hidden_effect = { lty_assign_end_s2_yehangxing = yes }
+	}
+	option = {
+		name = lty_assign.6.rock
+		trigger = { lty_can_assign_end_s2_rock = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s2_tt
+		hidden_effect = { lty_assign_end_s2_rock = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.7
+	title = lty_assign.7.t
+	desc = lty_assign.7.d
+	picture = GFX_report_event_lty_complete_events_lty_end_m1
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_m1 = yes }
+	option = {
+		name = lty_assign.7.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.7.quanyu
+		trigger = { lty_can_assign_end_m1_quanyu = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_m1_tt
+		hidden_effect = { lty_assign_end_m1_quanyu = yes }
+	}
+	option = {
+		name = lty_assign.7.potianguang
+		trigger = { lty_can_assign_end_m1_potianguang = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_m1_tt
+		hidden_effect = { lty_assign_end_m1_potianguang = yes }
+	}
+	option = {
+		name = lty_assign.7.sailor
+		trigger = { lty_can_assign_end_m1_sailor = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_m1_tt
+		hidden_effect = { lty_assign_end_m1_sailor = yes }
+	}
+}
+
+country_event = {
+	id = lty_assign.8
+	title = lty_assign.8.t
+	desc = lty_assign.8.d
+	picture = GFX_report_event_lty_complete_events_lty_end_m2
+	is_triggered_only = yes
+	timeout_days = 14
+	trigger = { is_ai = no lty_can_click_end_m2 = yes }
+	option = {
+		name = lty_assign.8.defer
+		effect_tooltip = { custom_effect_tooltip = lty_t4_unassigned_tt }
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = lty_assign.8.quanyu
+		trigger = { lty_can_assign_end_m2_quanyu = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_m2_tt
+		hidden_effect = { lty_assign_end_m2_quanyu = yes }
+	}
+	option = {
+		name = lty_assign.8.potianguang
+		trigger = { lty_can_assign_end_m2_potianguang = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_m2_tt
+		hidden_effect = { lty_assign_end_m2_potianguang = yes }
+	}
+	option = {
+		name = lty_assign.8.sailor
+		trigger = { lty_can_assign_end_m2_sailor = yes }
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_m2_tt
+		hidden_effect = { lty_assign_end_m2_sailor = yes }
+	}
+}

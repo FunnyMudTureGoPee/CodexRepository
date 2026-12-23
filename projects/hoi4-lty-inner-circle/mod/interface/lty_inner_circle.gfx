@@ -605,6 +605,11 @@ spriteTypes = {
 		noOfFrames = 1
 	}
 	spriteType = {
+		name = "GFX_lty_ui_pick_t4"
+		texturefile = "gfx/interface/lty/ui/pick_t4.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
 		name = "GFX_lty_ui_progress"
 		texturefile = "gfx/interface/lty/ui/progress.tga"
 		noOfFrames = 31
@@ -612,6 +617,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_lty_ui_ready_288"
 		texturefile = "gfx/interface/lty/ui/ready_288.tga"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_lty_ui_ready_224"
+		texturefile = "gfx/interface/lty/ui/ready_224.tga"
 		noOfFrames = 1
 	}
 	spriteType = {

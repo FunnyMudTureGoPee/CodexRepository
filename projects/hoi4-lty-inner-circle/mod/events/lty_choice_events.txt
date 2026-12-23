@@ -180,26 +180,25 @@ country_event = {
 	desc = lty_choice.7.d
 	picture = GFX_report_event_lty_complete_events_lty_pair_end_i1_end_i2
 	is_triggered_only = yes
-	timeout_days = 14
-	trigger = {
-		is_ai = no
-		has_country_flag = lty_ask_agenda_shiguang
-	}
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_shiguang NOT = { lty_t4_end_i_locked = yes } }
 	option = {
 		name = lty_choice.7.a
-		ai_chance = { factor = 100 }
+		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_i1_tt
-		hidden_effect = {
-			lty_choose_agenda_shiguang_a = yes
-		}
+		hidden_effect = { lty_choose_agenda_shiguang_a = yes }
 	}
 	option = {
 		name = lty_choice.7.b
 		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_i2_tt
-		hidden_effect = {
-			lty_choose_agenda_shiguang_b = yes
-		}
+		hidden_effect = { lty_choose_agenda_shiguang_b = yes }
+	}
+	option = {
+		name = lty_choice.7.c
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_shiguang_decline = yes }
 	}
 }
 
@@ -209,26 +208,25 @@ country_event = {
 	desc = lty_choice.8.d
 	picture = GFX_report_event_lty_complete_events_lty_pair_end_i1_end_i2
 	is_triggered_only = yes
-	timeout_days = 14
-	trigger = {
-		is_ai = no
-		has_country_flag = lty_ask_agenda_eshifu
-	}
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_eshifu NOT = { lty_t4_end_i_locked = yes } }
 	option = {
 		name = lty_choice.8.a
-		ai_chance = { factor = 100 }
+		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_i1_tt
-		hidden_effect = {
-			lty_choose_agenda_eshifu_a = yes
-		}
+		hidden_effect = { lty_choose_agenda_eshifu_a = yes }
 	}
 	option = {
 		name = lty_choice.8.b
 		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_i2_tt
-		hidden_effect = {
-			lty_choose_agenda_eshifu_b = yes
-		}
+		hidden_effect = { lty_choose_agenda_eshifu_b = yes }
+	}
+	option = {
+		name = lty_choice.8.c
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_eshifu_decline = yes }
 	}
 }
 
@@ -238,26 +236,25 @@ country_event = {
 	desc = lty_choice.9.d
 	picture = GFX_report_event_lty_complete_events_lty_pair_end_m1_end_m2
 	is_triggered_only = yes
-	timeout_days = 14
-	trigger = {
-		is_ai = no
-		has_country_flag = lty_ask_agenda_quanyu
-	}
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_quanyu NOT = { lty_t4_end_m_locked = yes } }
 	option = {
 		name = lty_choice.9.a
-		ai_chance = { factor = 100 }
+		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_m1_tt
-		hidden_effect = {
-			lty_choose_agenda_quanyu_a = yes
-		}
+		hidden_effect = { lty_choose_agenda_quanyu_a = yes }
 	}
 	option = {
 		name = lty_choice.9.b
 		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_m2_tt
-		hidden_effect = {
-			lty_choose_agenda_quanyu_b = yes
-		}
+		hidden_effect = { lty_choose_agenda_quanyu_b = yes }
+	}
+	option = {
+		name = lty_choice.9.c
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_quanyu_decline = yes }
 	}
 }
 
@@ -267,26 +264,25 @@ country_event = {
 	desc = lty_choice.10.d
 	picture = GFX_report_event_lty_complete_events_lty_pair_end_m1_end_m2
 	is_triggered_only = yes
-	timeout_days = 14
-	trigger = {
-		is_ai = no
-		has_country_flag = lty_ask_agenda_potianguang
-	}
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_potianguang NOT = { lty_t4_end_m_locked = yes } }
 	option = {
 		name = lty_choice.10.a
-		ai_chance = { factor = 100 }
+		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_m1_tt
-		hidden_effect = {
-			lty_choose_agenda_potianguang_a = yes
-		}
+		hidden_effect = { lty_choose_agenda_potianguang_a = yes }
 	}
 	option = {
 		name = lty_choice.10.b
 		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_m2_tt
-		hidden_effect = {
-			lty_choose_agenda_potianguang_b = yes
-		}
+		hidden_effect = { lty_choose_agenda_potianguang_b = yes }
+	}
+	option = {
+		name = lty_choice.10.c
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_potianguang_decline = yes }
 	}
 }
 
@@ -296,26 +292,25 @@ country_event = {
 	desc = lty_choice.11.d
 	picture = GFX_report_event_lty_complete_events_lty_pair_end_m1_end_m2
 	is_triggered_only = yes
-	timeout_days = 14
-	trigger = {
-		is_ai = no
-		has_country_flag = lty_ask_agenda_sailor
-	}
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_sailor NOT = { lty_t4_end_m_locked = yes } }
 	option = {
 		name = lty_choice.11.a
-		ai_chance = { factor = 100 }
+		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_m1_tt
-		hidden_effect = {
-			lty_choose_agenda_sailor_a = yes
-		}
+		hidden_effect = { lty_choose_agenda_sailor_a = yes }
 	}
 	option = {
 		name = lty_choice.11.b
 		ai_chance = { factor = 0 }
 		custom_effect_tooltip = lty_end_m2_tt
-		hidden_effect = {
-			lty_choose_agenda_sailor_b = yes
-		}
+		hidden_effect = { lty_choose_agenda_sailor_b = yes }
+	}
+	option = {
+		name = lty_choice.11.c
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_sailor_decline = yes }
 	}
 }
 
@@ -403,5 +398,203 @@ country_event = {
 		hidden_effect = {
 			lty_choose_shiguang_t3_b = yes
 		}
+	}
+}
+
+country_event = {
+	id = lty_choice.15
+	title = lty_choice.15.t
+	desc = lty_choice.15.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p1
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_v4 NOT = { lty_t4_end_p1_locked = yes } }
+	option = {
+		name = lty_choice.15.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p1_tt
+		hidden_effect = { lty_choose_agenda_v4_a = yes }
+	}
+	option = {
+		name = lty_choice.15.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_v4_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.16
+	title = lty_choice.16.t
+	desc = lty_choice.16.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p1
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_yuming_p1 NOT = { lty_t4_end_p1_locked = yes } }
+	option = {
+		name = lty_choice.16.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p1_tt
+		hidden_effect = { lty_choose_agenda_yuming_p1_a = yes }
+	}
+	option = {
+		name = lty_choice.16.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_yuming_p1_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.17
+	title = lty_choice.17.t
+	desc = lty_choice.17.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p2
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_yuming_p2 NOT = { lty_t4_end_p2_locked = yes } }
+	option = {
+		name = lty_choice.17.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p2_tt
+		hidden_effect = { lty_choose_agenda_yuming_p2_a = yes }
+	}
+	option = {
+		name = lty_choice.17.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_yuming_p2_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.18
+	title = lty_choice.18.t
+	desc = lty_choice.18.d
+	picture = GFX_report_event_lty_complete_events_lty_end_p2
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_v4j NOT = { lty_t4_end_p2_locked = yes } }
+	option = {
+		name = lty_choice.18.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_p2_tt
+		hidden_effect = { lty_choose_agenda_v4j_a = yes }
+	}
+	option = {
+		name = lty_choice.18.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_v4j_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.19
+	title = lty_choice.19.t
+	desc = lty_choice.19.d
+	picture = GFX_report_event_lty_complete_events_lty_end_i2
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_sanyueyu NOT = { lty_t4_end_i_locked = yes } }
+	option = {
+		name = lty_choice.19.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_i2_tt
+		hidden_effect = { lty_choose_agenda_sanyueyu_a = yes }
+	}
+	option = {
+		name = lty_choice.19.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_sanyueyu_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.20
+	title = lty_choice.20.t
+	desc = lty_choice.20.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s1
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_ai NOT = { lty_t4_end_s1_locked = yes } }
+	option = {
+		name = lty_choice.20.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s1_tt
+		hidden_effect = { lty_choose_agenda_ai_a = yes }
+	}
+	option = {
+		name = lty_choice.20.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_ai_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.21
+	title = lty_choice.21.t
+	desc = lty_choice.21.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s1
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_yehangxing_s1 NOT = { lty_t4_end_s1_locked = yes } }
+	option = {
+		name = lty_choice.21.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s1_tt
+		hidden_effect = { lty_choose_agenda_yehangxing_s1_a = yes }
+	}
+	option = {
+		name = lty_choice.21.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_yehangxing_s1_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.22
+	title = lty_choice.22.t
+	desc = lty_choice.22.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s2
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_yehangxing_s2 NOT = { lty_t4_end_s2_locked = yes } }
+	option = {
+		name = lty_choice.22.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s2_tt
+		hidden_effect = { lty_choose_agenda_yehangxing_s2_a = yes }
+	}
+	option = {
+		name = lty_choice.22.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_yehangxing_s2_decline = yes }
+	}
+}
+
+country_event = {
+	id = lty_choice.23
+	title = lty_choice.23.t
+	desc = lty_choice.23.d
+	picture = GFX_report_event_lty_complete_events_lty_end_s2
+	is_triggered_only = yes
+	timeout_days = 15
+	trigger = { is_ai = no has_country_flag = lty_ask_agenda_rock NOT = { lty_t4_end_s2_locked = yes } }
+	option = {
+		name = lty_choice.23.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = lty_end_s2_tt
+		hidden_effect = { lty_choose_agenda_rock_a = yes }
+	}
+	option = {
+		name = lty_choice.23.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = lty_t4_defer_tt
+		hidden_effect = { lty_choose_agenda_rock_decline = yes }
 	}
 }

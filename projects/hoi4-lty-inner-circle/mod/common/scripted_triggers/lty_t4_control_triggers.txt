@@ -1,0 +1,256 @@
+lty_t4_end_p1_locked = {
+	OR = {
+		has_country_flag = lty_done_end_p1
+		check_variable = { lty_next_v4 = 13 }
+		check_variable = { lty_next_yuming = 13 }
+	}
+}
+
+lty_t4_end_p2_locked = {
+	OR = {
+		has_country_flag = lty_done_end_p2
+		check_variable = { lty_next_yuming = 14 }
+		check_variable = { lty_next_v4j = 14 }
+	}
+}
+
+lty_t4_end_i_locked = {
+	OR = {
+		has_country_flag = lty_done_end_i1
+		has_country_flag = lty_done_end_i2
+		check_variable = { lty_next_shiguang = 27 }
+		check_variable = { lty_next_shiguang = 28 }
+		check_variable = { lty_next_eshifu = 27 }
+		check_variable = { lty_next_eshifu = 28 }
+		check_variable = { lty_next_sanyueyu = 28 }
+	}
+}
+
+lty_t4_end_s1_locked = {
+	OR = {
+		has_country_flag = lty_done_end_s1
+		check_variable = { lty_next_ai = 40 }
+		check_variable = { lty_next_yehangxing = 40 }
+	}
+}
+
+lty_t4_end_s2_locked = {
+	OR = {
+		has_country_flag = lty_done_end_s2
+		check_variable = { lty_next_yehangxing = 41 }
+		check_variable = { lty_next_rock = 41 }
+	}
+}
+
+lty_t4_end_m_locked = {
+	OR = {
+		has_country_flag = lty_done_end_m1
+		has_country_flag = lty_done_end_m2
+		check_variable = { lty_next_quanyu = 52 }
+		check_variable = { lty_next_quanyu = 53 }
+		check_variable = { lty_next_potianguang = 52 }
+		check_variable = { lty_next_potianguang = 53 }
+		check_variable = { lty_next_sailor = 52 }
+		check_variable = { lty_next_sailor = 53 }
+	}
+}
+
+lty_can_assign_end_p1_v4 = {
+	is_ai = no
+	NOT = { lty_t4_end_p1_locked = yes }
+	OR = { has_country_flag = lty_done_v4_t3a has_country_flag = lty_done_v4_t3b }
+	lty_active_v4 = yes
+}
+
+lty_can_assign_end_p1_yuming = {
+	is_ai = no
+	NOT = { lty_t4_end_p1_locked = yes }
+	has_country_flag = lty_done_ym_t3a
+	lty_active_yuming = yes
+}
+
+lty_can_click_end_p1 = {
+	NOT = { lty_t4_end_p1_locked = yes }
+	OR = {
+		lty_can_assign_end_p1_v4 = yes
+		lty_can_assign_end_p1_yuming = yes
+	}
+}
+
+lty_can_assign_end_p2_yuming = {
+	is_ai = no
+	NOT = { lty_t4_end_p2_locked = yes }
+	has_country_flag = lty_done_ym_t3b
+	lty_active_yuming = yes
+}
+
+lty_can_assign_end_p2_v4j = {
+	is_ai = no
+	NOT = { lty_t4_end_p2_locked = yes }
+	OR = { has_country_flag = lty_done_vj_t3a has_country_flag = lty_done_vj_t3b }
+	lty_active_v4j = yes
+}
+
+lty_can_click_end_p2 = {
+	NOT = { lty_t4_end_p2_locked = yes }
+	OR = {
+		lty_can_assign_end_p2_yuming = yes
+		lty_can_assign_end_p2_v4j = yes
+	}
+}
+
+lty_can_assign_end_i1_shiguang = {
+	is_ai = no
+	NOT = { lty_t4_end_i_locked = yes }
+	OR = { has_country_flag = lty_done_sg_t3a has_country_flag = lty_done_sg_t3b }
+	lty_active_shiguang = yes
+}
+
+lty_can_assign_end_i1_eshifu = {
+	is_ai = no
+	NOT = { lty_t4_end_i_locked = yes }
+	has_country_flag = lty_done_es_t3
+	lty_active_eshifu = yes
+}
+
+lty_can_click_end_i1 = {
+	NOT = { lty_t4_end_i_locked = yes }
+	OR = {
+		lty_can_assign_end_i1_shiguang = yes
+		lty_can_assign_end_i1_eshifu = yes
+	}
+}
+
+lty_can_assign_end_i2_shiguang = {
+	is_ai = no
+	NOT = { lty_t4_end_i_locked = yes }
+	OR = { has_country_flag = lty_done_sg_t3a has_country_flag = lty_done_sg_t3b }
+	lty_active_shiguang = yes
+}
+
+lty_can_assign_end_i2_eshifu = {
+	is_ai = no
+	NOT = { lty_t4_end_i_locked = yes }
+	has_country_flag = lty_done_es_t3
+	lty_active_eshifu = yes
+}
+
+lty_can_assign_end_i2_sanyueyu = {
+	is_ai = no
+	NOT = { lty_t4_end_i_locked = yes }
+	has_country_flag = lty_done_sy_t3
+	lty_active_sanyueyu = yes
+}
+
+lty_can_click_end_i2 = {
+	NOT = { lty_t4_end_i_locked = yes }
+	OR = {
+		lty_can_assign_end_i2_shiguang = yes
+		lty_can_assign_end_i2_eshifu = yes
+		lty_can_assign_end_i2_sanyueyu = yes
+	}
+}
+
+lty_can_assign_end_s1_ai = {
+	is_ai = no
+	NOT = { lty_t4_end_s1_locked = yes }
+	has_country_flag = lty_done_ai_t3
+	lty_active_ai = yes
+}
+
+lty_can_assign_end_s1_yehangxing = {
+	is_ai = no
+	NOT = { lty_t4_end_s1_locked = yes }
+	has_country_flag = lty_done_yh_t3b
+	lty_active_yehangxing = yes
+}
+
+lty_can_click_end_s1 = {
+	NOT = { lty_t4_end_s1_locked = yes }
+	OR = {
+		lty_can_assign_end_s1_ai = yes
+		lty_can_assign_end_s1_yehangxing = yes
+	}
+}
+
+lty_can_assign_end_s2_yehangxing = {
+	is_ai = no
+	NOT = { lty_t4_end_s2_locked = yes }
+	has_country_flag = lty_done_yh_t3a
+	lty_active_yehangxing = yes
+}
+
+lty_can_assign_end_s2_rock = {
+	is_ai = no
+	NOT = { lty_t4_end_s2_locked = yes }
+	has_country_flag = lty_done_rk_t3
+	lty_active_rock = yes
+}
+
+lty_can_click_end_s2 = {
+	NOT = { lty_t4_end_s2_locked = yes }
+	OR = {
+		lty_can_assign_end_s2_yehangxing = yes
+		lty_can_assign_end_s2_rock = yes
+	}
+}
+
+lty_can_assign_end_m1_quanyu = {
+	is_ai = no
+	NOT = { lty_t4_end_m_locked = yes }
+	has_country_flag = lty_done_qy_t3
+	lty_active_quanyu = yes
+}
+
+lty_can_assign_end_m1_potianguang = {
+	is_ai = no
+	NOT = { lty_t4_end_m_locked = yes }
+	has_country_flag = lty_done_pt_t3
+	lty_active_potianguang = yes
+}
+
+lty_can_assign_end_m1_sailor = {
+	is_ai = no
+	NOT = { lty_t4_end_m_locked = yes }
+	OR = { has_country_flag = lty_done_sl_t3a has_country_flag = lty_done_sl_t3b }
+	lty_active_sailor = yes
+}
+
+lty_can_click_end_m1 = {
+	NOT = { lty_t4_end_m_locked = yes }
+	OR = {
+		lty_can_assign_end_m1_quanyu = yes
+		lty_can_assign_end_m1_potianguang = yes
+		lty_can_assign_end_m1_sailor = yes
+	}
+}
+
+lty_can_assign_end_m2_quanyu = {
+	is_ai = no
+	NOT = { lty_t4_end_m_locked = yes }
+	has_country_flag = lty_done_qy_t3
+	lty_active_quanyu = yes
+}
+
+lty_can_assign_end_m2_potianguang = {
+	is_ai = no
+	NOT = { lty_t4_end_m_locked = yes }
+	has_country_flag = lty_done_pt_t3
+	lty_active_potianguang = yes
+}
+
+lty_can_assign_end_m2_sailor = {
+	is_ai = no
+	NOT = { lty_t4_end_m_locked = yes }
+	OR = { has_country_flag = lty_done_sl_t3a has_country_flag = lty_done_sl_t3b }
+	lty_active_sailor = yes
+}
+
+lty_can_click_end_m2 = {
+	NOT = { lty_t4_end_m_locked = yes }
+	OR = {
+		lty_can_assign_end_m2_quanyu = yes
+		lty_can_assign_end_m2_potianguang = yes
+		lty_can_assign_end_m2_sailor = yes
+	}
+}

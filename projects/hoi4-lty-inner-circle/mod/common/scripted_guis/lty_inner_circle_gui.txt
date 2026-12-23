@@ -195,6 +195,30 @@ scripted_gui = {
 					lty_hire_sailor = yes
 				}
 			}
+			lty_node_end_p1_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_p1 = yes } country_event = { id = lty_assign.1 } }
+			}
+			lty_node_end_p2_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_p2 = yes } country_event = { id = lty_assign.2 } }
+			}
+			lty_node_end_i1_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_i1 = yes } country_event = { id = lty_assign.3 } }
+			}
+			lty_node_end_i2_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_i2 = yes } country_event = { id = lty_assign.4 } }
+			}
+			lty_node_end_s1_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_s1 = yes } country_event = { id = lty_assign.5 } }
+			}
+			lty_node_end_s2_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_s2 = yes } country_event = { id = lty_assign.6 } }
+			}
+			lty_node_end_m1_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_m1 = yes } country_event = { id = lty_assign.7 } }
+			}
+			lty_node_end_m2_pick_click = {
+				if = { limit = { is_ai = no lty_can_click_end_m2 = yes } country_event = { id = lty_assign.8 } }
+			}
 			lty_node_finale_a_pick_click = {
 				if = {
 					limit = { is_ai = no lty_can_start_finale = yes }
@@ -776,7 +800,12 @@ scripted_gui = {
 			lty_node_end_p1_done_bar_visible = {
 				check_variable = { lty_tab = 1 } has_country_flag = lty_done_end_p1
 			}
+			lty_node_end_p1_ready_ring_visible = { check_variable = { lty_tab = 1 } lty_can_click_end_p1 = yes }
+			lty_node_end_p1_ready_bar_visible = { check_variable = { lty_tab = 1 } lty_can_click_end_p1 = yes }
+			lty_node_end_p1_pick_visible = { check_variable = { lty_tab = 1 } lty_can_click_end_p1 = yes }
+			lty_node_end_p1_pick_click_enabled = { lty_can_click_end_p1 = yes }
 			lty_node_end_p1_locked_bar_visible = {
+				NOT = { lty_can_click_end_p1 = yes }
 				check_variable = { lty_tab = 1 } NOT = { OR = { OR = { AND = { lty_active_v4 = yes check_variable = { lty_next_v4 = 13 } } AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 13 } } } has_country_flag = lty_done_end_p1 } }
 			}
 			lty_node_end_p1_icon_visible = {
@@ -797,7 +826,12 @@ scripted_gui = {
 			lty_node_end_p2_done_bar_visible = {
 				check_variable = { lty_tab = 1 } has_country_flag = lty_done_end_p2
 			}
+			lty_node_end_p2_ready_ring_visible = { check_variable = { lty_tab = 1 } lty_can_click_end_p2 = yes }
+			lty_node_end_p2_ready_bar_visible = { check_variable = { lty_tab = 1 } lty_can_click_end_p2 = yes }
+			lty_node_end_p2_pick_visible = { check_variable = { lty_tab = 1 } lty_can_click_end_p2 = yes }
+			lty_node_end_p2_pick_click_enabled = { lty_can_click_end_p2 = yes }
 			lty_node_end_p2_locked_bar_visible = {
+				NOT = { lty_can_click_end_p2 = yes }
 				check_variable = { lty_tab = 1 } NOT = { OR = { OR = { AND = { lty_active_yuming = yes check_variable = { lty_next_yuming = 14 } } AND = { lty_active_v4j = yes check_variable = { lty_next_v4j = 14 } } } has_country_flag = lty_done_end_p2 } }
 			}
 			lty_node_end_p2_icon_visible = {
@@ -1070,7 +1104,12 @@ scripted_gui = {
 			lty_node_end_i1_done_bar_visible = {
 				check_variable = { lty_tab = 2 } has_country_flag = lty_done_end_i1
 			}
+			lty_node_end_i1_ready_ring_visible = { check_variable = { lty_tab = 2 } lty_can_click_end_i1 = yes }
+			lty_node_end_i1_ready_bar_visible = { check_variable = { lty_tab = 2 } lty_can_click_end_i1 = yes }
+			lty_node_end_i1_pick_visible = { check_variable = { lty_tab = 2 } lty_can_click_end_i1 = yes }
+			lty_node_end_i1_pick_click_enabled = { lty_can_click_end_i1 = yes }
 			lty_node_end_i1_locked_bar_visible = {
+				NOT = { lty_can_click_end_i1 = yes }
 				check_variable = { lty_tab = 2 } NOT = { OR = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 27 } } AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 27 } } } has_country_flag = lty_done_end_i1 } }
 			}
 			lty_node_end_i1_icon_visible = {
@@ -1091,7 +1130,12 @@ scripted_gui = {
 			lty_node_end_i2_done_bar_visible = {
 				check_variable = { lty_tab = 2 } has_country_flag = lty_done_end_i2
 			}
+			lty_node_end_i2_ready_ring_visible = { check_variable = { lty_tab = 2 } lty_can_click_end_i2 = yes }
+			lty_node_end_i2_ready_bar_visible = { check_variable = { lty_tab = 2 } lty_can_click_end_i2 = yes }
+			lty_node_end_i2_pick_visible = { check_variable = { lty_tab = 2 } lty_can_click_end_i2 = yes }
+			lty_node_end_i2_pick_click_enabled = { lty_can_click_end_i2 = yes }
 			lty_node_end_i2_locked_bar_visible = {
+				NOT = { lty_can_click_end_i2 = yes }
 				check_variable = { lty_tab = 2 } NOT = { OR = { OR = { AND = { lty_active_shiguang = yes check_variable = { lty_next_shiguang = 28 } } AND = { lty_active_eshifu = yes check_variable = { lty_next_eshifu = 28 } } AND = { lty_active_sanyueyu = yes check_variable = { lty_next_sanyueyu = 28 } } } has_country_flag = lty_done_end_i2 } }
 			}
 			lty_node_end_i2_icon_visible = {
@@ -1343,7 +1387,12 @@ scripted_gui = {
 			lty_node_end_s1_done_bar_visible = {
 				check_variable = { lty_tab = 3 } has_country_flag = lty_done_end_s1
 			}
+			lty_node_end_s1_ready_ring_visible = { check_variable = { lty_tab = 3 } lty_can_click_end_s1 = yes }
+			lty_node_end_s1_ready_bar_visible = { check_variable = { lty_tab = 3 } lty_can_click_end_s1 = yes }
+			lty_node_end_s1_pick_visible = { check_variable = { lty_tab = 3 } lty_can_click_end_s1 = yes }
+			lty_node_end_s1_pick_click_enabled = { lty_can_click_end_s1 = yes }
 			lty_node_end_s1_locked_bar_visible = {
+				NOT = { lty_can_click_end_s1 = yes }
 				check_variable = { lty_tab = 3 } NOT = { OR = { OR = { AND = { lty_active_ai = yes check_variable = { lty_next_ai = 40 } } AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 40 } } } has_country_flag = lty_done_end_s1 } }
 			}
 			lty_node_end_s1_icon_visible = {
@@ -1364,7 +1413,12 @@ scripted_gui = {
 			lty_node_end_s2_done_bar_visible = {
 				check_variable = { lty_tab = 3 } has_country_flag = lty_done_end_s2
 			}
+			lty_node_end_s2_ready_ring_visible = { check_variable = { lty_tab = 3 } lty_can_click_end_s2 = yes }
+			lty_node_end_s2_ready_bar_visible = { check_variable = { lty_tab = 3 } lty_can_click_end_s2 = yes }
+			lty_node_end_s2_pick_visible = { check_variable = { lty_tab = 3 } lty_can_click_end_s2 = yes }
+			lty_node_end_s2_pick_click_enabled = { lty_can_click_end_s2 = yes }
 			lty_node_end_s2_locked_bar_visible = {
+				NOT = { lty_can_click_end_s2 = yes }
 				check_variable = { lty_tab = 3 } NOT = { OR = { OR = { AND = { lty_active_yehangxing = yes check_variable = { lty_next_yehangxing = 41 } } AND = { lty_active_rock = yes check_variable = { lty_next_rock = 41 } } } has_country_flag = lty_done_end_s2 } }
 			}
 			lty_node_end_s2_icon_visible = {
@@ -1595,7 +1649,12 @@ scripted_gui = {
 			lty_node_end_m1_done_bar_visible = {
 				check_variable = { lty_tab = 4 } has_country_flag = lty_done_end_m1
 			}
+			lty_node_end_m1_ready_ring_visible = { check_variable = { lty_tab = 4 } lty_can_click_end_m1 = yes }
+			lty_node_end_m1_ready_bar_visible = { check_variable = { lty_tab = 4 } lty_can_click_end_m1 = yes }
+			lty_node_end_m1_pick_visible = { check_variable = { lty_tab = 4 } lty_can_click_end_m1 = yes }
+			lty_node_end_m1_pick_click_enabled = { lty_can_click_end_m1 = yes }
 			lty_node_end_m1_locked_bar_visible = {
+				NOT = { lty_can_click_end_m1 = yes }
 				check_variable = { lty_tab = 4 } NOT = { OR = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 52 } } AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 52 } } AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 52 } } } has_country_flag = lty_done_end_m1 } }
 			}
 			lty_node_end_m1_icon_visible = {
@@ -1616,7 +1675,12 @@ scripted_gui = {
 			lty_node_end_m2_done_bar_visible = {
 				check_variable = { lty_tab = 4 } has_country_flag = lty_done_end_m2
 			}
+			lty_node_end_m2_ready_ring_visible = { check_variable = { lty_tab = 4 } lty_can_click_end_m2 = yes }
+			lty_node_end_m2_ready_bar_visible = { check_variable = { lty_tab = 4 } lty_can_click_end_m2 = yes }
+			lty_node_end_m2_pick_visible = { check_variable = { lty_tab = 4 } lty_can_click_end_m2 = yes }
+			lty_node_end_m2_pick_click_enabled = { lty_can_click_end_m2 = yes }
 			lty_node_end_m2_locked_bar_visible = {
+				NOT = { lty_can_click_end_m2 = yes }
 				check_variable = { lty_tab = 4 } NOT = { OR = { OR = { AND = { lty_active_quanyu = yes check_variable = { lty_next_quanyu = 53 } } AND = { lty_active_potianguang = yes check_variable = { lty_next_potianguang = 53 } } AND = { lty_active_sailor = yes check_variable = { lty_next_sailor = 53 } } } has_country_flag = lty_done_end_m2 } }
 			}
 			lty_node_end_m2_icon_visible = {

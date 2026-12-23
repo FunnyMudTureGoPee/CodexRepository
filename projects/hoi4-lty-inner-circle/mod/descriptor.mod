@@ -1,5 +1,5 @@
 name="洛天依核心圈（协奏共鸣）"
-version="1.0"
+version="1.1"
 picture="thumbnail.png"
 tags={
 	"Gameplay"

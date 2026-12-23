@@ -1397,6 +1397,18 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		iconType = {
+			name = "lty_node_end_p1_ready_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p1_ready_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_p1_tt"
+		}
+		iconType = {
 			name = "lty_node_end_p1_active_ring"
 			position = { x = 313 y = 527 }
 			spriteType = "GFX_lty_ui_active_ring"
@@ -1442,6 +1454,25 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_p1_pick"
+			position = { x = 238 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewendp1"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_end_p2_ready_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_p2_ready_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_p2_tt"
 		}
 		iconType = {
 			name = "lty_node_end_p2_active_ring"
@@ -1489,6 +1520,13 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_p2_pick"
+			position = { x = 578 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewendp2"
+			clicksound = click_default
 		}
 		iconType = {
 			name = "lty_node_sg_t1a_active_ring"
@@ -2055,6 +2093,18 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		iconType = {
+			name = "lty_node_end_i1_ready_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i1_ready_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_i1_tt"
+		}
+		iconType = {
 			name = "lty_node_end_i1_active_ring"
 			position = { x = 313 y = 527 }
 			spriteType = "GFX_lty_ui_active_ring"
@@ -2100,6 +2150,25 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_i1_pick"
+			position = { x = 238 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewendi1"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_end_i2_ready_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_i2_ready_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_i2_tt"
 		}
 		iconType = {
 			name = "lty_node_end_i2_active_ring"
@@ -2147,6 +2216,13 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_i2_pick"
+			position = { x = 578 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewendi2"
+			clicksound = click_default
 		}
 		iconType = {
 			name = "lty_node_ai_t1_active_ring"
@@ -2666,6 +2742,18 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		iconType = {
+			name = "lty_node_end_s1_ready_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s1_ready_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_s1_tt"
+		}
+		iconType = {
 			name = "lty_node_end_s1_active_ring"
 			position = { x = 313 y = 527 }
 			spriteType = "GFX_lty_ui_active_ring"
@@ -2711,6 +2799,25 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_s1_pick"
+			position = { x = 238 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewends1"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_end_s2_ready_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_s2_ready_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_s2_tt"
 		}
 		iconType = {
 			name = "lty_node_end_s2_active_ring"
@@ -2758,6 +2865,13 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_s2_pick"
+			position = { x = 578 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewends2"
+			clicksound = click_default
 		}
 		iconType = {
 			name = "lty_node_qy_t1_active_ring"
@@ -3230,6 +3344,18 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		iconType = {
+			name = "lty_node_end_m1_ready_ring"
+			position = { x = 313 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m1_ready_bar"
+			position = { x = 238 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_m1_tt"
+		}
+		iconType = {
 			name = "lty_node_end_m1_active_ring"
 			position = { x = 313 y = 527 }
 			spriteType = "GFX_lty_ui_active_ring"
@@ -3275,6 +3401,25 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_m1_pick"
+			position = { x = 238 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewendm1"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "lty_node_end_m2_ready_ring"
+			position = { x = 653 y = 527 }
+			spriteType = "GFX_lty_ui_ready_ring"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lty_node_end_m2_ready_bar"
+			position = { x = 578 y = 589 }
+			spriteType = "GFX_lty_ui_ready_224"
+			pdx_tooltip = "lty_node_end_m2_tt"
 		}
 		iconType = {
 			name = "lty_node_end_m2_active_ring"
@@ -3322,6 +3467,13 @@ guiTypes = {
 			maxWidth = 218
 			maxHeight = 24
 			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "lty_node_end_m2_pick"
+			position = { x = 578 y = 527 }
+			quadTextureSprite = "GFX_lty_ui_pick_t4"
+			pdx_tooltip = "lty_gui_ltyreviewendm2"
+			clicksound = click_default
 		}
 		iconType = {
 			name = "lty_node_finale_a_active_ring"
